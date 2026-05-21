@@ -31,11 +31,6 @@ function toCamelCase(name)
 
 const dartHeader = `import 'package:flutter/widgets.dart';
 
-class IconixtoData extends IconData {
-  const IconixtoData(super.code)
-      : super(fontFamily: '${FONT_NAME}', fontPackage: 'flutter_custom_icons');
-}
-
 class Iconixto {
   Iconixto._();
 
@@ -46,7 +41,7 @@ for (const [iconName, codepoint] of Object.entries(mapping))
 {
    const dartName = toCamelCase(iconName);
    const hex = Number(codepoint).toString(16);
-   dartIcons += `  static const ${dartName} = IconixtoData(0x${hex});\n`;
+   dartIcons += `  static const ${dartName} = IconData(0x${hex}, fontFamily: '${FONT_NAME}', fontPackage: 'flutter_custom_icons');\n`;
 }
 
 const dartFooter = '}\n';

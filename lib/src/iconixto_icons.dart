@@ -1,1716 +1,8527 @@
 import 'package:flutter/widgets.dart';
 
-class IconixtoData extends IconData {
-  const IconixtoData(super.code)
-    : super(fontFamily: 'iconixto', fontPackage: 'flutter_custom_icons');
-}
-
 /// Iconixto Icons Icon Set
 class Iconixto {
   Iconixto._();
 
-  static const cog1 = IconixtoData(0xef9c);
-  static const cog2 = IconixtoData(0xef9d);
-  static const home1 = IconixtoData(0xef9e);
-  static const home2 = IconixtoData(0xef9f);
-  static const home3 = IconixtoData(0xefa0);
-  static const home4 = IconixtoData(0xefa1);
-  static const home = IconixtoData(0xefa2);
-  static const link1 = IconixtoData(0xefa3);
-  static const link2 = IconixtoData(0xefa4);
-  static const link3 = IconixtoData(0xefa5);
-  static const link = IconixtoData(0xefa6);
-  static const zoomPlus = IconixtoData(0xefa7);
-  static const addSolid = IconixtoData(0xe900);
-  static const addCircleSolid = IconixtoData(0xe901);
-  static const addSquareSolid = IconixtoData(0xe902);
-  static const aISolid = IconixtoData(0xe903);
-  static const airplaneSolid = IconixtoData(0xe904);
-  static const airplaneLandSolid = IconixtoData(0xe905);
-  static const airplaneTakeOffSolid = IconixtoData(0xe906);
-  static const airpodsSolid = IconixtoData(0xe907);
-  static const alienSolid = IconixtoData(0xe908);
-  static const anchorSolid = IconixtoData(0xe909);
-  static const androidSolid = IconixtoData(0xe90a);
-  static const appleSolid = IconixtoData(0xe90b);
-  static const appleFruitSolid = IconixtoData(0xe90c);
-  static const arabicSolid = IconixtoData(0xe90d);
-  static const arrowAllSidesSolid = IconixtoData(0xe90e);
-  static const arrowBottomLeftSolid = IconixtoData(0xe90f);
-  static const arrowBottomRightSolid = IconixtoData(0xe910);
-  static const arrowCircleDownSolid = IconixtoData(0xe911);
-  static const arrowCircleLeftSolid = IconixtoData(0xe912);
-  static const arrowCircleRightSolid = IconixtoData(0xe913);
-  static const arrowCircleUpSolid = IconixtoData(0xe914);
-  static const arrowDownSolid = IconixtoData(0xe915);
-  static const arrowDownAltSolid = IconixtoData(0xe916);
-  static const arrowFarDownSolid = IconixtoData(0xe917);
-  static const arrowFarLeftSolid = IconixtoData(0xe918);
-  static const arrowFarRightSolid = IconixtoData(0xe919);
-  static const arrowFarUpSolid = IconixtoData(0xe91a);
-  static const arrowInOutSolid = IconixtoData(0xe91b);
-  static const arrowInwardsSolid = IconixtoData(0xe91c);
-  static const arrowInwardsAltSolid = IconixtoData(0xe91d);
-  static const arrowInwardsSidewaysSolid = IconixtoData(0xe91e);
-  static const arrowLeftSolid = IconixtoData(0xe91f);
-  static const arrowLeft2Solid = IconixtoData(0xe920);
-  static const arrowLeftAltSolid = IconixtoData(0xe921);
-  static const arrowLeftRightSolid = IconixtoData(0xe922);
-  static const arrowLeftRight1Solid = IconixtoData(0xe923);
-  static const arrowLeftRight2Solid = IconixtoData(0xe924);
-  static const arrowOutwardsSolid = IconixtoData(0xe925);
-  static const arrowOutwardsAltSolid = IconixtoData(0xe926);
-  static const arrowOutwardsSidewaysSolid = IconixtoData(0xe927);
-  static const arrowRightSolid = IconixtoData(0xe928);
-  static const arrowRight2Solid = IconixtoData(0xe929);
-  static const arrowRightAltSolid = IconixtoData(0xe92a);
-  static const arrowRotateLeftSolid = IconixtoData(0xe92b);
-  static const arrowRotateRightSolid = IconixtoData(0xe92c);
-  static const arrowShootSolid = IconixtoData(0xe92d);
-  static const arrowSquareDownSolid = IconixtoData(0xe92e);
-  static const arrowSquareDown1Solid = IconixtoData(0xe92f);
-  static const arrowSquareLeftSolid = IconixtoData(0xe930);
-  static const arrowSquareLeft1Solid = IconixtoData(0xe931);
-  static const arrowSquareRightSolid = IconixtoData(0xe932);
-  static const arrowSquareRight1Solid = IconixtoData(0xe933);
-  static const arrowSquareUpSolid = IconixtoData(0xe934);
-  static const arrowSquareUp1Solid = IconixtoData(0xe935);
-  static const arrowTopBottomSolid = IconixtoData(0xe936);
-  static const arrowTopLeftSolid = IconixtoData(0xe937);
-  static const arrowTopRightSolid = IconixtoData(0xe938);
-  static const arrowUpSolid = IconixtoData(0xe939);
-  static const arrowUpAltSolid = IconixtoData(0xe93a);
-  static const atSolid = IconixtoData(0xe93b);
-  static const atlasSolid = IconixtoData(0xe93c);
-  static const attachmentSolid = IconixtoData(0xe93d);
-  static const backspaceSolid = IconixtoData(0xe93e);
-  static const backwardSolid = IconixtoData(0xe93f);
-  static const backward5sSolid = IconixtoData(0xe940);
-  static const backward10sSolid = IconixtoData(0xe941);
-  static const backwardsCircleSolid = IconixtoData(0xe942);
-  static const badgeSolid = IconixtoData(0xe943);
-  static const badge2ndSolid = IconixtoData(0xe944);
-  static const badge3rdSolid = IconixtoData(0xe945);
-  static const bagSolid = IconixtoData(0xe946);
-  static const bag2Solid = IconixtoData(0xe947);
-  static const bag3Solid = IconixtoData(0xe948);
-  static const bagBowSolid = IconixtoData(0xe949);
-  static const bagde1stSolid = IconixtoData(0xe94a);
-  static const ballSolid = IconixtoData(0xe94b);
-  static const baloonSolid = IconixtoData(0xe94c);
-  static const bankSolid = IconixtoData(0xe94d);
-  static const barsHSolid = IconixtoData(0xe94e);
-  static const barsVSolid = IconixtoData(0xe94f);
-  static const baseballSolid = IconixtoData(0xe950);
-  static const batteryHSolid = IconixtoData(0xe951);
-  static const batteryH25Solid = IconixtoData(0xe952);
-  static const batteryH50Solid = IconixtoData(0xe953);
-  static const batteryH75Solid = IconixtoData(0xe954);
-  static const batteryH100Solid = IconixtoData(0xe955);
-  static const batteryHChargingSolid = IconixtoData(0xe956);
-  static const batteryVSolid = IconixtoData(0xe957);
-  static const batteryV25Solid = IconixtoData(0xe958);
-  static const batteryV50Solid = IconixtoData(0xe959);
-  static const batteryV75Solid = IconixtoData(0xe95a);
-  static const batteryV100Solid = IconixtoData(0xe95b);
-  static const batteryVChargingSolid = IconixtoData(0xe95c);
-  static const bedSolid = IconixtoData(0xe95d);
-  static const beerCupSolid = IconixtoData(0xe95e);
-  static const behanceSolid = IconixtoData(0xe95f);
-  static const beizerCurveSolid = IconixtoData(0xe960);
-  static const bicycleSolid = IconixtoData(0xe961);
-  static const bikiniSolid = IconixtoData(0xe962);
-  static const binanceSolid = IconixtoData(0xe963);
-  static const bitcoinSolid = IconixtoData(0xe964);
-  static const bitcoinSwapSolid = IconixtoData(0xe965);
-  static const blockSolid = IconixtoData(0xe966);
-  static const blockAltSolid = IconixtoData(0xe967);
-  static const bluetoothSolid = IconixtoData(0xe968);
-  static const boatSolid = IconixtoData(0xe969);
-  static const boldSolid = IconixtoData(0xe96a);
-  static const bombSolid = IconixtoData(0xe96b);
-  static const bonesSolid = IconixtoData(0xe96c);
-  static const bookSolid = IconixtoData(0xe96d);
-  static const bookLibrarySolid = IconixtoData(0xe96e);
-  static const bookOpenSolid = IconixtoData(0xe96f);
-  static const bookmarkSolid = IconixtoData(0xe970);
-  static const bookmarkAddSolid = IconixtoData(0xe971);
-  static const bookmarkStarSolid = IconixtoData(0xe972);
-  static const bookmarksSolid = IconixtoData(0xe973);
-  static const bootSolid = IconixtoData(0xe974);
-  static const borderAllSidesSolid = IconixtoData(0xe975);
-  static const borderBottomSolid = IconixtoData(0xe976);
-  static const borderLeftSolid = IconixtoData(0xe977);
-  static const borderRightSolid = IconixtoData(0xe978);
-  static const borderTopSolid = IconixtoData(0xe979);
-  static const botSolid = IconixtoData(0xe97a);
-  static const bottleWineSolid = IconixtoData(0xe97b);
-  static const bowSolid = IconixtoData(0xe97c);
-  static const bowlingBallSolid = IconixtoData(0xe97d);
-  static const bowlingBallPinSolid = IconixtoData(0xe97e);
-  static const boxSolid = IconixtoData(0xe97f);
-  static const boxesSolid = IconixtoData(0xe980);
-  static const boySolid = IconixtoData(0xe981);
-  static const branchSolid = IconixtoData(0xe982);
-  static const breadSolid = IconixtoData(0xe983);
-  static const browserSolid = IconixtoData(0xe984);
-  static const bugSolid = IconixtoData(0xe985);
-  static const buildingSolid = IconixtoData(0xe986);
-  static const building2Solid = IconixtoData(0xe987);
-  static const busSolid = IconixtoData(0xe988);
-  static const cactusSolid = IconixtoData(0xe989);
-  static const cakeSolid = IconixtoData(0xe98a);
-  static const calculatorSolid = IconixtoData(0xe98b);
-  static const calendarSolid = IconixtoData(0xe98c);
-  static const calendarAddSolid = IconixtoData(0xe98d);
-  static const calendarAltSolid = IconixtoData(0xe98e);
-  static const calendarCrossSolid = IconixtoData(0xe98f);
-  static const calendarEditSolid = IconixtoData(0xe990);
-  static const calendarFavouriteSolid = IconixtoData(0xe991);
-  static const calendarFlightSolid = IconixtoData(0xe992);
-  static const calendarRemoveSolid = IconixtoData(0xe993);
-  static const calendarSyncSolid = IconixtoData(0xe994);
-  static const calendarTickSolid = IconixtoData(0xe995);
-  static const calendarTimeSolid = IconixtoData(0xe996);
-  static const cameraSolid = IconixtoData(0xe997);
-  static const cameraShutterSolid = IconixtoData(0xe998);
-  static const cameraSlashSolid = IconixtoData(0xe999);
-  static const candleHSolid = IconixtoData(0xe99a);
-  static const candleVSolid = IconixtoData(0xe99b);
-  static const carSolid = IconixtoData(0xe99c);
-  static const cardSolid = IconixtoData(0xe99d);
-  static const cardAddSolid = IconixtoData(0xe99e);
-  static const cardCrossSolid = IconixtoData(0xe99f);
-  static const cardEarnSolid = IconixtoData(0xe9a0);
-  static const cardRemoveSolid = IconixtoData(0xe9a1);
-  static const cardSpendSolid = IconixtoData(0xe9a2);
-  static const cardTickSolid = IconixtoData(0xe9a3);
-  static const caretDoubleDownSolid = IconixtoData(0xe9a4);
-  static const caretDoubleLeftSolid = IconixtoData(0xe9a5);
-  static const caretDoubleRightSolid = IconixtoData(0xe9a6);
-  static const caretDoubleUpSolid = IconixtoData(0xe9a7);
-  static const caretDownSolid = IconixtoData(0xe9a8);
-  static const caretLeftSolid = IconixtoData(0xe9a9);
-  static const caretRightSolid = IconixtoData(0xe9aa);
-  static const caretUpSolid = IconixtoData(0xe9ab);
-  static const carrotSolid = IconixtoData(0xe9ac);
-  static const cartSolid = IconixtoData(0xe9ad);
-  static const cartAddSolid = IconixtoData(0xe9ae);
-  static const cartCrossSolid = IconixtoData(0xe9af);
-  static const cartRemoveSolid = IconixtoData(0xe9b0);
-  static const cartTickSolid = IconixtoData(0xe9b1);
-  static const cCTVSolid = IconixtoData(0xe9b2);
-  static const cCTVAltSolid = IconixtoData(0xe9b3);
-  static const chairSolid = IconixtoData(0xe9b4);
-  static const chargerSolid = IconixtoData(0xe9b5);
-  static const chartSolid = IconixtoData(0xe9b6);
-  static const chartDownSolid = IconixtoData(0xe9b7);
-  static const chartUpSolid = IconixtoData(0xe9b8);
-  static const checkboxCheckedSolid = IconixtoData(0xe9b9);
-  static const checkboxEmptySolid = IconixtoData(0xe9ba);
-  static const checkboxMixedSolid = IconixtoData(0xe9bb);
-  static const checklistSolid = IconixtoData(0xe9bc);
-  static const cherrySolid = IconixtoData(0xe9bd);
-  static const chiliPepperSolid = IconixtoData(0xe9be);
-  static const christmasTreeSolid = IconixtoData(0xe9bf);
-  static const churchSolid = IconixtoData(0xe9c0);
-  static const clocheSolid = IconixtoData(0xe9c1);
-  static const clockSolid = IconixtoData(0xe9c2);
-  static const clockAlarmSolid = IconixtoData(0xe9c3);
-  static const clockSnoozeSolid = IconixtoData(0xe9c4);
-  static const closeSolid = IconixtoData(0xe9c5);
-  static const closeCircleSolid = IconixtoData(0xe9c6);
-  static const closeSquareSolid = IconixtoData(0xe9c7);
-  static const closedCaptionsSolid = IconixtoData(0xe9c8);
-  static const clothSolid = IconixtoData(0xe9c9);
-  static const cloudSolid = IconixtoData(0xe9ca);
-  static const cloudDownloadSolid = IconixtoData(0xe9cb);
-  static const cloudLightningSolid = IconixtoData(0xe9cc);
-  static const cloudOfflineSolid = IconixtoData(0xe9cd);
-  static const cloudPartlySunnySolid = IconixtoData(0xe9ce);
-  static const cloudRainSolid = IconixtoData(0xe9cf);
-  static const cloudSnowSolid = IconixtoData(0xe9d0);
-  static const cloudStormSolid = IconixtoData(0xe9d1);
-  static const cloudSyncSolid = IconixtoData(0xe9d2);
-  static const cloudTickSolid = IconixtoData(0xe9d3);
-  static const cloudTransferSolid = IconixtoData(0xe9d4);
-  static const cloudUploadSolid = IconixtoData(0xe9d5);
-  static const cloudsSolid = IconixtoData(0xe9d6);
-  static const clubSolid = IconixtoData(0xe9d7);
-  static const codeSolid = IconixtoData(0xe9d8);
-  static const codePcSolid = IconixtoData(0xe9d9);
-  static const coffeeBeanSolid = IconixtoData(0xe9da);
-  static const coinEuroSolid = IconixtoData(0xe9db);
-  static const coinPoundsSolid = IconixtoData(0xe9dc);
-  static const coinStarSwapSolid = IconixtoData(0xe9dd);
-  static const coinSwapSolid = IconixtoData(0xe9de);
-  static const coinsSolid = IconixtoData(0xe9df);
-  static const colorFilterSolid = IconixtoData(0xe9e0);
-  static const colorPickerSolid = IconixtoData(0xe9e1);
-  static const columnsSolid = IconixtoData(0xe9e2);
-  static const commandKeySolid = IconixtoData(0xe9e3);
-  static const componentSolid = IconixtoData(0xe9e4);
-  static const confettiSolid = IconixtoData(0xe9e5);
-  static const contactsSolid = IconixtoData(0xe9e6);
-  static const cookerSolid = IconixtoData(0xe9e7);
-  static const cookieSolid = IconixtoData(0xe9e8);
-  static const copySolid = IconixtoData(0xe9e9);
-  static const cropSolid = IconixtoData(0xe9ea);
-  static const cropRotateSolid = IconixtoData(0xe9eb);
-  static const crownSolid = IconixtoData(0xe9ec);
-  static const cssSolid = IconixtoData(0xe9ed);
-  static const cupSolid = IconixtoData(0xe9ee);
-  static const cupStrawSolid = IconixtoData(0xe9ef);
-  static const curlyBracketSolid = IconixtoData(0xe9f0);
-  static const cursorSolid = IconixtoData(0xe9f1);
-  static const cutSolid = IconixtoData(0xe9f2);
-  static const dashboardSolid = IconixtoData(0xe9f3);
-  static const databaseSolid = IconixtoData(0xe9f4);
-  static const desktopSolid = IconixtoData(0xe9f5);
-  static const desktopSettingsSolid = IconixtoData(0xe9f6);
-  static const developmentSolid = IconixtoData(0xe9f7);
-  static const devicesSolid = IconixtoData(0xe9f8);
-  static const diamondSolid = IconixtoData(0xe9f9);
-  static const diceSolid = IconixtoData(0xe9fa);
-  static const directionSolid = IconixtoData(0xe9fb);
-  static const discordSolid = IconixtoData(0xe9fc);
-  static const dislikeSolid = IconixtoData(0xe9fd);
-  static const dNASolid = IconixtoData(0xe9fe);
-  static const documentSolid = IconixtoData(0xe9ff);
-  static const documentChartSolid = IconixtoData(0xea00);
-  static const documentCodeSolid = IconixtoData(0xea01);
-  static const documentDownloadSolid = IconixtoData(0xea02);
-  static const documentLinkSolid = IconixtoData(0xea03);
-  static const documentStarSolid = IconixtoData(0xea04);
-  static const documentTickSolid = IconixtoData(0xea05);
-  static const documentUploadSolid = IconixtoData(0xea06);
-  static const dollarSolid = IconixtoData(0xea07);
-  static const dollarCoinSolid = IconixtoData(0xea08);
-  static const dollarSwapSolid = IconixtoData(0xea09);
-  static const doorSolid = IconixtoData(0xea0a);
-  static const dotsHSolid = IconixtoData(0xea0b);
-  static const dotsHCircleSolid = IconixtoData(0xea0c);
-  static const dotsVSolid = IconixtoData(0xea0d);
-  static const dotsVCircleSolid = IconixtoData(0xea0e);
-  static const dressSolid = IconixtoData(0xea0f);
-  static const dribbbleSolid = IconixtoData(0xea10);
-  static const dropCapSolid = IconixtoData(0xea11);
-  static const editSolid = IconixtoData(0xea12);
-  static const editAltSolid = IconixtoData(0xea13);
-  static const eggSolid = IconixtoData(0xea14);
-  static const eggCrackedSolid = IconixtoData(0xea15);
-  static const elementSolid = IconixtoData(0xea16);
-  static const emojiSolid = IconixtoData(0xea17);
-  static const emojiHappySolid = IconixtoData(0xea18);
-  static const emojiNeutralSolid = IconixtoData(0xea19);
-  static const emojiSadSolid = IconixtoData(0xea1a);
-  static const emojiSleepySolid = IconixtoData(0xea1b);
-  static const emojiWinkSolid = IconixtoData(0xea1c);
-  static const eraserSolid = IconixtoData(0xea1d);
-  static const ethereumSolid = IconixtoData(0xea1e);
-  static const euroSolid = IconixtoData(0xea1f);
-  static const euroSwapSolid = IconixtoData(0xea20);
-  static const explodeSolid = IconixtoData(0xea21);
-  static const exploreSolid = IconixtoData(0xea22);
-  static const exponentialSolid = IconixtoData(0xea23);
-  static const exportSolid = IconixtoData(0xea24);
-  static const eyeSolid = IconixtoData(0xea25);
-  static const eyeSlashSolid = IconixtoData(0xea26);
-  static const faceIdSolid = IconixtoData(0xea27);
-  static const facebookSolid = IconixtoData(0xea28);
-  static const facebook1Solid = IconixtoData(0xea29);
-  static const fanSolid = IconixtoData(0xea2a);
-  static const featherSolid = IconixtoData(0xea2b);
-  static const featherAddSolid = IconixtoData(0xea2c);
-  static const featherAISolid = IconixtoData(0xea2d);
-  static const figmaSolid = IconixtoData(0xea2e);
-  static const fileConvertSolid = IconixtoData(0xea2f);
-  static const fileRotateSolid = IconixtoData(0xea30);
-  static const filterSolid = IconixtoData(0xea31);
-  static const filterAltSolid = IconixtoData(0xea32);
-  static const filterAlt2Solid = IconixtoData(0xea33);
-  static const fingerprintSolid = IconixtoData(0xea34);
-  static const fireSolid = IconixtoData(0xea35);
-  static const firstAidSolid = IconixtoData(0xea36);
-  static const fishSolid = IconixtoData(0xea37);
-  static const fishBowlSolid = IconixtoData(0xea38);
-  static const flagSolid = IconixtoData(0xea39);
-  static const flagAltSolid = IconixtoData(0xea3a);
-  static const flashSolid = IconixtoData(0xea3b);
-  static const flashOffSolid = IconixtoData(0xea3c);
-  static const flattenSolid = IconixtoData(0xea3d);
-  static const flowerSolid = IconixtoData(0xea3e);
-  static const folderSolid = IconixtoData(0xea3f);
-  static const folderAddSolid = IconixtoData(0xea40);
-  static const folderDownloadSolid = IconixtoData(0xea41);
-  static const folderFavouriteSolid = IconixtoData(0xea42);
-  static const folderOpenSolid = IconixtoData(0xea43);
-  static const folderRemoveSolid = IconixtoData(0xea44);
-  static const folderSecuredSolid = IconixtoData(0xea45);
-  static const folderSyncSolid = IconixtoData(0xea46);
-  static const folderTickSolid = IconixtoData(0xea47);
-  static const folderTransferSolid = IconixtoData(0xea48);
-  static const folderUploadSolid = IconixtoData(0xea49);
-  static const folderZipSolid = IconixtoData(0xea4a);
-  static const footStepSolid = IconixtoData(0xea4b);
-  static const forkSolid = IconixtoData(0xea4c);
-  static const forkKnifeSolid = IconixtoData(0xea4d);
-  static const forkKnifeCrossedSolid = IconixtoData(0xea4e);
-  static const forkSpoonSolid = IconixtoData(0xea4f);
-  static const forwardSolid = IconixtoData(0xea50);
-  static const forward5sSolid = IconixtoData(0xea51);
-  static const forward10sSolid = IconixtoData(0xea52);
-  static const forwardCircleSolid = IconixtoData(0xea53);
-  static const fractionSolid = IconixtoData(0xea54);
-  static const frameSolid = IconixtoData(0xea55);
-  static const framerSolid = IconixtoData(0xea56);
-  static const friedEggSolid = IconixtoData(0xea57);
-  static const functionSolid = IconixtoData(0xea58);
-  static const gallerySolid = IconixtoData(0xea59);
-  static const galleryAddSolid = IconixtoData(0xea5a);
-  static const galleryCrossSolid = IconixtoData(0xea5b);
-  static const galleryRemoveSolid = IconixtoData(0xea5c);
-  static const galleryTickSolid = IconixtoData(0xea5d);
-  static const gameControlsSolid = IconixtoData(0xea5e);
-  static const gamepadSolid = IconixtoData(0xea5f);
-  static const gamepadScreenSolid = IconixtoData(0xea60);
-  static const gasSolid = IconixtoData(0xea61);
-  static const gemSolid = IconixtoData(0xea62);
-  static const genderBoySolid = IconixtoData(0xea63);
-  static const genderGirlSolid = IconixtoData(0xea64);
-  static const ghostSolid = IconixtoData(0xea65);
-  static const gIFSolid = IconixtoData(0xea66);
-  static const giftSolid = IconixtoData(0xea67);
-  static const girlSolid = IconixtoData(0xea68);
-  static const gitCommitSolid = IconixtoData(0xea69);
-  static const githubSolid = IconixtoData(0xea6a);
-  static const glassCupSolid = IconixtoData(0xea6b);
-  static const glassCupBrokenSolid = IconixtoData(0xea6c);
-  static const glassesSolid = IconixtoData(0xea6d);
-  static const glassesAltSolid = IconixtoData(0xea6e);
-  static const globeSolid = IconixtoData(0xea6f);
-  static const globeAltSolid = IconixtoData(0xea70);
-  static const golfCourseSolid = IconixtoData(0xea71);
-  static const googleSolid = IconixtoData(0xea72);
-  static const gpsSolid = IconixtoData(0xea73);
-  static const gpsSlashSolid = IconixtoData(0xea74);
-  static const graduationCapSolid = IconixtoData(0xea75);
-  static const grid1Solid = IconixtoData(0xea76);
-  static const grid2Solid = IconixtoData(0xea77);
-  static const grid3Solid = IconixtoData(0xea78);
-  static const groceryBasketSolid = IconixtoData(0xea79);
-  static const groupSolid = IconixtoData(0xea7a);
-  static const gunSolid = IconixtoData(0xea7b);
-  static const gymSolid = IconixtoData(0xea7c);
-  static const h1Solid = IconixtoData(0xea7d);
-  static const h2Solid = IconixtoData(0xea7e);
-  static const h3Solid = IconixtoData(0xea7f);
-  static const h4Solid = IconixtoData(0xea80);
-  static const h5Solid = IconixtoData(0xea81);
-  static const h6Solid = IconixtoData(0xea82);
-  static const hamburgerSolid = IconixtoData(0xea83);
-  static const hammerSolid = IconixtoData(0xea84);
-  static const handSolid = IconixtoData(0xea85);
-  static const hangerSolid = IconixtoData(0xea86);
-  static const hashtagSolid = IconixtoData(0xea87);
-  static const hatSolid = IconixtoData(0xea88);
-  static const hDRSolid = IconixtoData(0xea89);
-  static const headingSolid = IconixtoData(0xea8a);
-  static const headphoneSolid = IconixtoData(0xea8b);
-  static const headphoneSlashSolid = IconixtoData(0xea8c);
-  static const headsetSolid = IconixtoData(0xea8d);
-  static const heartSolid = IconixtoData(0xea8e);
-  static const heart1Solid = IconixtoData(0xea8f);
-  static const heartAddSolid = IconixtoData(0xea90);
-  static const heartArrowSolid = IconixtoData(0xea91);
-  static const heartBreakSolid = IconixtoData(0xea92);
-  static const heartbeatSolid = IconixtoData(0xea93);
-  static const heartbeatAltSolid = IconixtoData(0xea94);
-  static const heartsSolid = IconixtoData(0xea95);
-  static const heelsSolid = IconixtoData(0xea96);
-  static const helicopterSolid = IconixtoData(0xea97);
-  static const helmetSolid = IconixtoData(0xea98);
-  static const helpSolid = IconixtoData(0xea99);
-  static const hierarchySolid = IconixtoData(0xea9a);
-  static const historySolid = IconixtoData(0xea9b);
-  static const homeSolid = IconixtoData(0xea9c);
-  static const home2Solid = IconixtoData(0xea9d);
-  static const home3Solid = IconixtoData(0xea9e);
-  static const home4Solid = IconixtoData(0xea9f);
-  static const home5Solid = IconixtoData(0xeaa0);
-  static const hospitalSolid = IconixtoData(0xeaa1);
-  static const hourglassSolid = IconixtoData(0xeaa2);
-  static const html3Solid = IconixtoData(0xeaa3);
-  static const html5Solid = IconixtoData(0xeaa4);
-  static const hundredSolid = IconixtoData(0xeaa5);
-  static const imageAISolid = IconixtoData(0xeaa6);
-  static const imageEditSolid = IconixtoData(0xeaa7);
-  static const imageFilterSolid = IconixtoData(0xeaa8);
-  static const imageSearchSolid = IconixtoData(0xeaa9);
-  static const importSolid = IconixtoData(0xeaaa);
-  static const inboxSolid = IconixtoData(0xeaab);
-  static const inboxEmptySolid = IconixtoData(0xeaac);
-  static const inboxUnreadSolid = IconixtoData(0xeaad);
-  static const incognitoSolid = IconixtoData(0xeaae);
-  static const indentIncreaseSolid = IconixtoData(0xeaaf);
-  static const indentReduceSolid = IconixtoData(0xeab0);
-  static const infoSolid = IconixtoData(0xeab1);
-  static const infoTriangleSolid = IconixtoData(0xeab2);
-  static const instagramSolid = IconixtoData(0xeab3);
-  static const instanceSolid = IconixtoData(0xeab4);
-  static const islandSolid = IconixtoData(0xeab5);
-  static const japaneseSolid = IconixtoData(0xeab6);
-  static const javascriptSolid = IconixtoData(0xeab7);
-  static const jigsawPuzzleSolid = IconixtoData(0xeab8);
-  static const keySolid = IconixtoData(0xeab9);
-  static const keyAltSolid = IconixtoData(0xeaba);
-  static const keyboardSolid = IconixtoData(0xeabb);
-  static const kidneySolid = IconixtoData(0xeabc);
-  static const knightSolid = IconixtoData(0xeabd);
-  static const koreanSolid = IconixtoData(0xeabe);
-  static const lampSolid = IconixtoData(0xeabf);
-  static const lanscapeSolid = IconixtoData(0xeac0);
-  static const laptopSolid = IconixtoData(0xeac1);
-  static const layersSolid = IconixtoData(0xeac2);
-  static const layersAltSolid = IconixtoData(0xeac3);
-  static const leaderboardSolid = IconixtoData(0xeac4);
-  static const leafSolid = IconixtoData(0xeac5);
-  static const letterBlocksSolid = IconixtoData(0xeac6);
-  static const letterSpacingSolid = IconixtoData(0xeac7);
-  static const lightBulbSolid = IconixtoData(0xeac8);
-  static const lightBulbSlashSolid = IconixtoData(0xeac9);
-  static const lightbulbHangingSolid = IconixtoData(0xeaca);
-  static const lightningSolid = IconixtoData(0xeacb);
-  static const likeSolid = IconixtoData(0xeacc);
-  static const lineHeightSolid = IconixtoData(0xeacd);
-  static const linkSolid = IconixtoData(0xeace);
-  static const linkAltSolid = IconixtoData(0xeacf);
-  static const linkedinSolid = IconixtoData(0xead0);
-  static const liquidBottle1Solid = IconixtoData(0xead1);
-  static const liquidBottle2Solid = IconixtoData(0xead2);
-  static const listsSolid = IconixtoData(0xead3);
-  static const listsNumberedSolid = IconixtoData(0xead4);
-  static const litecoinSolid = IconixtoData(0xead5);
-  static const locationSolid = IconixtoData(0xead6);
-  static const locationAddSolid = IconixtoData(0xead7);
-  static const locationCrossSolid = IconixtoData(0xead8);
-  static const locationRemoveSolid = IconixtoData(0xead9);
-  static const locationSlashSolid = IconixtoData(0xeada);
-  static const locationTickSolid = IconixtoData(0xeadb);
-  static const lockSolid = IconixtoData(0xeadc);
-  static const lockAltSolid = IconixtoData(0xeadd);
-  static const lockAltOpenSolid = IconixtoData(0xeade);
-  static const lockOpenSolid = IconixtoData(0xeadf);
-  static const lockWarningSolid = IconixtoData(0xeae0);
-  static const lollipopSolid = IconixtoData(0xeae1);
-  static const loudspeakerSolid = IconixtoData(0xeae2);
-  static const lungsSolid = IconixtoData(0xeae3);
-  static const magicOrbSolid = IconixtoData(0xeae4);
-  static const magicWandSolid = IconixtoData(0xeae5);
-  static const magicWand2Solid = IconixtoData(0xeae6);
-  static const mailSolid = IconixtoData(0xeae7);
-  static const mailAddSolid = IconixtoData(0xeae8);
-  static const mailCrossSolid = IconixtoData(0xeae9);
-  static const mailInSolid = IconixtoData(0xeaea);
-  static const mailInfoSolid = IconixtoData(0xeaeb);
-  static const mailLockSolid = IconixtoData(0xeaec);
-  static const mailOutSolid = IconixtoData(0xeaed);
-  static const mailRemoveSolid = IconixtoData(0xeaee);
-  static const mailSettingsSolid = IconixtoData(0xeaef);
-  static const mailTickSolid = IconixtoData(0xeaf0);
-  static const mailTimeSolid = IconixtoData(0xeaf1);
-  static const mapSolid = IconixtoData(0xeaf2);
-  static const maskSolid = IconixtoData(0xeaf3);
-  static const mathsSolid = IconixtoData(0xeaf4);
-  static const mediaSolid = IconixtoData(0xeaf5);
-  static const medicineSolid = IconixtoData(0xeaf6);
-  static const menuSolid = IconixtoData(0xeaf7);
-  static const menuAltSolid = IconixtoData(0xeaf8);
-  static const menuAlt2Solid = IconixtoData(0xeaf9);
-  static const messageSolid = IconixtoData(0xeafa);
-  static const message1Solid = IconixtoData(0xeafb);
-  static const message3Solid = IconixtoData(0xeafc);
-  static const messageAddSolid = IconixtoData(0xeafd);
-  static const messageAddAltSolid = IconixtoData(0xeafe);
-  static const messageAltSolid = IconixtoData(0xeaff);
-  static const messageAlt1Solid = IconixtoData(0xeb00);
-  static const messageAlt2Solid = IconixtoData(0xeb01);
-  static const messageAlt3Solid = IconixtoData(0xeb02);
-  static const messageHelpSolid = IconixtoData(0xeb03);
-  static const messageQuestionSolid = IconixtoData(0xeb04);
-  static const messagesSolid = IconixtoData(0xeb05);
-  static const messengerSolid = IconixtoData(0xeb06);
-  static const microphoneSolid = IconixtoData(0xeb07);
-  static const microphone1Solid = IconixtoData(0xeb08);
-  static const microphoneAltSolid = IconixtoData(0xeb09);
-  static const microphoneSlashSolid = IconixtoData(0xeb0a);
-  static const microwaveSolid = IconixtoData(0xeb0b);
-  static const minusSolid = IconixtoData(0xeb0c);
-  static const minusCircleSolid = IconixtoData(0xeb0d);
-  static const minusSquareSolid = IconixtoData(0xeb0e);
-  static const mirrorScreenSolid = IconixtoData(0xeb0f);
-  static const moneySolid = IconixtoData(0xeb10);
-  static const money2Solid = IconixtoData(0xeb11);
-  static const money3Solid = IconixtoData(0xeb12);
-  static const moneyBagSolid = IconixtoData(0xeb13);
-  static const moonSolid = IconixtoData(0xeb14);
-  static const moonCloudSolid = IconixtoData(0xeb15);
-  static const moonSnowSolid = IconixtoData(0xeb16);
-  static const moonStarSolid = IconixtoData(0xeb17);
-  static const mosqueSolid = IconixtoData(0xeb18);
-  static const mountainSolid = IconixtoData(0xeb19);
-  static const mouseSolid = IconixtoData(0xeb1a);
-  static const mouseLeftSolid = IconixtoData(0xeb1b);
-  static const mouseRightSolid = IconixtoData(0xeb1c);
-  static const musicSolid = IconixtoData(0xeb1d);
-  static const musicNoteSolid = IconixtoData(0xeb1e);
-  static const nairaSolid = IconixtoData(0xeb1f);
-  static const nairaCoinSolid = IconixtoData(0xeb20);
-  static const nairaSwapSolid = IconixtoData(0xeb21);
-  static const networkSolid = IconixtoData(0xeb22);
-  static const networkCrossSolid = IconixtoData(0xeb23);
-  static const nextSolid = IconixtoData(0xeb24);
-  static const nextCircleSolid = IconixtoData(0xeb25);
-  static const nftSolid = IconixtoData(0xeb26);
-  static const nftAddSolid = IconixtoData(0xeb27);
-  static const nftCrossSolid = IconixtoData(0xeb28);
-  static const nftFavouriteSolid = IconixtoData(0xeb29);
-  static const nftProfileSolid = IconixtoData(0xeb2a);
-  static const nftRemoveSolid = IconixtoData(0xeb2b);
-  static const nftTickSolid = IconixtoData(0xeb2c);
-  static const noteSolid = IconixtoData(0xeb2d);
-  static const notificationSolid = IconixtoData(0xeb2e);
-  static const notificationSlashSolid = IconixtoData(0xeb2f);
-  static const notificationUnreadSolid = IconixtoData(0xeb30);
-  static const onionSlicedSolid = IconixtoData(0xeb31);
-  static const openLinkSolid = IconixtoData(0xeb32);
-  static const optionKeySolid = IconixtoData(0xeb33);
-  static const orangeSolid = IconixtoData(0xeb34);
-  static const paintBrushSolid = IconixtoData(0xeb35);
-  static const paintBrush1Solid = IconixtoData(0xeb36);
-  static const paintBucketSolid = IconixtoData(0xeb37);
-  static const paletteSolid = IconixtoData(0xeb38);
-  static const panSolid = IconixtoData(0xeb39);
-  static const panoramaImageSolid = IconixtoData(0xeb3a);
-  static const paperCupSolid = IconixtoData(0xeb3b);
-  static const pasteSolid = IconixtoData(0xeb3c);
-  static const pasteTickSolid = IconixtoData(0xeb3d);
-  static const pauseSolid = IconixtoData(0xeb3e);
-  static const pauseCircleSolid = IconixtoData(0xeb3f);
-  static const pcSpeakerSolid = IconixtoData(0xeb40);
-  static const penBeizerSolid = IconixtoData(0xeb41);
-  static const penSignatureSolid = IconixtoData(0xeb42);
-  static const penToolSolid = IconixtoData(0xeb43);
-  static const percentageSolid = IconixtoData(0xeb44);
-  static const percentageCircleSolid = IconixtoData(0xeb45);
-  static const percentageSquareSolid = IconixtoData(0xeb46);
-  static const phoneVibrateSolid = IconixtoData(0xeb47);
-  static const pieChartSolid = IconixtoData(0xeb48);
-  static const pillSolid = IconixtoData(0xeb49);
-  static const pinSolid = IconixtoData(0xeb4a);
-  static const pinterestSolid = IconixtoData(0xeb4b);
-  static const pizzaSliceSolid = IconixtoData(0xeb4c);
-  static const planetSolid = IconixtoData(0xeb4d);
-  static const planet2Solid = IconixtoData(0xeb4e);
-  static const plantSolid = IconixtoData(0xeb4f);
-  static const plant2Solid = IconixtoData(0xeb50);
-  static const playSolid = IconixtoData(0xeb51);
-  static const playCircleSolid = IconixtoData(0xeb52);
-  static const playbackSolid = IconixtoData(0xeb53);
-  static const playlistSolid = IconixtoData(0xeb54);
-  static const playlistAddSolid = IconixtoData(0xeb55);
-  static const polygonSolid = IconixtoData(0xeb56);
-  static const popscicleSolid = IconixtoData(0xeb57);
-  static const potSolid = IconixtoData(0xeb58);
-  static const potraitSolid = IconixtoData(0xeb59);
-  static const poundsSolid = IconixtoData(0xeb5a);
-  static const poundsSwapSolid = IconixtoData(0xeb5b);
-  static const powerButtonSolid = IconixtoData(0xeb5c);
-  static const pressingIronSolid = IconixtoData(0xeb5d);
-  static const previousSolid = IconixtoData(0xeb5e);
-  static const previousCircleSolid = IconixtoData(0xeb5f);
-  static const printerSolid = IconixtoData(0xeb60);
-  static const proccessorSolid = IconixtoData(0xeb61);
-  static const pullRequestSolid = IconixtoData(0xeb62);
-  static const pullSwitchOffSolid = IconixtoData(0xeb63);
-  static const pullSwitchOnSolid = IconixtoData(0xeb64);
-  static const qouteSingleSolid = IconixtoData(0xeb65);
-  static const qrCodeSolid = IconixtoData(0xeb66);
-  static const quoteDoubleSolid = IconixtoData(0xeb67);
-  static const radiationSolid = IconixtoData(0xeb68);
-  static const radioButtonSolid = IconixtoData(0xeb69);
-  static const radioButtonSelectedSolid = IconixtoData(0xeb6a);
-  static const rainDropSolid = IconixtoData(0xeb6b);
-  static const recieveMoneySolid = IconixtoData(0xeb6c);
-  static const recordSolid = IconixtoData(0xeb6d);
-  static const recordCircleSolid = IconixtoData(0xeb6e);
-  static const recycleSolid = IconixtoData(0xeb6f);
-  static const redoSolid = IconixtoData(0xeb70);
-  static const repeatSolid = IconixtoData(0xeb71);
-  static const repeatOnceSolid = IconixtoData(0xeb72);
-  static const returnKeySolid = IconixtoData(0xeb73);
-  static const riceBowlSolid = IconixtoData(0xeb74);
-  static const rockectSolid = IconixtoData(0xeb75);
-  static const rockectAltSolid = IconixtoData(0xeb76);
-  static const rollerPaintBrushSolid = IconixtoData(0xeb77);
-  static const roundBottomFlaskSolid = IconixtoData(0xeb78);
-  static const routeSolid = IconixtoData(0xeb79);
-  static const routeSignSolid = IconixtoData(0xeb7a);
-  static const rowsSolid = IconixtoData(0xeb7b);
-  static const rulerSolid = IconixtoData(0xeb7c);
-  static const saveSolid = IconixtoData(0xeb7d);
-  static const scanSolid = IconixtoData(0xeb7e);
-  static const screenshotSolid = IconixtoData(0xeb7f);
-  static const searchSolid = IconixtoData(0xeb80);
-  static const searchAltSolid = IconixtoData(0xeb81);
-  static const searchListSolid = IconixtoData(0xeb82);
-  static const searchZoomInSolid = IconixtoData(0xeb83);
-  static const searchZoomOutSolid = IconixtoData(0xeb84);
-  static const sendSolid = IconixtoData(0xeb85);
-  static const sendAISolid = IconixtoData(0xeb86);
-  static const sendAltSolid = IconixtoData(0xeb87);
-  static const sendMoneySolid = IconixtoData(0xeb88);
-  static const settingsSolid = IconixtoData(0xeb89);
-  static const settingsAISolid = IconixtoData(0xeb8a);
-  static const settingsAltSolid = IconixtoData(0xeb8b);
-  static const shareSolid = IconixtoData(0xeb8c);
-  static const shieldSolid = IconixtoData(0xeb8d);
-  static const shieldLightningSolid = IconixtoData(0xeb8e);
-  static const shieldSecuritySolid = IconixtoData(0xeb8f);
-  static const shieldTickSolid = IconixtoData(0xeb90);
-  static const shieldWarningSolid = IconixtoData(0xeb91);
-  static const shipSolid = IconixtoData(0xeb92);
-  static const shopSolid = IconixtoData(0xeb93);
-  static const showerSolid = IconixtoData(0xeb94);
-  static const shuffleSolid = IconixtoData(0xeb95);
-  static const sidebarLeftSolid = IconixtoData(0xeb96);
-  static const sidebarRightSolid = IconixtoData(0xeb97);
-  static const signinSolid = IconixtoData(0xeb98);
-  static const signoutSolid = IconixtoData(0xeb99);
-  static const simCardSolid = IconixtoData(0xeb9a);
-  static const skullSolid = IconixtoData(0xeb9b);
-  static const slackSolid = IconixtoData(0xeb9c);
-  static const slideshowSolid = IconixtoData(0xeb9d);
-  static const smartViewSolid = IconixtoData(0xeb9e);
-  static const smartphoneSolid = IconixtoData(0xeb9f);
-  static const smartphoneChargeSolid = IconixtoData(0xeba0);
-  static const smartphoneRotateHSolid = IconixtoData(0xeba1);
-  static const smartphoneRotateVSolid = IconixtoData(0xeba2);
-  static const smartphoneSyncSolid = IconixtoData(0xeba3);
-  static const snapchatSolid = IconixtoData(0xeba4);
-  static const snowSolid = IconixtoData(0xeba5);
-  static const soccerPitchSolid = IconixtoData(0xeba6);
-  static const sockSolid = IconixtoData(0xeba7);
-  static const sofaSolid = IconixtoData(0xeba8);
-  static const solanaSolid = IconixtoData(0xeba9);
-  static const sortSolid = IconixtoData(0xebaa);
-  static const sortAscendingSolid = IconixtoData(0xebab);
-  static const sortDescendingSolid = IconixtoData(0xebac);
-  static const spaceshipSolid = IconixtoData(0xebad);
-  static const spaceshipStandingSolid = IconixtoData(0xebae);
-  static const spadeSolid = IconixtoData(0xebaf);
-  static const speakerSolid = IconixtoData(0xebb0);
-  static const speakersSolid = IconixtoData(0xebb1);
-  static const speedometerSolid = IconixtoData(0xebb2);
-  static const spiceContainerSolid = IconixtoData(0xebb3);
-  static const spiceContainer2Solid = IconixtoData(0xebb4);
-  static const squareRootSolid = IconixtoData(0xebb5);
-  static const squeezeBottleSolid = IconixtoData(0xebb6);
-  static const stampSolid = IconixtoData(0xebb7);
-  static const starSolid = IconixtoData(0xebb8);
-  static const starsSolid = IconixtoData(0xebb9);
-  static const starsShinySolid = IconixtoData(0xebba);
-  static const stethoscopeSolid = IconixtoData(0xebbb);
-  static const stickerSolid = IconixtoData(0xebbc);
-  static const stopSolid = IconixtoData(0xebbd);
-  static const stopCircleSolid = IconixtoData(0xebbe);
-  static const stopwatchSolid = IconixtoData(0xebbf);
-  static const suitcaseSolid = IconixtoData(0xebc0);
-  static const sunSolid = IconixtoData(0xebc1);
-  static const sunRiseSolid = IconixtoData(0xebc2);
-  static const sunSetSolid = IconixtoData(0xebc3);
-  static const supportSolid = IconixtoData(0xebc4);
-  static const supportDollarSolid = IconixtoData(0xebc5);
-  static const sweetSolid = IconixtoData(0xebc6);
-  static const swimmingGogglesSolid = IconixtoData(0xebc7);
-  static const switchCameraSolid = IconixtoData(0xebc8);
-  static const switchOffSolid = IconixtoData(0xebc9);
-  static const switchOnSolid = IconixtoData(0xebca);
-  static const swordSolid = IconixtoData(0xebcb);
-  static const swordShieldSolid = IconixtoData(0xebcc);
-  static const swordsSolid = IconixtoData(0xebcd);
-  static const syncSolid = IconixtoData(0xebce);
-  static const syringeSolid = IconixtoData(0xebcf);
-  static const tableSolid = IconixtoData(0xebd0);
-  static const table1Solid = IconixtoData(0xebd1);
-  static const tableTennisSolid = IconixtoData(0xebd2);
-  static const tabletHSolid = IconixtoData(0xebd3);
-  static const tabletVSolid = IconixtoData(0xebd4);
-  static const tacosSolid = IconixtoData(0xebd5);
-  static const tagSolid = IconixtoData(0xebd6);
-  static const targetSolid = IconixtoData(0xebd7);
-  static const telegramSolid = IconixtoData(0xebd8);
-  static const terminalSolid = IconixtoData(0xebd9);
-  static const terminalPcSolid = IconixtoData(0xebda);
-  static const tetherUsdtSolid = IconixtoData(0xebdb);
-  static const textSolid = IconixtoData(0xebdc);
-  static const textAltSolid = IconixtoData(0xebdd);
-  static const textBoldSolid = IconixtoData(0xebde);
-  static const textCenterSolid = IconixtoData(0xebdf);
-  static const textCharacterSolid = IconixtoData(0xebe0);
-  static const textItalicsSolid = IconixtoData(0xebe1);
-  static const textJustifySolid = IconixtoData(0xebe2);
-  static const textLeftAlignSolid = IconixtoData(0xebe3);
-  static const textRightAlignSolid = IconixtoData(0xebe4);
-  static const textStrikeThroughSolid = IconixtoData(0xebe5);
-  static const textSuperscriptSolid = IconixtoData(0xebe6);
-  static const textUnderlineSolid = IconixtoData(0xebe7);
-  static const textUnderscriptSolid = IconixtoData(0xebe8);
-  static const themeSolid = IconixtoData(0xebe9);
-  static const thermometerColdSolid = IconixtoData(0xebea);
-  static const thermometerHotSolid = IconixtoData(0xebeb);
-  static const thermometerReadingSolid = IconixtoData(0xebec);
-  static const threadsSolid = IconixtoData(0xebed);
-  static const tickSolid = IconixtoData(0xebee);
-  static const tickCircleSolid = IconixtoData(0xebef);
-  static const ticketSolid = IconixtoData(0xebf0);
-  static const ticketStarSolid = IconixtoData(0xebf1);
-  static const tiktokSolid = IconixtoData(0xebf2);
-  static const tissueSolid = IconixtoData(0xebf3);
-  static const toothSolid = IconixtoData(0xebf4);
-  static const totthbrushSolid = IconixtoData(0xebf5);
-  static const towerCraneSolid = IconixtoData(0xebf6);
-  static const trainSolid = IconixtoData(0xebf7);
-  static const trashSolid = IconixtoData(0xebf8);
-  static const trashAltSolid = IconixtoData(0xebf9);
-  static const travelingBoxSolid = IconixtoData(0xebfa);
-  static const treeSolid = IconixtoData(0xebfb);
-  static const tree2Solid = IconixtoData(0xebfc);
-  static const trophySolid = IconixtoData(0xebfd);
-  static const truckSolid = IconixtoData(0xebfe);
-  static const truckAddSolid = IconixtoData(0xebff);
-  static const truckCrossSolid = IconixtoData(0xec00);
-  static const truckMinusSolid = IconixtoData(0xec01);
-  static const truckSpeedSolid = IconixtoData(0xec02);
-  static const truckTickSolid = IconixtoData(0xec03);
-  static const truckTimeSolid = IconixtoData(0xec04);
-  static const tvSolid = IconixtoData(0xec05);
-  static const twitterSolid = IconixtoData(0xec06);
-  static const umbrellaSolid = IconixtoData(0xec07);
-  static const undoSolid = IconixtoData(0xec08);
-  static const unlinkSolid = IconixtoData(0xec09);
-  static const unlinkAltSolid = IconixtoData(0xec0a);
-  static const userSolid = IconixtoData(0xec0b);
-  static const userAddSolid = IconixtoData(0xec0c);
-  static const userCircleSolid = IconixtoData(0xec0d);
-  static const userCrossSolid = IconixtoData(0xec0e);
-  static const userGroupSolid = IconixtoData(0xec0f);
-  static const userHeartSolid = IconixtoData(0xec10);
-  static const userRemoveSolid = IconixtoData(0xec11);
-  static const userSettingsSolid = IconixtoData(0xec12);
-  static const userShieldSolid = IconixtoData(0xec13);
-  static const userStorySolid = IconixtoData(0xec14);
-  static const userTickSolid = IconixtoData(0xec15);
-  static const usersSolid = IconixtoData(0xec16);
-  static const variablesSolid = IconixtoData(0xec17);
-  static const verifiedSolid = IconixtoData(0xec18);
-  static const videoSolid = IconixtoData(0xec19);
-  static const video1Solid = IconixtoData(0xec1a);
-  static const videoAltSolid = IconixtoData(0xec1b);
-  static const videoSlashSolid = IconixtoData(0xec1c);
-  static const voiceNoteSolid = IconixtoData(0xec1d);
-  static const volleyballSolid = IconixtoData(0xec1e);
-  static const volumeSolid = IconixtoData(0xec1f);
-  static const volumeDecreaseSolid = IconixtoData(0xec20);
-  static const volumeHighSolid = IconixtoData(0xec21);
-  static const volumeIncreaseSolid = IconixtoData(0xec22);
-  static const volumeLowSolid = IconixtoData(0xec23);
-  static const volumeMuteSolid = IconixtoData(0xec24);
-  static const volumeSlashSolid = IconixtoData(0xec25);
-  static const vRSolid = IconixtoData(0xec26);
-  static const vRChargeSolid = IconixtoData(0xec27);
-  static const vRConnectSolid = IconixtoData(0xec28);
-  static const vRScreenSolid = IconixtoData(0xec29);
-  static const walletSolid = IconixtoData(0xec2a);
-  static const walletAddSolid = IconixtoData(0xec2b);
-  static const walletCheckSolid = IconixtoData(0xec2c);
-  static const walletCrossSolid = IconixtoData(0xec2d);
-  static const walletFundSolid = IconixtoData(0xec2e);
-  static const walletRemoveSolid = IconixtoData(0xec2f);
-  static const walletWithdrawSolid = IconixtoData(0xec30);
-  static const washingMachineSolid = IconixtoData(0xec31);
-  static const weighingScaleSolid = IconixtoData(0xec32);
-  static const whatsappSolid = IconixtoData(0xec33);
-  static const wheelchairSolid = IconixtoData(0xec34);
-  static const wifiSolid = IconixtoData(0xec35);
-  static const wifiNoInternetSolid = IconixtoData(0xec36);
-  static const windSolid = IconixtoData(0xec37);
-  static const windowsSolid = IconixtoData(0xec38);
-  static const wristwatchRoundSolid = IconixtoData(0xec39);
-  static const wristwatchSquareSolid = IconixtoData(0xec3a);
-  static const writeAISolid = IconixtoData(0xec3b);
-  static const xSolid = IconixtoData(0xec3c);
-  static const youtubeSolid = IconixtoData(0xec3d);
-  static const zoomSolid = IconixtoData(0xec3e);
-  static const addCircle = IconixtoData(0xec3f);
-  static const addSquare = IconixtoData(0xec40);
-  static const add = IconixtoData(0xec41);
-  static const aI = IconixtoData(0xec42);
-  static const airplaneLand = IconixtoData(0xec43);
-  static const airplaneTakeOff = IconixtoData(0xec44);
-  static const airplane = IconixtoData(0xec45);
-  static const airpods = IconixtoData(0xec46);
-  static const alien = IconixtoData(0xec47);
-  static const anchor = IconixtoData(0xec48);
-  static const android = IconixtoData(0xec49);
-  static const appleFruit = IconixtoData(0xec4a);
-  static const apple = IconixtoData(0xec4b);
-  static const arabic = IconixtoData(0xec4c);
-  static const arrowAllSides = IconixtoData(0xec4d);
-  static const arrowBottomLeft = IconixtoData(0xec4e);
-  static const arrowBottomRight = IconixtoData(0xec4f);
-  static const arrowCircleDown = IconixtoData(0xec50);
-  static const arrowCircleLeft = IconixtoData(0xec51);
-  static const arrowCircleRight = IconixtoData(0xec52);
-  static const arrowCircleUp = IconixtoData(0xec53);
-  static const arrowDownAlt = IconixtoData(0xec54);
-  static const arrowDown = IconixtoData(0xec55);
-  static const arrowFarDown = IconixtoData(0xec56);
-  static const arrowFarLeft = IconixtoData(0xec57);
-  static const arrowFarRight = IconixtoData(0xec58);
-  static const arrowFarUp = IconixtoData(0xec59);
-  static const arrowInOut = IconixtoData(0xec5a);
-  static const arrowInwardsAlt = IconixtoData(0xec5b);
-  static const arrowInwardsSideways = IconixtoData(0xec5c);
-  static const arrowInwards = IconixtoData(0xec5d);
-  static const arrowLeft2 = IconixtoData(0xec5e);
-  static const arrowLeftAlt = IconixtoData(0xec5f);
-  static const arrowLeftRight1 = IconixtoData(0xec60);
-  static const arrowLeftRight2 = IconixtoData(0xec61);
-  static const arrowLeftRight = IconixtoData(0xec62);
-  static const arrowLeft = IconixtoData(0xec63);
-  static const arrowOutwardsAlt = IconixtoData(0xec64);
-  static const arrowOutwardsSideways = IconixtoData(0xec65);
-  static const arrowOutwards = IconixtoData(0xec66);
-  static const arrowRight2 = IconixtoData(0xec67);
-  static const arrowRightAlt = IconixtoData(0xec68);
-  static const arrowRight = IconixtoData(0xec69);
-  static const arrowRotateLeft = IconixtoData(0xec6a);
-  static const arrowRotateRight = IconixtoData(0xec6b);
-  static const arrowShoot = IconixtoData(0xec6c);
-  static const arrowSquareDown1 = IconixtoData(0xec6d);
-  static const arrowSquareDown = IconixtoData(0xec6e);
-  static const arrowSquareLeft1 = IconixtoData(0xec6f);
-  static const arrowSquareLeft = IconixtoData(0xec70);
-  static const arrowSquareRight1 = IconixtoData(0xec71);
-  static const arrowSquareRight = IconixtoData(0xec72);
-  static const arrowSquareUp1 = IconixtoData(0xec73);
-  static const arrowSquareUp = IconixtoData(0xec74);
-  static const arrowTopBottom = IconixtoData(0xec75);
-  static const arrowTopLeft = IconixtoData(0xec76);
-  static const arrowTopRight = IconixtoData(0xec77);
-  static const arrowUpAlt = IconixtoData(0xec78);
-  static const arrowUp = IconixtoData(0xec79);
-  static const at = IconixtoData(0xec7a);
-  static const atlas = IconixtoData(0xec7b);
-  static const attachment = IconixtoData(0xec7c);
-  static const backspace = IconixtoData(0xec7d);
-  static const backward5s = IconixtoData(0xec7e);
-  static const backward10s = IconixtoData(0xec7f);
-  static const backward = IconixtoData(0xec80);
-  static const backwardsCircle = IconixtoData(0xec81);
-  static const badge2nd = IconixtoData(0xec82);
-  static const badge3rd = IconixtoData(0xec83);
-  static const badge = IconixtoData(0xec84);
-  static const bag2 = IconixtoData(0xec85);
-  static const bag3 = IconixtoData(0xec86);
-  static const bagBow = IconixtoData(0xec87);
-  static const bag = IconixtoData(0xec88);
-  static const bagde1st = IconixtoData(0xec89);
-  static const ball = IconixtoData(0xec8a);
-  static const baloon = IconixtoData(0xec8b);
-  static const bank = IconixtoData(0xec8c);
-  static const barsH = IconixtoData(0xec8d);
-  static const barsV = IconixtoData(0xec8e);
-  static const baseball = IconixtoData(0xec8f);
-  static const batteryH25 = IconixtoData(0xec90);
-  static const batteryH50 = IconixtoData(0xec91);
-  static const batteryH75 = IconixtoData(0xec92);
-  static const batteryH100 = IconixtoData(0xec93);
-  static const batteryHCharging = IconixtoData(0xec94);
-  static const batteryH = IconixtoData(0xec95);
-  static const batteryV25 = IconixtoData(0xec96);
-  static const batteryV50 = IconixtoData(0xec97);
-  static const batteryV75 = IconixtoData(0xec98);
-  static const batteryV100 = IconixtoData(0xec99);
-  static const batteryVCharging = IconixtoData(0xec9a);
-  static const batteryV = IconixtoData(0xec9b);
-  static const bed = IconixtoData(0xec9c);
-  static const beerCup = IconixtoData(0xec9d);
-  static const behance = IconixtoData(0xec9e);
-  static const beizerCurve = IconixtoData(0xec9f);
-  static const bicycle = IconixtoData(0xeca0);
-  static const bikini = IconixtoData(0xeca1);
-  static const binance = IconixtoData(0xeca2);
-  static const bitcoinSwap = IconixtoData(0xeca3);
-  static const bitcoin = IconixtoData(0xeca4);
-  static const blockAlt = IconixtoData(0xeca5);
-  static const block = IconixtoData(0xeca6);
-  static const bluetooth = IconixtoData(0xeca7);
-  static const blushBrush1 = IconixtoData(0xeca8);
-  static const blushBrush = IconixtoData(0xeca9);
-  static const boat = IconixtoData(0xecaa);
-  static const bomb = IconixtoData(0xecab);
-  static const bones = IconixtoData(0xecac);
-  static const bookLibrary = IconixtoData(0xecad);
-  static const bookOpen = IconixtoData(0xecae);
-  static const book = IconixtoData(0xecaf);
-  static const bookmarkAdd = IconixtoData(0xecb0);
-  static const bookmarkStar = IconixtoData(0xecb1);
-  static const bookmark = IconixtoData(0xecb2);
-  static const bookmarks = IconixtoData(0xecb3);
-  static const boot = IconixtoData(0xecb4);
-  static const borderAllSides = IconixtoData(0xecb5);
-  static const borderBottom = IconixtoData(0xecb6);
-  static const borderLeft = IconixtoData(0xecb7);
-  static const borderRight = IconixtoData(0xecb8);
-  static const borderTop = IconixtoData(0xecb9);
-  static const bot = IconixtoData(0xecba);
-  static const bottleWine = IconixtoData(0xecbb);
-  static const bow = IconixtoData(0xecbc);
-  static const bowlingBallPin = IconixtoData(0xecbd);
-  static const bowlingBall = IconixtoData(0xecbe);
-  static const box = IconixtoData(0xecbf);
-  static const boxes = IconixtoData(0xecc0);
-  static const boy = IconixtoData(0xecc1);
-  static const bracelet1 = IconixtoData(0xecc2);
-  static const bracelet = IconixtoData(0xecc3);
-  static const branch = IconixtoData(0xecc4);
-  static const bread = IconixtoData(0xecc5);
-  static const browser = IconixtoData(0xecc6);
-  static const bug = IconixtoData(0xecc7);
-  static const building2 = IconixtoData(0xecc8);
-  static const building = IconixtoData(0xecc9);
-  static const bus = IconixtoData(0xecca);
-  static const cactus = IconixtoData(0xeccb);
-  static const cake = IconixtoData(0xeccc);
-  static const calculator = IconixtoData(0xeccd);
-  static const calendarAdd = IconixtoData(0xecce);
-  static const calendarAlt = IconixtoData(0xeccf);
-  static const calendarEdit1 = IconixtoData(0xecd0);
-  static const calendarEdit2 = IconixtoData(0xecd1);
-  static const calendarEdit3 = IconixtoData(0xecd2);
-  static const calendarEdit = IconixtoData(0xecd3);
-  static const calendarFavourite = IconixtoData(0xecd4);
-  static const calendarFlight = IconixtoData(0xecd5);
-  static const calendarSync = IconixtoData(0xecd6);
-  static const calendarTime = IconixtoData(0xecd7);
-  static const calendar = IconixtoData(0xecd8);
-  static const call1 = IconixtoData(0xecd9);
-  static const callAdd1 = IconixtoData(0xecda);
-  static const callAdd = IconixtoData(0xecdb);
-  static const callBlock1 = IconixtoData(0xecdc);
-  static const callBlock = IconixtoData(0xecdd);
-  static const callCross1 = IconixtoData(0xecde);
-  static const callCross = IconixtoData(0xecdf);
-  static const callIncoming1 = IconixtoData(0xece0);
-  static const callIncoming = IconixtoData(0xece1);
-  static const callOutgoing1 = IconixtoData(0xece2);
-  static const callOutgoing = IconixtoData(0xece3);
-  static const callRemove1 = IconixtoData(0xece4);
-  static const callRemove = IconixtoData(0xece5);
-  static const callRinging1 = IconixtoData(0xece6);
-  static const callRinging = IconixtoData(0xece7);
-  static const callSlash1 = IconixtoData(0xece8);
-  static const callSlash = IconixtoData(0xece9);
-  static const callTick1 = IconixtoData(0xecea);
-  static const callTick = IconixtoData(0xeceb);
-  static const call = IconixtoData(0xecec);
-  static const cameraShutter = IconixtoData(0xeced);
-  static const cameraSlash = IconixtoData(0xecee);
-  static const camera = IconixtoData(0xecef);
-  static const candle1 = IconixtoData(0xecf0);
-  static const candleH = IconixtoData(0xecf1);
-  static const candleV = IconixtoData(0xecf2);
-  static const candle = IconixtoData(0xecf3);
-  static const car = IconixtoData(0xecf4);
-  static const cardAdd = IconixtoData(0xecf5);
-  static const cardCross = IconixtoData(0xecf6);
-  static const cardEarn = IconixtoData(0xecf7);
-  static const cardRemove = IconixtoData(0xecf8);
-  static const cardSpend = IconixtoData(0xecf9);
-  static const cardTick = IconixtoData(0xecfa);
-  static const card = IconixtoData(0xecfb);
-  static const caretDoubleDown = IconixtoData(0xecfc);
-  static const caretDoubleLeft = IconixtoData(0xecfd);
-  static const caretDoubleRight = IconixtoData(0xecfe);
-  static const caretDoubleUp = IconixtoData(0xecff);
-  static const caretDown = IconixtoData(0xed00);
-  static const caretLeft = IconixtoData(0xed01);
-  static const caretRight = IconixtoData(0xed02);
-  static const caretUp = IconixtoData(0xed03);
-  static const carrot = IconixtoData(0xed04);
-  static const cartAdd = IconixtoData(0xed05);
-  static const cartCross = IconixtoData(0xed06);
-  static const cartRemove = IconixtoData(0xed07);
-  static const cartTick = IconixtoData(0xed08);
-  static const cart = IconixtoData(0xed09);
-  static const cCTVAlt = IconixtoData(0xed0a);
-  static const cCTV = IconixtoData(0xed0b);
-  static const chair = IconixtoData(0xed0c);
-  static const charger = IconixtoData(0xed0d);
-  static const chartDown = IconixtoData(0xed0e);
-  static const chartUp = IconixtoData(0xed0f);
-  static const chart = IconixtoData(0xed10);
-  static const checkboxChecked = IconixtoData(0xed11);
-  static const checkboxEmpty = IconixtoData(0xed12);
-  static const checkboxMixed = IconixtoData(0xed13);
-  static const checklist = IconixtoData(0xed14);
-  static const cherry = IconixtoData(0xed15);
-  static const chiliPepper = IconixtoData(0xed16);
-  static const christmasTree = IconixtoData(0xed17);
-  static const church = IconixtoData(0xed18);
-  static const cloche = IconixtoData(0xed19);
-  static const clockAlarm = IconixtoData(0xed1a);
-  static const clockSnooze = IconixtoData(0xed1b);
-  static const clock = IconixtoData(0xed1c);
-  static const closeCircle = IconixtoData(0xed1d);
-  static const closeSquare = IconixtoData(0xed1e);
-  static const close = IconixtoData(0xed1f);
-  static const closedCaptions = IconixtoData(0xed20);
-  static const cloth = IconixtoData(0xed21);
-  static const cloudDownload = IconixtoData(0xed22);
-  static const cloudLightning = IconixtoData(0xed23);
-  static const cloudOffline = IconixtoData(0xed24);
-  static const cloudPartlySunny = IconixtoData(0xed25);
-  static const cloudRain = IconixtoData(0xed26);
-  static const cloudSnow = IconixtoData(0xed27);
-  static const cloudStorm = IconixtoData(0xed28);
-  static const cloudSync = IconixtoData(0xed29);
-  static const cloudTick = IconixtoData(0xed2a);
-  static const cloudTransfer = IconixtoData(0xed2b);
-  static const cloudUpload = IconixtoData(0xed2c);
-  static const cloud = IconixtoData(0xed2d);
-  static const clouds = IconixtoData(0xed2e);
-  static const club = IconixtoData(0xed2f);
-  static const codePc = IconixtoData(0xed30);
-  static const code = IconixtoData(0xed31);
-  static const coffeeBean = IconixtoData(0xed32);
-  static const coinEuro = IconixtoData(0xed33);
-  static const coinPounds = IconixtoData(0xed34);
-  static const coinStarSwap = IconixtoData(0xed35);
-  static const coinSwap = IconixtoData(0xed36);
-  static const coins = IconixtoData(0xed37);
-  static const colorFilter = IconixtoData(0xed38);
-  static const colorPicker = IconixtoData(0xed39);
-  static const columns = IconixtoData(0xed3a);
-  static const comb1 = IconixtoData(0xed3b);
-  static const comb = IconixtoData(0xed3c);
-  static const commandKey = IconixtoData(0xed3d);
-  static const component = IconixtoData(0xed3e);
-  static const confetti = IconixtoData(0xed3f);
-  static const contacts = IconixtoData(0xed40);
-  static const cooker = IconixtoData(0xed41);
-  static const cookie = IconixtoData(0xed42);
-  static const copy = IconixtoData(0xed43);
-  static const cropRotate = IconixtoData(0xed44);
-  static const crop = IconixtoData(0xed45);
-  static const crown = IconixtoData(0xed46);
-  static const css = IconixtoData(0xed47);
-  static const cupStraw = IconixtoData(0xed48);
-  static const cup = IconixtoData(0xed49);
-  static const curlyBracket = IconixtoData(0xed4a);
-  static const cursor = IconixtoData(0xed4b);
-  static const cut = IconixtoData(0xed4c);
-  static const dashboard = IconixtoData(0xed4d);
-  static const database = IconixtoData(0xed4e);
-  static const desktopSettings = IconixtoData(0xed4f);
-  static const desktop = IconixtoData(0xed50);
-  static const development = IconixtoData(0xed51);
-  static const devices = IconixtoData(0xed52);
-  static const diamond = IconixtoData(0xed53);
-  static const dice = IconixtoData(0xed54);
-  static const direction = IconixtoData(0xed55);
-  static const discord = IconixtoData(0xed56);
-  static const dislike = IconixtoData(0xed57);
-  static const dNA = IconixtoData(0xed58);
-  static const documentChart = IconixtoData(0xed59);
-  static const documentCode = IconixtoData(0xed5a);
-  static const documentDownload = IconixtoData(0xed5b);
-  static const documentLink = IconixtoData(0xed5c);
-  static const documentStar = IconixtoData(0xed5d);
-  static const documentTick = IconixtoData(0xed5e);
-  static const documentUpload = IconixtoData(0xed5f);
-  static const document = IconixtoData(0xed60);
-  static const dollarCoin = IconixtoData(0xed61);
-  static const dollarSwap = IconixtoData(0xed62);
-  static const door = IconixtoData(0xed63);
-  static const dotsHCircle = IconixtoData(0xed64);
-  static const dotsH = IconixtoData(0xed65);
-  static const dotsVCircle = IconixtoData(0xed66);
-  static const dotsV = IconixtoData(0xed67);
-  static const dress = IconixtoData(0xed68);
-  static const dribbble = IconixtoData(0xed69);
-  static const dropCap = IconixtoData(0xed6a);
-  static const earRing1 = IconixtoData(0xed6b);
-  static const earRing = IconixtoData(0xed6c);
-  static const editAlt = IconixtoData(0xed6d);
-  static const edit = IconixtoData(0xed6e);
-  static const eggCracked = IconixtoData(0xed6f);
-  static const egg = IconixtoData(0xed70);
-  static const element = IconixtoData(0xed71);
-  static const emojiHappy = IconixtoData(0xed72);
-  static const emojiNeutral = IconixtoData(0xed73);
-  static const emojiSad = IconixtoData(0xed74);
-  static const emojiSleepy = IconixtoData(0xed75);
-  static const emojiWink = IconixtoData(0xed76);
-  static const emoji = IconixtoData(0xed77);
-  static const eraser = IconixtoData(0xed78);
-  static const ethereum = IconixtoData(0xed79);
-  static const euroSwap = IconixtoData(0xed7a);
-  static const euro = IconixtoData(0xed7b);
-  static const explode = IconixtoData(0xed7c);
-  static const explore = IconixtoData(0xed7d);
-  static const exponential = IconixtoData(0xed7e);
-  static const export = IconixtoData(0xed7f);
-  static const eyeSlash = IconixtoData(0xed80);
-  static const eye = IconixtoData(0xed81);
-  static const faceId = IconixtoData(0xed82);
-  static const facebookAlt = IconixtoData(0xed83);
-  static const facebook = IconixtoData(0xed84);
-  static const fan = IconixtoData(0xed85);
-  static const featherAdd = IconixtoData(0xed86);
-  static const featherAI = IconixtoData(0xed87);
-  static const feather = IconixtoData(0xed88);
-  static const figma = IconixtoData(0xed89);
-  static const fileConvert = IconixtoData(0xed8a);
-  static const fileRotate = IconixtoData(0xed8b);
-  static const filterAlt2 = IconixtoData(0xed8c);
-  static const filterAlt = IconixtoData(0xed8d);
-  static const filter = IconixtoData(0xed8e);
-  static const fingerNails1 = IconixtoData(0xed8f);
-  static const fingerNails = IconixtoData(0xed90);
-  static const fingerprint = IconixtoData(0xed91);
-  static const fire = IconixtoData(0xed92);
-  static const firstAid = IconixtoData(0xed93);
-  static const fishBowl = IconixtoData(0xed94);
-  static const fish = IconixtoData(0xed95);
-  static const flagAlt = IconixtoData(0xed96);
-  static const flag = IconixtoData(0xed97);
-  static const flashOff = IconixtoData(0xed98);
-  static const flash = IconixtoData(0xed99);
-  static const flatten = IconixtoData(0xed9a);
-  static const flower = IconixtoData(0xed9b);
-  static const folderAdd = IconixtoData(0xed9c);
-  static const folderDownload = IconixtoData(0xed9d);
-  static const folderFavourite = IconixtoData(0xed9e);
-  static const folderOpen = IconixtoData(0xed9f);
-  static const folderRemove = IconixtoData(0xeda0);
-  static const folderSecured = IconixtoData(0xeda1);
-  static const folderSync = IconixtoData(0xeda2);
-  static const folderTick = IconixtoData(0xeda3);
-  static const folderTransfer = IconixtoData(0xeda4);
-  static const folderUpload = IconixtoData(0xeda5);
-  static const folderZip = IconixtoData(0xeda6);
-  static const folder = IconixtoData(0xeda7);
-  static const footStep = IconixtoData(0xeda8);
-  static const forkKnifeCrossed = IconixtoData(0xeda9);
-  static const forkKnife = IconixtoData(0xedaa);
-  static const forkSpoon = IconixtoData(0xedab);
-  static const fork = IconixtoData(0xedac);
-  static const forward5s = IconixtoData(0xedad);
-  static const forward10s = IconixtoData(0xedae);
-  static const forwardCircle = IconixtoData(0xedaf);
-  static const forward = IconixtoData(0xedb0);
-  static const fraction = IconixtoData(0xedb1);
-  static const frame = IconixtoData(0xedb2);
-  static const framer = IconixtoData(0xedb3);
-  static const friedEgg = IconixtoData(0xedb4);
-  static const function = IconixtoData(0xedb5);
-  static const gameControls = IconixtoData(0xedb6);
-  static const gamepadScreen = IconixtoData(0xedb7);
-  static const gamepad = IconixtoData(0xedb8);
-  static const gas = IconixtoData(0xedb9);
-  static const gem = IconixtoData(0xedba);
-  static const genderBoy = IconixtoData(0xedbb);
-  static const genderGirl = IconixtoData(0xedbc);
-  static const ghost = IconixtoData(0xedbd);
-  static const gIF = IconixtoData(0xedbe);
-  static const gift = IconixtoData(0xedbf);
-  static const girl = IconixtoData(0xedc0);
-  static const gitCommit = IconixtoData(0xedc1);
-  static const github = IconixtoData(0xedc2);
-  static const glassCupBroken = IconixtoData(0xedc3);
-  static const glassCup = IconixtoData(0xedc4);
-  static const glassesAlt = IconixtoData(0xedc5);
-  static const glasses = IconixtoData(0xedc6);
-  static const globeAlt = IconixtoData(0xedc7);
-  static const globe = IconixtoData(0xedc8);
-  static const golfCourse = IconixtoData(0xedc9);
-  static const google = IconixtoData(0xedca);
-  static const gpsSlash = IconixtoData(0xedcb);
-  static const gps = IconixtoData(0xedcc);
-  static const graduationCap = IconixtoData(0xedcd);
-  static const grid1 = IconixtoData(0xedce);
-  static const grid2 = IconixtoData(0xedcf);
-  static const grid3 = IconixtoData(0xedd0);
-  static const groceryBasket = IconixtoData(0xedd1);
-  static const group = IconixtoData(0xedd2);
-  static const gun = IconixtoData(0xedd3);
-  static const gym = IconixtoData(0xedd4);
-  static const h1 = IconixtoData(0xedd5);
-  static const h2 = IconixtoData(0xedd6);
-  static const h3 = IconixtoData(0xedd7);
-  static const h4 = IconixtoData(0xedd8);
-  static const h5 = IconixtoData(0xedd9);
-  static const h6 = IconixtoData(0xedda);
-  static const hairComb1 = IconixtoData(0xeddb);
-  static const hairComb = IconixtoData(0xeddc);
-  static const hairDryer1 = IconixtoData(0xeddd);
-  static const hairDryer = IconixtoData(0xedde);
-  static const hamburger = IconixtoData(0xeddf);
-  static const hammer = IconixtoData(0xede0);
-  static const hand = IconixtoData(0xede1);
-  static const hanger = IconixtoData(0xede2);
-  static const hashtag = IconixtoData(0xede3);
-  static const hat = IconixtoData(0xede4);
-  static const hDR = IconixtoData(0xede5);
-  static const heading = IconixtoData(0xede6);
-  static const headphoneSlash = IconixtoData(0xede7);
-  static const headphone = IconixtoData(0xede8);
-  static const headset = IconixtoData(0xede9);
-  static const heart2 = IconixtoData(0xedea);
-  static const heartAdd = IconixtoData(0xedeb);
-  static const heartArrow = IconixtoData(0xedec);
-  static const heartBreak = IconixtoData(0xeded);
-  static const heart = IconixtoData(0xedee);
-  static const heartbeatAlt = IconixtoData(0xedef);
-  static const heartbeat = IconixtoData(0xedf0);
-  static const hearts = IconixtoData(0xedf1);
-  static const heels = IconixtoData(0xedf2);
-  static const helicopter = IconixtoData(0xedf3);
-  static const helmet = IconixtoData(0xedf4);
-  static const help = IconixtoData(0xedf5);
-  static const hierarchy = IconixtoData(0xedf6);
-  static const history = IconixtoData(0xedf7);
-  static const hospital = IconixtoData(0xedf8);
-  static const hourglass = IconixtoData(0xedf9);
-  static const html3 = IconixtoData(0xedfa);
-  static const html5 = IconixtoData(0xedfb);
-  static const hundred = IconixtoData(0xedfc);
-  static const imageAdd = IconixtoData(0xedfd);
-  static const imageAI = IconixtoData(0xedfe);
-  static const imageCross = IconixtoData(0xedff);
-  static const imageEdit = IconixtoData(0xee00);
-  static const imageFilter = IconixtoData(0xee01);
-  static const imageRemove = IconixtoData(0xee02);
-  static const imageSearch = IconixtoData(0xee03);
-  static const imageTick = IconixtoData(0xee04);
-  static const image = IconixtoData(0xee05);
-  static const import = IconixtoData(0xee06);
-  static const inboxEmpty = IconixtoData(0xee07);
-  static const inboxUnread = IconixtoData(0xee08);
-  static const inbox = IconixtoData(0xee09);
-  static const incognito = IconixtoData(0xee0a);
-  static const indentIncrease = IconixtoData(0xee0b);
-  static const indentReduce = IconixtoData(0xee0c);
-  static const infoTriangle = IconixtoData(0xee0d);
-  static const info = IconixtoData(0xee0e);
-  static const instagram = IconixtoData(0xee0f);
-  static const instance = IconixtoData(0xee10);
-  static const island = IconixtoData(0xee11);
-  static const japanese = IconixtoData(0xee12);
-  static const javascript = IconixtoData(0xee13);
-  static const jigsawPuzzle = IconixtoData(0xee14);
-  static const keyAlt = IconixtoData(0xee15);
-  static const key = IconixtoData(0xee16);
-  static const keyboard = IconixtoData(0xee17);
-  static const kidney = IconixtoData(0xee18);
-  static const knight = IconixtoData(0xee19);
-  static const korean = IconixtoData(0xee1a);
-  static const lamp = IconixtoData(0xee1b);
-  static const lanscape = IconixtoData(0xee1c);
-  static const laptop = IconixtoData(0xee1d);
-  static const layersAlt = IconixtoData(0xee1e);
-  static const layers = IconixtoData(0xee1f);
-  static const leaderboard = IconixtoData(0xee20);
-  static const leaf = IconixtoData(0xee21);
-  static const letterBlocks = IconixtoData(0xee22);
-  static const letterSpacing = IconixtoData(0xee23);
-  static const lightBulbSlash = IconixtoData(0xee24);
-  static const lightBulb = IconixtoData(0xee25);
-  static const lightbulbHanging = IconixtoData(0xee26);
-  static const lightning = IconixtoData(0xee27);
-  static const like = IconixtoData(0xee28);
-  static const lineHeight = IconixtoData(0xee29);
-  static const linear = IconixtoData(0xee2a);
-  static const linkedin = IconixtoData(0xee2b);
-  static const lipstick1 = IconixtoData(0xee2c);
-  static const lipstick = IconixtoData(0xee2d);
-  static const liquidBottle1 = IconixtoData(0xee2e);
-  static const liquidBottle2 = IconixtoData(0xee2f);
-  static const listsNumbered = IconixtoData(0xee30);
-  static const lists = IconixtoData(0xee31);
-  static const litecoin = IconixtoData(0xee32);
-  static const locationAdd = IconixtoData(0xee33);
-  static const locationCross = IconixtoData(0xee34);
-  static const locationRemove = IconixtoData(0xee35);
-  static const locationSlash = IconixtoData(0xee36);
-  static const locationTick = IconixtoData(0xee37);
-  static const location = IconixtoData(0xee38);
-  static const lockAltOpen = IconixtoData(0xee39);
-  static const lockAlt = IconixtoData(0xee3a);
-  static const lockOpen = IconixtoData(0xee3b);
-  static const lockWarning = IconixtoData(0xee3c);
-  static const lock = IconixtoData(0xee3d);
-  static const lollipop = IconixtoData(0xee3e);
-  static const loudspeaker = IconixtoData(0xee3f);
-  static const lungs = IconixtoData(0xee40);
-  static const magicOrb = IconixtoData(0xee41);
-  static const magicWand2 = IconixtoData(0xee42);
-  static const magicWand = IconixtoData(0xee43);
-  static const mailAdd = IconixtoData(0xee44);
-  static const mailCross = IconixtoData(0xee45);
-  static const mailIn = IconixtoData(0xee46);
-  static const mailInfo = IconixtoData(0xee47);
-  static const mailLock = IconixtoData(0xee48);
-  static const mailOut = IconixtoData(0xee49);
-  static const mailRemove = IconixtoData(0xee4a);
-  static const mailSettings = IconixtoData(0xee4b);
-  static const mailTick = IconixtoData(0xee4c);
-  static const mailTime = IconixtoData(0xee4d);
-  static const mail = IconixtoData(0xee4e);
-  static const map = IconixtoData(0xee4f);
-  static const mask = IconixtoData(0xee50);
-  static const maths = IconixtoData(0xee51);
-  static const media = IconixtoData(0xee52);
-  static const medicine = IconixtoData(0xee53);
-  static const menuAlt2 = IconixtoData(0xee54);
-  static const menuAlt = IconixtoData(0xee55);
-  static const menu = IconixtoData(0xee56);
-  static const message1 = IconixtoData(0xee57);
-  static const message3 = IconixtoData(0xee58);
-  static const messageAddAlt = IconixtoData(0xee59);
-  static const messageAdd = IconixtoData(0xee5a);
-  static const messageAlt1 = IconixtoData(0xee5b);
-  static const messageAlt2 = IconixtoData(0xee5c);
-  static const messageAlt3 = IconixtoData(0xee5d);
-  static const messageAlt = IconixtoData(0xee5e);
-  static const messageHelp = IconixtoData(0xee5f);
-  static const messageQuestion = IconixtoData(0xee60);
-  static const message = IconixtoData(0xee61);
-  static const messages = IconixtoData(0xee62);
-  static const messenger = IconixtoData(0xee63);
-  static const microphone1 = IconixtoData(0xee64);
-  static const microphoneAlt = IconixtoData(0xee65);
-  static const microphoneSlash = IconixtoData(0xee66);
-  static const microphone = IconixtoData(0xee67);
-  static const microwave = IconixtoData(0xee68);
-  static const minusCircle = IconixtoData(0xee69);
-  static const minusSquare = IconixtoData(0xee6a);
-  static const minus = IconixtoData(0xee6b);
-  static const mirror1 = IconixtoData(0xee6c);
-  static const mirrorScreen = IconixtoData(0xee6d);
-  static const mirror = IconixtoData(0xee6e);
-  static const money2 = IconixtoData(0xee6f);
-  static const money3 = IconixtoData(0xee70);
-  static const moneyBag = IconixtoData(0xee71);
-  static const money = IconixtoData(0xee72);
-  static const moonCloud = IconixtoData(0xee73);
-  static const moonSnow = IconixtoData(0xee74);
-  static const moonStar = IconixtoData(0xee75);
-  static const moon = IconixtoData(0xee76);
-  static const mosque = IconixtoData(0xee77);
-  static const mountain = IconixtoData(0xee78);
-  static const mouseLeft = IconixtoData(0xee79);
-  static const mouseRight = IconixtoData(0xee7a);
-  static const mouse = IconixtoData(0xee7b);
-  static const musicNote = IconixtoData(0xee7c);
-  static const music = IconixtoData(0xee7d);
-  static const nailPolish1 = IconixtoData(0xee7e);
-  static const nailPolish = IconixtoData(0xee7f);
-  static const nairaCoin = IconixtoData(0xee80);
-  static const nairaSwap = IconixtoData(0xee81);
-  static const naira = IconixtoData(0xee82);
-  static const networkCross = IconixtoData(0xee83);
-  static const network = IconixtoData(0xee84);
-  static const nextCircle = IconixtoData(0xee85);
-  static const next = IconixtoData(0xee86);
-  static const nftAdd = IconixtoData(0xee87);
-  static const nftCross = IconixtoData(0xee88);
-  static const nftFavourite = IconixtoData(0xee89);
-  static const nftProfile = IconixtoData(0xee8a);
-  static const nftRemove = IconixtoData(0xee8b);
-  static const nftTick = IconixtoData(0xee8c);
-  static const nft = IconixtoData(0xee8d);
-  static const note = IconixtoData(0xee8e);
-  static const notificationSlash = IconixtoData(0xee8f);
-  static const notificationUnread = IconixtoData(0xee90);
-  static const notification = IconixtoData(0xee91);
-  static const onionSliced = IconixtoData(0xee92);
-  static const openLink = IconixtoData(0xee93);
-  static const optionKey = IconixtoData(0xee94);
-  static const orange = IconixtoData(0xee95);
-  static const paintBrush1 = IconixtoData(0xee96);
-  static const paintBrush = IconixtoData(0xee97);
-  static const paintBucket = IconixtoData(0xee98);
-  static const palette = IconixtoData(0xee99);
-  static const pan = IconixtoData(0xee9a);
-  static const panoramaImage = IconixtoData(0xee9b);
-  static const paperCup = IconixtoData(0xee9c);
-  static const pasteTick = IconixtoData(0xee9d);
-  static const paste = IconixtoData(0xee9e);
-  static const pauseCircle = IconixtoData(0xee9f);
-  static const pause = IconixtoData(0xeea0);
-  static const pcSpeaker = IconixtoData(0xeea1);
-  static const penBeizer = IconixtoData(0xeea2);
-  static const penSignature = IconixtoData(0xeea3);
-  static const penTool = IconixtoData(0xeea4);
-  static const percentageCircle = IconixtoData(0xeea5);
-  static const percentageSquare = IconixtoData(0xeea6);
-  static const percentage = IconixtoData(0xeea7);
-  static const phoneVibrate = IconixtoData(0xeea8);
-  static const pieChart = IconixtoData(0xeea9);
-  static const pill = IconixtoData(0xeeaa);
-  static const pin = IconixtoData(0xeeab);
-  static const pinterest = IconixtoData(0xeeac);
-  static const pizzaSlice = IconixtoData(0xeead);
-  static const planet2 = IconixtoData(0xeeae);
-  static const planet = IconixtoData(0xeeaf);
-  static const plant2 = IconixtoData(0xeeb0);
-  static const plant = IconixtoData(0xeeb1);
-  static const playCircle = IconixtoData(0xeeb2);
-  static const play = IconixtoData(0xeeb3);
-  static const playback = IconixtoData(0xeeb4);
-  static const playlistAdd = IconixtoData(0xeeb5);
-  static const playlist = IconixtoData(0xeeb6);
-  static const polygon = IconixtoData(0xeeb7);
-  static const popscicle = IconixtoData(0xeeb8);
-  static const pot = IconixtoData(0xeeb9);
-  static const potrait = IconixtoData(0xeeba);
-  static const poundsSwap = IconixtoData(0xeebb);
-  static const pounds = IconixtoData(0xeebc);
-  static const powerButton = IconixtoData(0xeebd);
-  static const pressingIron = IconixtoData(0xeebe);
-  static const previousCircle = IconixtoData(0xeebf);
-  static const previous = IconixtoData(0xeec0);
-  static const printer = IconixtoData(0xeec1);
-  static const proccessor = IconixtoData(0xeec2);
-  static const pullRequest = IconixtoData(0xeec3);
-  static const pullSwitchOff = IconixtoData(0xeec4);
-  static const pullSwitchOn = IconixtoData(0xeec5);
-  static const qouteSingle = IconixtoData(0xeec6);
-  static const qrCode = IconixtoData(0xeec7);
-  static const quoteDouble = IconixtoData(0xeec8);
-  static const radiation = IconixtoData(0xeec9);
-  static const radioButtonSelected = IconixtoData(0xeeca);
-  static const radioButton = IconixtoData(0xeecb);
-  static const rainDrop = IconixtoData(0xeecc);
-  static const recieveMoney = IconixtoData(0xeecd);
-  static const recordCircle = IconixtoData(0xeece);
-  static const record = IconixtoData(0xeecf);
-  static const recycle = IconixtoData(0xeed0);
-  static const redo = IconixtoData(0xeed1);
-  static const repeatOnce = IconixtoData(0xeed2);
-  static const repeat = IconixtoData(0xeed3);
-  static const returnKey = IconixtoData(0xeed4);
-  static const riceBowl = IconixtoData(0xeed5);
-  static const rockectAlt = IconixtoData(0xeed6);
-  static const rockect = IconixtoData(0xeed7);
-  static const rollerPaintBrush = IconixtoData(0xeed8);
-  static const roundBottomFlask = IconixtoData(0xeed9);
-  static const routeSign = IconixtoData(0xeeda);
-  static const route = IconixtoData(0xeedb);
-  static const rows = IconixtoData(0xeedc);
-  static const ruler = IconixtoData(0xeedd);
-  static const save = IconixtoData(0xeede);
-  static const scan = IconixtoData(0xeedf);
-  static const screenshot = IconixtoData(0xeee0);
-  static const searchAlt = IconixtoData(0xeee1);
-  static const searchList = IconixtoData(0xeee2);
-  static const searchZoomOut = IconixtoData(0xeee3);
-  static const search = IconixtoData(0xeee4);
-  static const sendAI = IconixtoData(0xeee5);
-  static const sendAlt = IconixtoData(0xeee6);
-  static const sendMoney = IconixtoData(0xeee7);
-  static const send = IconixtoData(0xeee8);
-  static const settingsAI = IconixtoData(0xeee9);
-  static const share = IconixtoData(0xeeea);
-  static const shieldLightning = IconixtoData(0xeeeb);
-  static const shieldSecurity = IconixtoData(0xeeec);
-  static const shieldTick = IconixtoData(0xeeed);
-  static const shieldWarning = IconixtoData(0xeeee);
-  static const shield = IconixtoData(0xeeef);
-  static const ship = IconixtoData(0xeef0);
-  static const shop = IconixtoData(0xeef1);
-  static const shower = IconixtoData(0xeef2);
-  static const shuffle = IconixtoData(0xeef3);
-  static const sidebarLeft = IconixtoData(0xeef4);
-  static const sidebarRight = IconixtoData(0xeef5);
-  static const signin = IconixtoData(0xeef6);
-  static const signout = IconixtoData(0xeef7);
-  static const simCard = IconixtoData(0xeef8);
-  static const skull = IconixtoData(0xeef9);
-  static const slack = IconixtoData(0xeefa);
-  static const slideshow = IconixtoData(0xeefb);
-  static const smartView = IconixtoData(0xeefc);
-  static const smartphoneCharge = IconixtoData(0xeefd);
-  static const smartphoneRotateH = IconixtoData(0xeefe);
-  static const smartphoneRotateV = IconixtoData(0xeeff);
-  static const smartphoneSync = IconixtoData(0xef00);
-  static const smartphone = IconixtoData(0xef01);
-  static const snapchat = IconixtoData(0xef02);
-  static const snow = IconixtoData(0xef03);
-  static const soccerPitch = IconixtoData(0xef04);
-  static const sock = IconixtoData(0xef05);
-  static const sofa = IconixtoData(0xef06);
-  static const solana = IconixtoData(0xef07);
-  static const sortAscending = IconixtoData(0xef08);
-  static const sortDescending = IconixtoData(0xef09);
-  static const sort = IconixtoData(0xef0a);
-  static const spaceshipStanding = IconixtoData(0xef0b);
-  static const spaceship = IconixtoData(0xef0c);
-  static const spade = IconixtoData(0xef0d);
-  static const speaker = IconixtoData(0xef0e);
-  static const speakers = IconixtoData(0xef0f);
-  static const speedometer = IconixtoData(0xef10);
-  static const spiceContainer2 = IconixtoData(0xef11);
-  static const spiceContainer = IconixtoData(0xef12);
-  static const squareRoot = IconixtoData(0xef13);
-  static const squeezeBottle = IconixtoData(0xef14);
-  static const stamp = IconixtoData(0xef15);
-  static const star = IconixtoData(0xef16);
-  static const starsShiny = IconixtoData(0xef17);
-  static const stars = IconixtoData(0xef18);
-  static const stethoscope = IconixtoData(0xef19);
-  static const sticker = IconixtoData(0xef1a);
-  static const stopCircle = IconixtoData(0xef1b);
-  static const stop = IconixtoData(0xef1c);
-  static const stopwatch = IconixtoData(0xef1d);
-  static const suitcase = IconixtoData(0xef1e);
-  static const sunRise = IconixtoData(0xef1f);
-  static const sunSet = IconixtoData(0xef20);
-  static const sun = IconixtoData(0xef21);
-  static const supportDollar = IconixtoData(0xef22);
-  static const support = IconixtoData(0xef23);
-  static const sweet = IconixtoData(0xef24);
-  static const swimmingGoggles = IconixtoData(0xef25);
-  static const switchCamera = IconixtoData(0xef26);
-  static const switchOff = IconixtoData(0xef27);
-  static const switchOn = IconixtoData(0xef28);
-  static const swordShield = IconixtoData(0xef29);
-  static const sword = IconixtoData(0xef2a);
-  static const swords = IconixtoData(0xef2b);
-  static const sync = IconixtoData(0xef2c);
-  static const syringe = IconixtoData(0xef2d);
-  static const table1 = IconixtoData(0xef2e);
-  static const tableTennis = IconixtoData(0xef2f);
-  static const table = IconixtoData(0xef30);
-  static const tabletH = IconixtoData(0xef31);
-  static const tabletV = IconixtoData(0xef32);
-  static const tacos = IconixtoData(0xef33);
-  static const tag = IconixtoData(0xef34);
-  static const target = IconixtoData(0xef35);
-  static const telegram = IconixtoData(0xef36);
-  static const terminalPc = IconixtoData(0xef37);
-  static const terminal = IconixtoData(0xef38);
-  static const tetherUsdt = IconixtoData(0xef39);
-  static const textAlt = IconixtoData(0xef3a);
-  static const textBold = IconixtoData(0xef3b);
-  static const textCenter = IconixtoData(0xef3c);
-  static const textCharacter = IconixtoData(0xef3d);
-  static const textItalics = IconixtoData(0xef3e);
-  static const textJustify = IconixtoData(0xef3f);
-  static const textLeftAlign = IconixtoData(0xef40);
-  static const textRightAlign = IconixtoData(0xef41);
-  static const textStrikeThrough = IconixtoData(0xef42);
-  static const textSuperscript = IconixtoData(0xef43);
-  static const textUnderline = IconixtoData(0xef44);
-  static const textUnderscript = IconixtoData(0xef45);
-  static const text = IconixtoData(0xef46);
-  static const theme = IconixtoData(0xef47);
-  static const thermometerCold = IconixtoData(0xef48);
-  static const thermometerHot = IconixtoData(0xef49);
-  static const thermometerReading = IconixtoData(0xef4a);
-  static const threads = IconixtoData(0xef4b);
-  static const tickCircle = IconixtoData(0xef4c);
-  static const tick = IconixtoData(0xef4d);
-  static const ticketStar = IconixtoData(0xef4e);
-  static const ticket = IconixtoData(0xef4f);
-  static const tiktok = IconixtoData(0xef50);
-  static const tissue = IconixtoData(0xef51);
-  static const tooth = IconixtoData(0xef52);
-  static const toothbrush = IconixtoData(0xef53);
-  static const towerCrane = IconixtoData(0xef54);
-  static const train = IconixtoData(0xef55);
-  static const trashAlt = IconixtoData(0xef56);
-  static const trash = IconixtoData(0xef57);
-  static const travelingBox = IconixtoData(0xef58);
-  static const tree2 = IconixtoData(0xef59);
-  static const tree = IconixtoData(0xef5a);
-  static const trophy = IconixtoData(0xef5b);
-  static const truckAdd = IconixtoData(0xef5c);
-  static const truckCross = IconixtoData(0xef5d);
-  static const truckMinus = IconixtoData(0xef5e);
-  static const truckSpeed = IconixtoData(0xef5f);
-  static const truckTick = IconixtoData(0xef60);
-  static const truckTime = IconixtoData(0xef61);
-  static const truck = IconixtoData(0xef62);
-  static const tv = IconixtoData(0xef63);
-  static const twitter = IconixtoData(0xef64);
-  static const umbrella = IconixtoData(0xef65);
-  static const undo = IconixtoData(0xef66);
-  static const userAdd = IconixtoData(0xef67);
-  static const userCircle = IconixtoData(0xef68);
-  static const userCross = IconixtoData(0xef69);
-  static const userGroup = IconixtoData(0xef6a);
-  static const userHeart = IconixtoData(0xef6b);
-  static const userRemove = IconixtoData(0xef6c);
-  static const userSettings = IconixtoData(0xef6d);
-  static const userShield = IconixtoData(0xef6e);
-  static const userStory = IconixtoData(0xef6f);
-  static const userTick = IconixtoData(0xef70);
-  static const user = IconixtoData(0xef71);
-  static const users = IconixtoData(0xef72);
-  static const variables = IconixtoData(0xef73);
-  static const verified = IconixtoData(0xef74);
-  static const video1 = IconixtoData(0xef75);
-  static const videoAlt = IconixtoData(0xef76);
-  static const videoSlash = IconixtoData(0xef77);
-  static const video = IconixtoData(0xef78);
-  static const voiceNote = IconixtoData(0xef79);
-  static const volleyball = IconixtoData(0xef7a);
-  static const volumeDecrease = IconixtoData(0xef7b);
-  static const volumeHigh = IconixtoData(0xef7c);
-  static const volumeIncrease = IconixtoData(0xef7d);
-  static const volumeLow = IconixtoData(0xef7e);
-  static const volumeMute = IconixtoData(0xef7f);
-  static const volumeSlash = IconixtoData(0xef80);
-  static const volume = IconixtoData(0xef81);
-  static const vRCharge = IconixtoData(0xef82);
-  static const vRConnect = IconixtoData(0xef83);
-  static const vRScreen = IconixtoData(0xef84);
-  static const vR = IconixtoData(0xef85);
-  static const wallet1 = IconixtoData(0xef86);
-  static const walletAdd = IconixtoData(0xef87);
-  static const walletCheck = IconixtoData(0xef88);
-  static const walletCross = IconixtoData(0xef89);
-  static const walletFund = IconixtoData(0xef8a);
-  static const walletRemove = IconixtoData(0xef8b);
-  static const walletWithdraw = IconixtoData(0xef8c);
-  static const wallet = IconixtoData(0xef8d);
-  static const washingMachine = IconixtoData(0xef8e);
-  static const weighingScale = IconixtoData(0xef8f);
-  static const whatsapp = IconixtoData(0xef90);
-  static const wheelchair = IconixtoData(0xef91);
-  static const wifiNoInternet = IconixtoData(0xef92);
-  static const wifi = IconixtoData(0xef93);
-  static const wind = IconixtoData(0xef94);
-  static const windows = IconixtoData(0xef95);
-  static const wristwatchRound = IconixtoData(0xef96);
-  static const wristwatchSquare = IconixtoData(0xef97);
-  static const writeAI = IconixtoData(0xef98);
-  static const x = IconixtoData(0xef99);
-  static const youtube = IconixtoData(0xef9a);
-  static const zoom = IconixtoData(0xef9b);
+  static const cog1 = IconData(
+    0xef9c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cog2 = IconData(
+    0xef9d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home1 = IconData(
+    0xef9e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home2 = IconData(
+    0xef9f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home3 = IconData(
+    0xefa0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home4 = IconData(
+    0xefa1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home = IconData(
+    0xefa2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link1 = IconData(
+    0xefa3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link2 = IconData(
+    0xefa4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link3 = IconData(
+    0xefa5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link = IconData(
+    0xefa6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const zoomPlus = IconData(
+    0xefa7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const addSolid = IconData(
+    0xe900,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const addCircleSolid = IconData(
+    0xe901,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const addSquareSolid = IconData(
+    0xe902,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const aISolid = IconData(
+    0xe903,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplaneSolid = IconData(
+    0xe904,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplaneLandSolid = IconData(
+    0xe905,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplaneTakeOffSolid = IconData(
+    0xe906,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airpodsSolid = IconData(
+    0xe907,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const alienSolid = IconData(
+    0xe908,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const anchorSolid = IconData(
+    0xe909,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const androidSolid = IconData(
+    0xe90a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const appleSolid = IconData(
+    0xe90b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const appleFruitSolid = IconData(
+    0xe90c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arabicSolid = IconData(
+    0xe90d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowAllSidesSolid = IconData(
+    0xe90e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowBottomLeftSolid = IconData(
+    0xe90f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowBottomRightSolid = IconData(
+    0xe910,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleDownSolid = IconData(
+    0xe911,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleLeftSolid = IconData(
+    0xe912,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleRightSolid = IconData(
+    0xe913,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleUpSolid = IconData(
+    0xe914,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowDownSolid = IconData(
+    0xe915,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowDownAltSolid = IconData(
+    0xe916,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarDownSolid = IconData(
+    0xe917,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarLeftSolid = IconData(
+    0xe918,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarRightSolid = IconData(
+    0xe919,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarUpSolid = IconData(
+    0xe91a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInOutSolid = IconData(
+    0xe91b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInwardsSolid = IconData(
+    0xe91c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInwardsAltSolid = IconData(
+    0xe91d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInwardsSidewaysSolid = IconData(
+    0xe91e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftSolid = IconData(
+    0xe91f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeft2Solid = IconData(
+    0xe920,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftAltSolid = IconData(
+    0xe921,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftRightSolid = IconData(
+    0xe922,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftRight1Solid = IconData(
+    0xe923,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftRight2Solid = IconData(
+    0xe924,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowOutwardsSolid = IconData(
+    0xe925,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowOutwardsAltSolid = IconData(
+    0xe926,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowOutwardsSidewaysSolid = IconData(
+    0xe927,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRightSolid = IconData(
+    0xe928,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRight2Solid = IconData(
+    0xe929,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRightAltSolid = IconData(
+    0xe92a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRotateLeftSolid = IconData(
+    0xe92b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRotateRightSolid = IconData(
+    0xe92c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowShootSolid = IconData(
+    0xe92d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareDownSolid = IconData(
+    0xe92e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareDown1Solid = IconData(
+    0xe92f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareLeftSolid = IconData(
+    0xe930,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareLeft1Solid = IconData(
+    0xe931,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareRightSolid = IconData(
+    0xe932,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareRight1Solid = IconData(
+    0xe933,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareUpSolid = IconData(
+    0xe934,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareUp1Solid = IconData(
+    0xe935,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowTopBottomSolid = IconData(
+    0xe936,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowTopLeftSolid = IconData(
+    0xe937,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowTopRightSolid = IconData(
+    0xe938,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowUpSolid = IconData(
+    0xe939,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowUpAltSolid = IconData(
+    0xe93a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const atSolid = IconData(
+    0xe93b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const atlasSolid = IconData(
+    0xe93c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const attachmentSolid = IconData(
+    0xe93d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backspaceSolid = IconData(
+    0xe93e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backwardSolid = IconData(
+    0xe93f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward5sSolid = IconData(
+    0xe940,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward10sSolid = IconData(
+    0xe941,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backwardsCircleSolid = IconData(
+    0xe942,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const badgeSolid = IconData(
+    0xe943,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const badge2ndSolid = IconData(
+    0xe944,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const badge3rdSolid = IconData(
+    0xe945,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bagSolid = IconData(
+    0xe946,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag2Solid = IconData(
+    0xe947,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag3Solid = IconData(
+    0xe948,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bagBowSolid = IconData(
+    0xe949,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bagde1stSolid = IconData(
+    0xe94a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ballSolid = IconData(
+    0xe94b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const baloonSolid = IconData(
+    0xe94c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bankSolid = IconData(
+    0xe94d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const barsHSolid = IconData(
+    0xe94e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const barsVSolid = IconData(
+    0xe94f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const baseballSolid = IconData(
+    0xe950,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryHSolid = IconData(
+    0xe951,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH25Solid = IconData(
+    0xe952,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH50Solid = IconData(
+    0xe953,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH75Solid = IconData(
+    0xe954,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH100Solid = IconData(
+    0xe955,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryHChargingSolid = IconData(
+    0xe956,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryVSolid = IconData(
+    0xe957,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV25Solid = IconData(
+    0xe958,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV50Solid = IconData(
+    0xe959,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV75Solid = IconData(
+    0xe95a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV100Solid = IconData(
+    0xe95b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryVChargingSolid = IconData(
+    0xe95c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bedSolid = IconData(
+    0xe95d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const beerCupSolid = IconData(
+    0xe95e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const behanceSolid = IconData(
+    0xe95f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const beizerCurveSolid = IconData(
+    0xe960,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bicycleSolid = IconData(
+    0xe961,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bikiniSolid = IconData(
+    0xe962,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const binanceSolid = IconData(
+    0xe963,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoinSolid = IconData(
+    0xe964,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoinSwapSolid = IconData(
+    0xe965,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blockSolid = IconData(
+    0xe966,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blockAltSolid = IconData(
+    0xe967,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bluetoothSolid = IconData(
+    0xe968,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boatSolid = IconData(
+    0xe969,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boldSolid = IconData(
+    0xe96a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bombSolid = IconData(
+    0xe96b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bonesSolid = IconData(
+    0xe96c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookSolid = IconData(
+    0xe96d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookLibrarySolid = IconData(
+    0xe96e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookOpenSolid = IconData(
+    0xe96f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarkSolid = IconData(
+    0xe970,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarkAddSolid = IconData(
+    0xe971,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarkStarSolid = IconData(
+    0xe972,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarksSolid = IconData(
+    0xe973,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bootSolid = IconData(
+    0xe974,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderAllSidesSolid = IconData(
+    0xe975,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderBottomSolid = IconData(
+    0xe976,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderLeftSolid = IconData(
+    0xe977,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderRightSolid = IconData(
+    0xe978,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderTopSolid = IconData(
+    0xe979,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const botSolid = IconData(
+    0xe97a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bottleWineSolid = IconData(
+    0xe97b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bowSolid = IconData(
+    0xe97c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bowlingBallSolid = IconData(
+    0xe97d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bowlingBallPinSolid = IconData(
+    0xe97e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boxSolid = IconData(
+    0xe97f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boxesSolid = IconData(
+    0xe980,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boySolid = IconData(
+    0xe981,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const branchSolid = IconData(
+    0xe982,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const breadSolid = IconData(
+    0xe983,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const browserSolid = IconData(
+    0xe984,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bugSolid = IconData(
+    0xe985,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const buildingSolid = IconData(
+    0xe986,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const building2Solid = IconData(
+    0xe987,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const busSolid = IconData(
+    0xe988,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cactusSolid = IconData(
+    0xe989,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cakeSolid = IconData(
+    0xe98a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calculatorSolid = IconData(
+    0xe98b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarSolid = IconData(
+    0xe98c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarAddSolid = IconData(
+    0xe98d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarAltSolid = IconData(
+    0xe98e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarCrossSolid = IconData(
+    0xe98f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarEditSolid = IconData(
+    0xe990,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarFavouriteSolid = IconData(
+    0xe991,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarFlightSolid = IconData(
+    0xe992,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarRemoveSolid = IconData(
+    0xe993,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarSyncSolid = IconData(
+    0xe994,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarTickSolid = IconData(
+    0xe995,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarTimeSolid = IconData(
+    0xe996,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cameraSolid = IconData(
+    0xe997,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cameraShutterSolid = IconData(
+    0xe998,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cameraSlashSolid = IconData(
+    0xe999,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candleHSolid = IconData(
+    0xe99a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candleVSolid = IconData(
+    0xe99b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const carSolid = IconData(
+    0xe99c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardSolid = IconData(
+    0xe99d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardAddSolid = IconData(
+    0xe99e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardCrossSolid = IconData(
+    0xe99f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardEarnSolid = IconData(
+    0xe9a0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardRemoveSolid = IconData(
+    0xe9a1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardSpendSolid = IconData(
+    0xe9a2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardTickSolid = IconData(
+    0xe9a3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleDownSolid = IconData(
+    0xe9a4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleLeftSolid = IconData(
+    0xe9a5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleRightSolid = IconData(
+    0xe9a6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleUpSolid = IconData(
+    0xe9a7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDownSolid = IconData(
+    0xe9a8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretLeftSolid = IconData(
+    0xe9a9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretRightSolid = IconData(
+    0xe9aa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretUpSolid = IconData(
+    0xe9ab,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const carrotSolid = IconData(
+    0xe9ac,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartSolid = IconData(
+    0xe9ad,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartAddSolid = IconData(
+    0xe9ae,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartCrossSolid = IconData(
+    0xe9af,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartRemoveSolid = IconData(
+    0xe9b0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartTickSolid = IconData(
+    0xe9b1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cCTVSolid = IconData(
+    0xe9b2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cCTVAltSolid = IconData(
+    0xe9b3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chairSolid = IconData(
+    0xe9b4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chargerSolid = IconData(
+    0xe9b5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chartSolid = IconData(
+    0xe9b6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chartDownSolid = IconData(
+    0xe9b7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chartUpSolid = IconData(
+    0xe9b8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checkboxCheckedSolid = IconData(
+    0xe9b9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checkboxEmptySolid = IconData(
+    0xe9ba,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checkboxMixedSolid = IconData(
+    0xe9bb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checklistSolid = IconData(
+    0xe9bc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cherrySolid = IconData(
+    0xe9bd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chiliPepperSolid = IconData(
+    0xe9be,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const christmasTreeSolid = IconData(
+    0xe9bf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const churchSolid = IconData(
+    0xe9c0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clocheSolid = IconData(
+    0xe9c1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clockSolid = IconData(
+    0xe9c2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clockAlarmSolid = IconData(
+    0xe9c3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clockSnoozeSolid = IconData(
+    0xe9c4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closeSolid = IconData(
+    0xe9c5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closeCircleSolid = IconData(
+    0xe9c6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closeSquareSolid = IconData(
+    0xe9c7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closedCaptionsSolid = IconData(
+    0xe9c8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clothSolid = IconData(
+    0xe9c9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudSolid = IconData(
+    0xe9ca,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudDownloadSolid = IconData(
+    0xe9cb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudLightningSolid = IconData(
+    0xe9cc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudOfflineSolid = IconData(
+    0xe9cd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudPartlySunnySolid = IconData(
+    0xe9ce,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudRainSolid = IconData(
+    0xe9cf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudSnowSolid = IconData(
+    0xe9d0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudStormSolid = IconData(
+    0xe9d1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudSyncSolid = IconData(
+    0xe9d2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudTickSolid = IconData(
+    0xe9d3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudTransferSolid = IconData(
+    0xe9d4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudUploadSolid = IconData(
+    0xe9d5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudsSolid = IconData(
+    0xe9d6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clubSolid = IconData(
+    0xe9d7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const codeSolid = IconData(
+    0xe9d8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const codePcSolid = IconData(
+    0xe9d9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coffeeBeanSolid = IconData(
+    0xe9da,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinEuroSolid = IconData(
+    0xe9db,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinPoundsSolid = IconData(
+    0xe9dc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinStarSwapSolid = IconData(
+    0xe9dd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinSwapSolid = IconData(
+    0xe9de,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinsSolid = IconData(
+    0xe9df,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colorFilterSolid = IconData(
+    0xe9e0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colorPickerSolid = IconData(
+    0xe9e1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const columnsSolid = IconData(
+    0xe9e2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const commandKeySolid = IconData(
+    0xe9e3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const componentSolid = IconData(
+    0xe9e4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const confettiSolid = IconData(
+    0xe9e5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const contactsSolid = IconData(
+    0xe9e6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cookerSolid = IconData(
+    0xe9e7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cookieSolid = IconData(
+    0xe9e8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const copySolid = IconData(
+    0xe9e9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cropSolid = IconData(
+    0xe9ea,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cropRotateSolid = IconData(
+    0xe9eb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const crownSolid = IconData(
+    0xe9ec,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cssSolid = IconData(
+    0xe9ed,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cupSolid = IconData(
+    0xe9ee,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cupStrawSolid = IconData(
+    0xe9ef,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const curlyBracketSolid = IconData(
+    0xe9f0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cursorSolid = IconData(
+    0xe9f1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cutSolid = IconData(
+    0xe9f2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dashboardSolid = IconData(
+    0xe9f3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const databaseSolid = IconData(
+    0xe9f4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const desktopSolid = IconData(
+    0xe9f5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const desktopSettingsSolid = IconData(
+    0xe9f6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const developmentSolid = IconData(
+    0xe9f7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const devicesSolid = IconData(
+    0xe9f8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const diamondSolid = IconData(
+    0xe9f9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const diceSolid = IconData(
+    0xe9fa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const directionSolid = IconData(
+    0xe9fb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const discordSolid = IconData(
+    0xe9fc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dislikeSolid = IconData(
+    0xe9fd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dNASolid = IconData(
+    0xe9fe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentSolid = IconData(
+    0xe9ff,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentChartSolid = IconData(
+    0xea00,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentCodeSolid = IconData(
+    0xea01,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentDownloadSolid = IconData(
+    0xea02,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentLinkSolid = IconData(
+    0xea03,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentStarSolid = IconData(
+    0xea04,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentTickSolid = IconData(
+    0xea05,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentUploadSolid = IconData(
+    0xea06,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollarSolid = IconData(
+    0xea07,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollarCoinSolid = IconData(
+    0xea08,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollarSwapSolid = IconData(
+    0xea09,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const doorSolid = IconData(
+    0xea0a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsHSolid = IconData(
+    0xea0b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsHCircleSolid = IconData(
+    0xea0c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsVSolid = IconData(
+    0xea0d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsVCircleSolid = IconData(
+    0xea0e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dressSolid = IconData(
+    0xea0f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dribbbleSolid = IconData(
+    0xea10,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dropCapSolid = IconData(
+    0xea11,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const editSolid = IconData(
+    0xea12,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const editAltSolid = IconData(
+    0xea13,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eggSolid = IconData(
+    0xea14,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eggCrackedSolid = IconData(
+    0xea15,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const elementSolid = IconData(
+    0xea16,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiSolid = IconData(
+    0xea17,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiHappySolid = IconData(
+    0xea18,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiNeutralSolid = IconData(
+    0xea19,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiSadSolid = IconData(
+    0xea1a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiSleepySolid = IconData(
+    0xea1b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiWinkSolid = IconData(
+    0xea1c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eraserSolid = IconData(
+    0xea1d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ethereumSolid = IconData(
+    0xea1e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const euroSolid = IconData(
+    0xea1f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const euroSwapSolid = IconData(
+    0xea20,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const explodeSolid = IconData(
+    0xea21,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const exploreSolid = IconData(
+    0xea22,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const exponentialSolid = IconData(
+    0xea23,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const exportSolid = IconData(
+    0xea24,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eyeSolid = IconData(
+    0xea25,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eyeSlashSolid = IconData(
+    0xea26,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const faceIdSolid = IconData(
+    0xea27,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const facebookSolid = IconData(
+    0xea28,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const facebook1Solid = IconData(
+    0xea29,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fanSolid = IconData(
+    0xea2a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const featherSolid = IconData(
+    0xea2b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const featherAddSolid = IconData(
+    0xea2c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const featherAISolid = IconData(
+    0xea2d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const figmaSolid = IconData(
+    0xea2e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fileConvertSolid = IconData(
+    0xea2f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fileRotateSolid = IconData(
+    0xea30,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filterSolid = IconData(
+    0xea31,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filterAltSolid = IconData(
+    0xea32,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filterAlt2Solid = IconData(
+    0xea33,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fingerprintSolid = IconData(
+    0xea34,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fireSolid = IconData(
+    0xea35,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const firstAidSolid = IconData(
+    0xea36,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fishSolid = IconData(
+    0xea37,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fishBowlSolid = IconData(
+    0xea38,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flagSolid = IconData(
+    0xea39,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flagAltSolid = IconData(
+    0xea3a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flashSolid = IconData(
+    0xea3b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flashOffSolid = IconData(
+    0xea3c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flattenSolid = IconData(
+    0xea3d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flowerSolid = IconData(
+    0xea3e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderSolid = IconData(
+    0xea3f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderAddSolid = IconData(
+    0xea40,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderDownloadSolid = IconData(
+    0xea41,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderFavouriteSolid = IconData(
+    0xea42,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderOpenSolid = IconData(
+    0xea43,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderRemoveSolid = IconData(
+    0xea44,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderSecuredSolid = IconData(
+    0xea45,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderSyncSolid = IconData(
+    0xea46,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderTickSolid = IconData(
+    0xea47,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderTransferSolid = IconData(
+    0xea48,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderUploadSolid = IconData(
+    0xea49,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderZipSolid = IconData(
+    0xea4a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const footStepSolid = IconData(
+    0xea4b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkSolid = IconData(
+    0xea4c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkKnifeSolid = IconData(
+    0xea4d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkKnifeCrossedSolid = IconData(
+    0xea4e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkSpoonSolid = IconData(
+    0xea4f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forwardSolid = IconData(
+    0xea50,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward5sSolid = IconData(
+    0xea51,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward10sSolid = IconData(
+    0xea52,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forwardCircleSolid = IconData(
+    0xea53,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fractionSolid = IconData(
+    0xea54,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frameSolid = IconData(
+    0xea55,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const framerSolid = IconData(
+    0xea56,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const friedEggSolid = IconData(
+    0xea57,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const functionSolid = IconData(
+    0xea58,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallerySolid = IconData(
+    0xea59,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const galleryAddSolid = IconData(
+    0xea5a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const galleryCrossSolid = IconData(
+    0xea5b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const galleryRemoveSolid = IconData(
+    0xea5c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const galleryTickSolid = IconData(
+    0xea5d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gameControlsSolid = IconData(
+    0xea5e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gamepadSolid = IconData(
+    0xea5f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gamepadScreenSolid = IconData(
+    0xea60,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gasSolid = IconData(
+    0xea61,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gemSolid = IconData(
+    0xea62,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const genderBoySolid = IconData(
+    0xea63,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const genderGirlSolid = IconData(
+    0xea64,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ghostSolid = IconData(
+    0xea65,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gIFSolid = IconData(
+    0xea66,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const giftSolid = IconData(
+    0xea67,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const girlSolid = IconData(
+    0xea68,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gitCommitSolid = IconData(
+    0xea69,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const githubSolid = IconData(
+    0xea6a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassCupSolid = IconData(
+    0xea6b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassCupBrokenSolid = IconData(
+    0xea6c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassesSolid = IconData(
+    0xea6d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassesAltSolid = IconData(
+    0xea6e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const globeSolid = IconData(
+    0xea6f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const globeAltSolid = IconData(
+    0xea70,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const golfCourseSolid = IconData(
+    0xea71,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const googleSolid = IconData(
+    0xea72,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gpsSolid = IconData(
+    0xea73,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gpsSlashSolid = IconData(
+    0xea74,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const graduationCapSolid = IconData(
+    0xea75,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid1Solid = IconData(
+    0xea76,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid2Solid = IconData(
+    0xea77,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid3Solid = IconData(
+    0xea78,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const groceryBasketSolid = IconData(
+    0xea79,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const groupSolid = IconData(
+    0xea7a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gunSolid = IconData(
+    0xea7b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gymSolid = IconData(
+    0xea7c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h1Solid = IconData(
+    0xea7d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h2Solid = IconData(
+    0xea7e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h3Solid = IconData(
+    0xea7f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h4Solid = IconData(
+    0xea80,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h5Solid = IconData(
+    0xea81,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h6Solid = IconData(
+    0xea82,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hamburgerSolid = IconData(
+    0xea83,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hammerSolid = IconData(
+    0xea84,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const handSolid = IconData(
+    0xea85,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hangerSolid = IconData(
+    0xea86,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hashtagSolid = IconData(
+    0xea87,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hatSolid = IconData(
+    0xea88,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hDRSolid = IconData(
+    0xea89,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headingSolid = IconData(
+    0xea8a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headphoneSolid = IconData(
+    0xea8b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headphoneSlashSolid = IconData(
+    0xea8c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headsetSolid = IconData(
+    0xea8d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartSolid = IconData(
+    0xea8e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart1Solid = IconData(
+    0xea8f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartAddSolid = IconData(
+    0xea90,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartArrowSolid = IconData(
+    0xea91,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartBreakSolid = IconData(
+    0xea92,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartbeatSolid = IconData(
+    0xea93,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartbeatAltSolid = IconData(
+    0xea94,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartsSolid = IconData(
+    0xea95,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heelsSolid = IconData(
+    0xea96,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const helicopterSolid = IconData(
+    0xea97,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const helmetSolid = IconData(
+    0xea98,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const helpSolid = IconData(
+    0xea99,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchySolid = IconData(
+    0xea9a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const historySolid = IconData(
+    0xea9b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const homeSolid = IconData(
+    0xea9c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home2Solid = IconData(
+    0xea9d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home3Solid = IconData(
+    0xea9e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home4Solid = IconData(
+    0xea9f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home5Solid = IconData(
+    0xeaa0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hospitalSolid = IconData(
+    0xeaa1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hourglassSolid = IconData(
+    0xeaa2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const html3Solid = IconData(
+    0xeaa3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const html5Solid = IconData(
+    0xeaa4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hundredSolid = IconData(
+    0xeaa5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageAISolid = IconData(
+    0xeaa6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageEditSolid = IconData(
+    0xeaa7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageFilterSolid = IconData(
+    0xeaa8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageSearchSolid = IconData(
+    0xeaa9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const importSolid = IconData(
+    0xeaaa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const inboxSolid = IconData(
+    0xeaab,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const inboxEmptySolid = IconData(
+    0xeaac,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const inboxUnreadSolid = IconData(
+    0xeaad,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const incognitoSolid = IconData(
+    0xeaae,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const indentIncreaseSolid = IconData(
+    0xeaaf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const indentReduceSolid = IconData(
+    0xeab0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const infoSolid = IconData(
+    0xeab1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const infoTriangleSolid = IconData(
+    0xeab2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const instagramSolid = IconData(
+    0xeab3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const instanceSolid = IconData(
+    0xeab4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const islandSolid = IconData(
+    0xeab5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const japaneseSolid = IconData(
+    0xeab6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const javascriptSolid = IconData(
+    0xeab7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const jigsawPuzzleSolid = IconData(
+    0xeab8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keySolid = IconData(
+    0xeab9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keyAltSolid = IconData(
+    0xeaba,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keyboardSolid = IconData(
+    0xeabb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const kidneySolid = IconData(
+    0xeabc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const knightSolid = IconData(
+    0xeabd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const koreanSolid = IconData(
+    0xeabe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lampSolid = IconData(
+    0xeabf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lanscapeSolid = IconData(
+    0xeac0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const laptopSolid = IconData(
+    0xeac1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const layersSolid = IconData(
+    0xeac2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const layersAltSolid = IconData(
+    0xeac3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const leaderboardSolid = IconData(
+    0xeac4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const leafSolid = IconData(
+    0xeac5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const letterBlocksSolid = IconData(
+    0xeac6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const letterSpacingSolid = IconData(
+    0xeac7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightBulbSolid = IconData(
+    0xeac8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightBulbSlashSolid = IconData(
+    0xeac9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightbulbHangingSolid = IconData(
+    0xeaca,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightningSolid = IconData(
+    0xeacb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const likeSolid = IconData(
+    0xeacc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lineHeightSolid = IconData(
+    0xeacd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const linkSolid = IconData(
+    0xeace,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const linkAltSolid = IconData(
+    0xeacf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const linkedinSolid = IconData(
+    0xead0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const liquidBottle1Solid = IconData(
+    0xead1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const liquidBottle2Solid = IconData(
+    0xead2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const listsSolid = IconData(
+    0xead3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const listsNumberedSolid = IconData(
+    0xead4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const litecoinSolid = IconData(
+    0xead5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationSolid = IconData(
+    0xead6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationAddSolid = IconData(
+    0xead7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationCrossSolid = IconData(
+    0xead8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationRemoveSolid = IconData(
+    0xead9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationSlashSolid = IconData(
+    0xeada,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationTickSolid = IconData(
+    0xeadb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockSolid = IconData(
+    0xeadc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockAltSolid = IconData(
+    0xeadd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockAltOpenSolid = IconData(
+    0xeade,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockOpenSolid = IconData(
+    0xeadf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockWarningSolid = IconData(
+    0xeae0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lollipopSolid = IconData(
+    0xeae1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const loudspeakerSolid = IconData(
+    0xeae2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lungsSolid = IconData(
+    0xeae3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicOrbSolid = IconData(
+    0xeae4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicWandSolid = IconData(
+    0xeae5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicWand2Solid = IconData(
+    0xeae6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailSolid = IconData(
+    0xeae7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailAddSolid = IconData(
+    0xeae8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailCrossSolid = IconData(
+    0xeae9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailInSolid = IconData(
+    0xeaea,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailInfoSolid = IconData(
+    0xeaeb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailLockSolid = IconData(
+    0xeaec,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailOutSolid = IconData(
+    0xeaed,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailRemoveSolid = IconData(
+    0xeaee,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailSettingsSolid = IconData(
+    0xeaef,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailTickSolid = IconData(
+    0xeaf0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailTimeSolid = IconData(
+    0xeaf1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mapSolid = IconData(
+    0xeaf2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maskSolid = IconData(
+    0xeaf3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mathsSolid = IconData(
+    0xeaf4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mediaSolid = IconData(
+    0xeaf5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const medicineSolid = IconData(
+    0xeaf6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menuSolid = IconData(
+    0xeaf7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menuAltSolid = IconData(
+    0xeaf8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menuAlt2Solid = IconData(
+    0xeaf9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageSolid = IconData(
+    0xeafa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message1Solid = IconData(
+    0xeafb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message3Solid = IconData(
+    0xeafc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAddSolid = IconData(
+    0xeafd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAddAltSolid = IconData(
+    0xeafe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAltSolid = IconData(
+    0xeaff,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt1Solid = IconData(
+    0xeb00,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt2Solid = IconData(
+    0xeb01,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt3Solid = IconData(
+    0xeb02,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageHelpSolid = IconData(
+    0xeb03,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageQuestionSolid = IconData(
+    0xeb04,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messagesSolid = IconData(
+    0xeb05,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messengerSolid = IconData(
+    0xeb06,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphoneSolid = IconData(
+    0xeb07,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone1Solid = IconData(
+    0xeb08,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphoneAltSolid = IconData(
+    0xeb09,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphoneSlashSolid = IconData(
+    0xeb0a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microwaveSolid = IconData(
+    0xeb0b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minusSolid = IconData(
+    0xeb0c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minusCircleSolid = IconData(
+    0xeb0d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minusSquareSolid = IconData(
+    0xeb0e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mirrorScreenSolid = IconData(
+    0xeb0f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moneySolid = IconData(
+    0xeb10,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money2Solid = IconData(
+    0xeb11,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money3Solid = IconData(
+    0xeb12,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moneyBagSolid = IconData(
+    0xeb13,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonSolid = IconData(
+    0xeb14,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonCloudSolid = IconData(
+    0xeb15,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonSnowSolid = IconData(
+    0xeb16,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonStarSolid = IconData(
+    0xeb17,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mosqueSolid = IconData(
+    0xeb18,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mountainSolid = IconData(
+    0xeb19,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouseSolid = IconData(
+    0xeb1a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouseLeftSolid = IconData(
+    0xeb1b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouseRightSolid = IconData(
+    0xeb1c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const musicSolid = IconData(
+    0xeb1d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const musicNoteSolid = IconData(
+    0xeb1e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nairaSolid = IconData(
+    0xeb1f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nairaCoinSolid = IconData(
+    0xeb20,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nairaSwapSolid = IconData(
+    0xeb21,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const networkSolid = IconData(
+    0xeb22,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const networkCrossSolid = IconData(
+    0xeb23,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nextSolid = IconData(
+    0xeb24,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nextCircleSolid = IconData(
+    0xeb25,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftSolid = IconData(
+    0xeb26,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftAddSolid = IconData(
+    0xeb27,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftCrossSolid = IconData(
+    0xeb28,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftFavouriteSolid = IconData(
+    0xeb29,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftProfileSolid = IconData(
+    0xeb2a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftRemoveSolid = IconData(
+    0xeb2b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftTickSolid = IconData(
+    0xeb2c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const noteSolid = IconData(
+    0xeb2d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notificationSolid = IconData(
+    0xeb2e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notificationSlashSolid = IconData(
+    0xeb2f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notificationUnreadSolid = IconData(
+    0xeb30,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const onionSlicedSolid = IconData(
+    0xeb31,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const openLinkSolid = IconData(
+    0xeb32,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const optionKeySolid = IconData(
+    0xeb33,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const orangeSolid = IconData(
+    0xeb34,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintBrushSolid = IconData(
+    0xeb35,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintBrush1Solid = IconData(
+    0xeb36,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintBucketSolid = IconData(
+    0xeb37,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paletteSolid = IconData(
+    0xeb38,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const panSolid = IconData(
+    0xeb39,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const panoramaImageSolid = IconData(
+    0xeb3a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paperCupSolid = IconData(
+    0xeb3b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pasteSolid = IconData(
+    0xeb3c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pasteTickSolid = IconData(
+    0xeb3d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pauseSolid = IconData(
+    0xeb3e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pauseCircleSolid = IconData(
+    0xeb3f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pcSpeakerSolid = IconData(
+    0xeb40,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const penBeizerSolid = IconData(
+    0xeb41,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const penSignatureSolid = IconData(
+    0xeb42,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const penToolSolid = IconData(
+    0xeb43,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentageSolid = IconData(
+    0xeb44,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentageCircleSolid = IconData(
+    0xeb45,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentageSquareSolid = IconData(
+    0xeb46,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const phoneVibrateSolid = IconData(
+    0xeb47,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pieChartSolid = IconData(
+    0xeb48,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pillSolid = IconData(
+    0xeb49,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pinSolid = IconData(
+    0xeb4a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pinterestSolid = IconData(
+    0xeb4b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pizzaSliceSolid = IconData(
+    0xeb4c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const planetSolid = IconData(
+    0xeb4d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const planet2Solid = IconData(
+    0xeb4e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const plantSolid = IconData(
+    0xeb4f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const plant2Solid = IconData(
+    0xeb50,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playSolid = IconData(
+    0xeb51,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playCircleSolid = IconData(
+    0xeb52,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playbackSolid = IconData(
+    0xeb53,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playlistSolid = IconData(
+    0xeb54,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playlistAddSolid = IconData(
+    0xeb55,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const polygonSolid = IconData(
+    0xeb56,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const popscicleSolid = IconData(
+    0xeb57,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const potSolid = IconData(
+    0xeb58,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const potraitSolid = IconData(
+    0xeb59,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const poundsSolid = IconData(
+    0xeb5a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const poundsSwapSolid = IconData(
+    0xeb5b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const powerButtonSolid = IconData(
+    0xeb5c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pressingIronSolid = IconData(
+    0xeb5d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const previousSolid = IconData(
+    0xeb5e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const previousCircleSolid = IconData(
+    0xeb5f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const printerSolid = IconData(
+    0xeb60,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const proccessorSolid = IconData(
+    0xeb61,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pullRequestSolid = IconData(
+    0xeb62,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pullSwitchOffSolid = IconData(
+    0xeb63,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pullSwitchOnSolid = IconData(
+    0xeb64,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const qouteSingleSolid = IconData(
+    0xeb65,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const qrCodeSolid = IconData(
+    0xeb66,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quoteDoubleSolid = IconData(
+    0xeb67,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radiationSolid = IconData(
+    0xeb68,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radioButtonSolid = IconData(
+    0xeb69,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radioButtonSelectedSolid = IconData(
+    0xeb6a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rainDropSolid = IconData(
+    0xeb6b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recieveMoneySolid = IconData(
+    0xeb6c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recordSolid = IconData(
+    0xeb6d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recordCircleSolid = IconData(
+    0xeb6e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recycleSolid = IconData(
+    0xeb6f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const redoSolid = IconData(
+    0xeb70,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeatSolid = IconData(
+    0xeb71,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeatOnceSolid = IconData(
+    0xeb72,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const returnKeySolid = IconData(
+    0xeb73,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const riceBowlSolid = IconData(
+    0xeb74,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rockectSolid = IconData(
+    0xeb75,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rockectAltSolid = IconData(
+    0xeb76,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rollerPaintBrushSolid = IconData(
+    0xeb77,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const roundBottomFlaskSolid = IconData(
+    0xeb78,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const routeSolid = IconData(
+    0xeb79,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const routeSignSolid = IconData(
+    0xeb7a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rowsSolid = IconData(
+    0xeb7b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rulerSolid = IconData(
+    0xeb7c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const saveSolid = IconData(
+    0xeb7d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scanSolid = IconData(
+    0xeb7e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const screenshotSolid = IconData(
+    0xeb7f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchSolid = IconData(
+    0xeb80,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchAltSolid = IconData(
+    0xeb81,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchListSolid = IconData(
+    0xeb82,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchZoomInSolid = IconData(
+    0xeb83,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchZoomOutSolid = IconData(
+    0xeb84,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendSolid = IconData(
+    0xeb85,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendAISolid = IconData(
+    0xeb86,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendAltSolid = IconData(
+    0xeb87,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendMoneySolid = IconData(
+    0xeb88,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const settingsSolid = IconData(
+    0xeb89,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const settingsAISolid = IconData(
+    0xeb8a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const settingsAltSolid = IconData(
+    0xeb8b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shareSolid = IconData(
+    0xeb8c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldSolid = IconData(
+    0xeb8d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldLightningSolid = IconData(
+    0xeb8e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldSecuritySolid = IconData(
+    0xeb8f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldTickSolid = IconData(
+    0xeb90,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldWarningSolid = IconData(
+    0xeb91,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shipSolid = IconData(
+    0xeb92,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shopSolid = IconData(
+    0xeb93,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const showerSolid = IconData(
+    0xeb94,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shuffleSolid = IconData(
+    0xeb95,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebarLeftSolid = IconData(
+    0xeb96,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebarRightSolid = IconData(
+    0xeb97,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const signinSolid = IconData(
+    0xeb98,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const signoutSolid = IconData(
+    0xeb99,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const simCardSolid = IconData(
+    0xeb9a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const skullSolid = IconData(
+    0xeb9b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slackSolid = IconData(
+    0xeb9c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slideshowSolid = IconData(
+    0xeb9d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartViewSolid = IconData(
+    0xeb9e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneSolid = IconData(
+    0xeb9f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneChargeSolid = IconData(
+    0xeba0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneRotateHSolid = IconData(
+    0xeba1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneRotateVSolid = IconData(
+    0xeba2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneSyncSolid = IconData(
+    0xeba3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const snapchatSolid = IconData(
+    0xeba4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const snowSolid = IconData(
+    0xeba5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const soccerPitchSolid = IconData(
+    0xeba6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sockSolid = IconData(
+    0xeba7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sofaSolid = IconData(
+    0xeba8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const solanaSolid = IconData(
+    0xeba9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sortSolid = IconData(
+    0xebaa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sortAscendingSolid = IconData(
+    0xebab,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sortDescendingSolid = IconData(
+    0xebac,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spaceshipSolid = IconData(
+    0xebad,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spaceshipStandingSolid = IconData(
+    0xebae,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spadeSolid = IconData(
+    0xebaf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speakerSolid = IconData(
+    0xebb0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speakersSolid = IconData(
+    0xebb1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speedometerSolid = IconData(
+    0xebb2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spiceContainerSolid = IconData(
+    0xebb3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spiceContainer2Solid = IconData(
+    0xebb4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const squareRootSolid = IconData(
+    0xebb5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const squeezeBottleSolid = IconData(
+    0xebb6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stampSolid = IconData(
+    0xebb7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const starSolid = IconData(
+    0xebb8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const starsSolid = IconData(
+    0xebb9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const starsShinySolid = IconData(
+    0xebba,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stethoscopeSolid = IconData(
+    0xebbb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stickerSolid = IconData(
+    0xebbc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stopSolid = IconData(
+    0xebbd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stopCircleSolid = IconData(
+    0xebbe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stopwatchSolid = IconData(
+    0xebbf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const suitcaseSolid = IconData(
+    0xebc0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sunSolid = IconData(
+    0xebc1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sunRiseSolid = IconData(
+    0xebc2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sunSetSolid = IconData(
+    0xebc3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const supportSolid = IconData(
+    0xebc4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const supportDollarSolid = IconData(
+    0xebc5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sweetSolid = IconData(
+    0xebc6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swimmingGogglesSolid = IconData(
+    0xebc7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const switchCameraSolid = IconData(
+    0xebc8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const switchOffSolid = IconData(
+    0xebc9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const switchOnSolid = IconData(
+    0xebca,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swordSolid = IconData(
+    0xebcb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swordShieldSolid = IconData(
+    0xebcc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swordsSolid = IconData(
+    0xebcd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const syncSolid = IconData(
+    0xebce,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const syringeSolid = IconData(
+    0xebcf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tableSolid = IconData(
+    0xebd0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const table1Solid = IconData(
+    0xebd1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tableTennisSolid = IconData(
+    0xebd2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tabletHSolid = IconData(
+    0xebd3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tabletVSolid = IconData(
+    0xebd4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tacosSolid = IconData(
+    0xebd5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tagSolid = IconData(
+    0xebd6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const targetSolid = IconData(
+    0xebd7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const telegramSolid = IconData(
+    0xebd8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const terminalSolid = IconData(
+    0xebd9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const terminalPcSolid = IconData(
+    0xebda,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tetherUsdtSolid = IconData(
+    0xebdb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textSolid = IconData(
+    0xebdc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textAltSolid = IconData(
+    0xebdd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textBoldSolid = IconData(
+    0xebde,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textCenterSolid = IconData(
+    0xebdf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textCharacterSolid = IconData(
+    0xebe0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textItalicsSolid = IconData(
+    0xebe1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textJustifySolid = IconData(
+    0xebe2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textLeftAlignSolid = IconData(
+    0xebe3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textRightAlignSolid = IconData(
+    0xebe4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textStrikeThroughSolid = IconData(
+    0xebe5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textSuperscriptSolid = IconData(
+    0xebe6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textUnderlineSolid = IconData(
+    0xebe7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textUnderscriptSolid = IconData(
+    0xebe8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const themeSolid = IconData(
+    0xebe9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thermometerColdSolid = IconData(
+    0xebea,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thermometerHotSolid = IconData(
+    0xebeb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thermometerReadingSolid = IconData(
+    0xebec,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const threadsSolid = IconData(
+    0xebed,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tickSolid = IconData(
+    0xebee,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tickCircleSolid = IconData(
+    0xebef,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticketSolid = IconData(
+    0xebf0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticketStarSolid = IconData(
+    0xebf1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tiktokSolid = IconData(
+    0xebf2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tissueSolid = IconData(
+    0xebf3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const toothSolid = IconData(
+    0xebf4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const totthbrushSolid = IconData(
+    0xebf5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const towerCraneSolid = IconData(
+    0xebf6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trainSolid = IconData(
+    0xebf7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trashSolid = IconData(
+    0xebf8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trashAltSolid = IconData(
+    0xebf9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const travelingBoxSolid = IconData(
+    0xebfa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const treeSolid = IconData(
+    0xebfb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tree2Solid = IconData(
+    0xebfc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trophySolid = IconData(
+    0xebfd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckSolid = IconData(
+    0xebfe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckAddSolid = IconData(
+    0xebff,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckCrossSolid = IconData(
+    0xec00,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckMinusSolid = IconData(
+    0xec01,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckSpeedSolid = IconData(
+    0xec02,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckTickSolid = IconData(
+    0xec03,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckTimeSolid = IconData(
+    0xec04,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tvSolid = IconData(
+    0xec05,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const twitterSolid = IconData(
+    0xec06,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const umbrellaSolid = IconData(
+    0xec07,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const undoSolid = IconData(
+    0xec08,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const unlinkSolid = IconData(
+    0xec09,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const unlinkAltSolid = IconData(
+    0xec0a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userSolid = IconData(
+    0xec0b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userAddSolid = IconData(
+    0xec0c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userCircleSolid = IconData(
+    0xec0d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userCrossSolid = IconData(
+    0xec0e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userGroupSolid = IconData(
+    0xec0f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userHeartSolid = IconData(
+    0xec10,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userRemoveSolid = IconData(
+    0xec11,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userSettingsSolid = IconData(
+    0xec12,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userShieldSolid = IconData(
+    0xec13,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userStorySolid = IconData(
+    0xec14,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userTickSolid = IconData(
+    0xec15,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const usersSolid = IconData(
+    0xec16,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const variablesSolid = IconData(
+    0xec17,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const verifiedSolid = IconData(
+    0xec18,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const videoSolid = IconData(
+    0xec19,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video1Solid = IconData(
+    0xec1a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const videoAltSolid = IconData(
+    0xec1b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const videoSlashSolid = IconData(
+    0xec1c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const voiceNoteSolid = IconData(
+    0xec1d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volleyballSolid = IconData(
+    0xec1e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeSolid = IconData(
+    0xec1f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeDecreaseSolid = IconData(
+    0xec20,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeHighSolid = IconData(
+    0xec21,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeIncreaseSolid = IconData(
+    0xec22,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeLowSolid = IconData(
+    0xec23,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeMuteSolid = IconData(
+    0xec24,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeSlashSolid = IconData(
+    0xec25,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRSolid = IconData(
+    0xec26,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRChargeSolid = IconData(
+    0xec27,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRConnectSolid = IconData(
+    0xec28,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRScreenSolid = IconData(
+    0xec29,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletSolid = IconData(
+    0xec2a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletAddSolid = IconData(
+    0xec2b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletCheckSolid = IconData(
+    0xec2c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletCrossSolid = IconData(
+    0xec2d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletFundSolid = IconData(
+    0xec2e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletRemoveSolid = IconData(
+    0xec2f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletWithdrawSolid = IconData(
+    0xec30,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const washingMachineSolid = IconData(
+    0xec31,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const weighingScaleSolid = IconData(
+    0xec32,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const whatsappSolid = IconData(
+    0xec33,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wheelchairSolid = IconData(
+    0xec34,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wifiSolid = IconData(
+    0xec35,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wifiNoInternetSolid = IconData(
+    0xec36,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const windSolid = IconData(
+    0xec37,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const windowsSolid = IconData(
+    0xec38,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wristwatchRoundSolid = IconData(
+    0xec39,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wristwatchSquareSolid = IconData(
+    0xec3a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const writeAISolid = IconData(
+    0xec3b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const xSolid = IconData(
+    0xec3c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const youtubeSolid = IconData(
+    0xec3d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const zoomSolid = IconData(
+    0xec3e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const addCircle = IconData(
+    0xec3f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const addSquare = IconData(
+    0xec40,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const add = IconData(
+    0xec41,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const aI = IconData(
+    0xec42,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplaneLand = IconData(
+    0xec43,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplaneTakeOff = IconData(
+    0xec44,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplane = IconData(
+    0xec45,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airpods = IconData(
+    0xec46,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const alien = IconData(
+    0xec47,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const anchor = IconData(
+    0xec48,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const android = IconData(
+    0xec49,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const appleFruit = IconData(
+    0xec4a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const apple = IconData(
+    0xec4b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arabic = IconData(
+    0xec4c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowAllSides = IconData(
+    0xec4d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowBottomLeft = IconData(
+    0xec4e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowBottomRight = IconData(
+    0xec4f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleDown = IconData(
+    0xec50,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleLeft = IconData(
+    0xec51,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleRight = IconData(
+    0xec52,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowCircleUp = IconData(
+    0xec53,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowDownAlt = IconData(
+    0xec54,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowDown = IconData(
+    0xec55,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarDown = IconData(
+    0xec56,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarLeft = IconData(
+    0xec57,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarRight = IconData(
+    0xec58,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowFarUp = IconData(
+    0xec59,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInOut = IconData(
+    0xec5a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInwardsAlt = IconData(
+    0xec5b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInwardsSideways = IconData(
+    0xec5c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowInwards = IconData(
+    0xec5d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeft2 = IconData(
+    0xec5e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftAlt = IconData(
+    0xec5f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftRight1 = IconData(
+    0xec60,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftRight2 = IconData(
+    0xec61,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeftRight = IconData(
+    0xec62,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowLeft = IconData(
+    0xec63,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowOutwardsAlt = IconData(
+    0xec64,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowOutwardsSideways = IconData(
+    0xec65,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowOutwards = IconData(
+    0xec66,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRight2 = IconData(
+    0xec67,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRightAlt = IconData(
+    0xec68,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRight = IconData(
+    0xec69,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRotateLeft = IconData(
+    0xec6a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowRotateRight = IconData(
+    0xec6b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowShoot = IconData(
+    0xec6c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareDown1 = IconData(
+    0xec6d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareDown = IconData(
+    0xec6e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareLeft1 = IconData(
+    0xec6f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareLeft = IconData(
+    0xec70,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareRight1 = IconData(
+    0xec71,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareRight = IconData(
+    0xec72,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareUp1 = IconData(
+    0xec73,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowSquareUp = IconData(
+    0xec74,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowTopBottom = IconData(
+    0xec75,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowTopLeft = IconData(
+    0xec76,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowTopRight = IconData(
+    0xec77,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowUpAlt = IconData(
+    0xec78,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrowUp = IconData(
+    0xec79,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const at = IconData(
+    0xec7a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const atlas = IconData(
+    0xec7b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const attachment = IconData(
+    0xec7c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backspace = IconData(
+    0xec7d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward5s = IconData(
+    0xec7e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward10s = IconData(
+    0xec7f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward = IconData(
+    0xec80,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backwardsCircle = IconData(
+    0xec81,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const badge2nd = IconData(
+    0xec82,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const badge3rd = IconData(
+    0xec83,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const badge = IconData(
+    0xec84,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag2 = IconData(
+    0xec85,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag3 = IconData(
+    0xec86,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bagBow = IconData(
+    0xec87,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag = IconData(
+    0xec88,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bagde1st = IconData(
+    0xec89,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ball = IconData(
+    0xec8a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const baloon = IconData(
+    0xec8b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bank = IconData(
+    0xec8c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const barsH = IconData(
+    0xec8d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const barsV = IconData(
+    0xec8e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const baseball = IconData(
+    0xec8f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH25 = IconData(
+    0xec90,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH50 = IconData(
+    0xec91,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH75 = IconData(
+    0xec92,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH100 = IconData(
+    0xec93,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryHCharging = IconData(
+    0xec94,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryH = IconData(
+    0xec95,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV25 = IconData(
+    0xec96,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV50 = IconData(
+    0xec97,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV75 = IconData(
+    0xec98,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV100 = IconData(
+    0xec99,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryVCharging = IconData(
+    0xec9a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const batteryV = IconData(
+    0xec9b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bed = IconData(
+    0xec9c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const beerCup = IconData(
+    0xec9d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const behance = IconData(
+    0xec9e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const beizerCurve = IconData(
+    0xec9f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bicycle = IconData(
+    0xeca0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bikini = IconData(
+    0xeca1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const binance = IconData(
+    0xeca2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoinSwap = IconData(
+    0xeca3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoin = IconData(
+    0xeca4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blockAlt = IconData(
+    0xeca5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const block = IconData(
+    0xeca6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bluetooth = IconData(
+    0xeca7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blushBrush1 = IconData(
+    0xeca8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blushBrush = IconData(
+    0xeca9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boat = IconData(
+    0xecaa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bomb = IconData(
+    0xecab,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bones = IconData(
+    0xecac,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookLibrary = IconData(
+    0xecad,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookOpen = IconData(
+    0xecae,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const book = IconData(
+    0xecaf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarkAdd = IconData(
+    0xecb0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarkStar = IconData(
+    0xecb1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmark = IconData(
+    0xecb2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmarks = IconData(
+    0xecb3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boot = IconData(
+    0xecb4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderAllSides = IconData(
+    0xecb5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderBottom = IconData(
+    0xecb6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderLeft = IconData(
+    0xecb7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderRight = IconData(
+    0xecb8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const borderTop = IconData(
+    0xecb9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bot = IconData(
+    0xecba,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bottleWine = IconData(
+    0xecbb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bow = IconData(
+    0xecbc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bowlingBallPin = IconData(
+    0xecbd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bowlingBall = IconData(
+    0xecbe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box = IconData(
+    0xecbf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boxes = IconData(
+    0xecc0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const boy = IconData(
+    0xecc1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bracelet1 = IconData(
+    0xecc2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bracelet = IconData(
+    0xecc3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const branch = IconData(
+    0xecc4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bread = IconData(
+    0xecc5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const browser = IconData(
+    0xecc6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bug = IconData(
+    0xecc7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const building2 = IconData(
+    0xecc8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const building = IconData(
+    0xecc9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bus = IconData(
+    0xecca,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cactus = IconData(
+    0xeccb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cake = IconData(
+    0xeccc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calculator = IconData(
+    0xeccd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarAdd = IconData(
+    0xecce,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarAlt = IconData(
+    0xeccf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarEdit1 = IconData(
+    0xecd0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarEdit2 = IconData(
+    0xecd1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarEdit3 = IconData(
+    0xecd2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarEdit = IconData(
+    0xecd3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarFavourite = IconData(
+    0xecd4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarFlight = IconData(
+    0xecd5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarSync = IconData(
+    0xecd6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendarTime = IconData(
+    0xecd7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar = IconData(
+    0xecd8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call1 = IconData(
+    0xecd9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callAdd1 = IconData(
+    0xecda,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callAdd = IconData(
+    0xecdb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callBlock1 = IconData(
+    0xecdc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callBlock = IconData(
+    0xecdd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callCross1 = IconData(
+    0xecde,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callCross = IconData(
+    0xecdf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callIncoming1 = IconData(
+    0xece0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callIncoming = IconData(
+    0xece1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callOutgoing1 = IconData(
+    0xece2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callOutgoing = IconData(
+    0xece3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callRemove1 = IconData(
+    0xece4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callRemove = IconData(
+    0xece5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callRinging1 = IconData(
+    0xece6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callRinging = IconData(
+    0xece7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callSlash1 = IconData(
+    0xece8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callSlash = IconData(
+    0xece9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callTick1 = IconData(
+    0xecea,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const callTick = IconData(
+    0xeceb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call = IconData(
+    0xecec,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cameraShutter = IconData(
+    0xeced,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cameraSlash = IconData(
+    0xecee,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const camera = IconData(
+    0xecef,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candle1 = IconData(
+    0xecf0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candleH = IconData(
+    0xecf1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candleV = IconData(
+    0xecf2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candle = IconData(
+    0xecf3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const car = IconData(
+    0xecf4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardAdd = IconData(
+    0xecf5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardCross = IconData(
+    0xecf6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardEarn = IconData(
+    0xecf7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardRemove = IconData(
+    0xecf8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardSpend = IconData(
+    0xecf9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardTick = IconData(
+    0xecfa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card = IconData(
+    0xecfb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleDown = IconData(
+    0xecfc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleLeft = IconData(
+    0xecfd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleRight = IconData(
+    0xecfe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDoubleUp = IconData(
+    0xecff,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretDown = IconData(
+    0xed00,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretLeft = IconData(
+    0xed01,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretRight = IconData(
+    0xed02,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const caretUp = IconData(
+    0xed03,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const carrot = IconData(
+    0xed04,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartAdd = IconData(
+    0xed05,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartCross = IconData(
+    0xed06,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartRemove = IconData(
+    0xed07,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cartTick = IconData(
+    0xed08,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cart = IconData(
+    0xed09,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cCTVAlt = IconData(
+    0xed0a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cCTV = IconData(
+    0xed0b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chair = IconData(
+    0xed0c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const charger = IconData(
+    0xed0d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chartDown = IconData(
+    0xed0e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chartUp = IconData(
+    0xed0f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart = IconData(
+    0xed10,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checkboxChecked = IconData(
+    0xed11,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checkboxEmpty = IconData(
+    0xed12,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checkboxMixed = IconData(
+    0xed13,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const checklist = IconData(
+    0xed14,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cherry = IconData(
+    0xed15,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chiliPepper = IconData(
+    0xed16,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const christmasTree = IconData(
+    0xed17,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const church = IconData(
+    0xed18,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloche = IconData(
+    0xed19,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clockAlarm = IconData(
+    0xed1a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clockSnooze = IconData(
+    0xed1b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clock = IconData(
+    0xed1c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closeCircle = IconData(
+    0xed1d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closeSquare = IconData(
+    0xed1e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const close = IconData(
+    0xed1f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const closedCaptions = IconData(
+    0xed20,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloth = IconData(
+    0xed21,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudDownload = IconData(
+    0xed22,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudLightning = IconData(
+    0xed23,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudOffline = IconData(
+    0xed24,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudPartlySunny = IconData(
+    0xed25,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudRain = IconData(
+    0xed26,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudSnow = IconData(
+    0xed27,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudStorm = IconData(
+    0xed28,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudSync = IconData(
+    0xed29,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudTick = IconData(
+    0xed2a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudTransfer = IconData(
+    0xed2b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloudUpload = IconData(
+    0xed2c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud = IconData(
+    0xed2d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clouds = IconData(
+    0xed2e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const club = IconData(
+    0xed2f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const codePc = IconData(
+    0xed30,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const code = IconData(
+    0xed31,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coffeeBean = IconData(
+    0xed32,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinEuro = IconData(
+    0xed33,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinPounds = IconData(
+    0xed34,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinStarSwap = IconData(
+    0xed35,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coinSwap = IconData(
+    0xed36,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coins = IconData(
+    0xed37,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colorFilter = IconData(
+    0xed38,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colorPicker = IconData(
+    0xed39,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const columns = IconData(
+    0xed3a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const comb1 = IconData(
+    0xed3b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const comb = IconData(
+    0xed3c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const commandKey = IconData(
+    0xed3d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const component = IconData(
+    0xed3e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const confetti = IconData(
+    0xed3f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const contacts = IconData(
+    0xed40,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cooker = IconData(
+    0xed41,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cookie = IconData(
+    0xed42,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const copy = IconData(
+    0xed43,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cropRotate = IconData(
+    0xed44,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const crop = IconData(
+    0xed45,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const crown = IconData(
+    0xed46,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const css = IconData(
+    0xed47,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cupStraw = IconData(
+    0xed48,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cup = IconData(
+    0xed49,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const curlyBracket = IconData(
+    0xed4a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cursor = IconData(
+    0xed4b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cut = IconData(
+    0xed4c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dashboard = IconData(
+    0xed4d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const database = IconData(
+    0xed4e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const desktopSettings = IconData(
+    0xed4f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const desktop = IconData(
+    0xed50,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const development = IconData(
+    0xed51,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const devices = IconData(
+    0xed52,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const diamond = IconData(
+    0xed53,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dice = IconData(
+    0xed54,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direction = IconData(
+    0xed55,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const discord = IconData(
+    0xed56,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dislike = IconData(
+    0xed57,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dNA = IconData(
+    0xed58,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentChart = IconData(
+    0xed59,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentCode = IconData(
+    0xed5a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentDownload = IconData(
+    0xed5b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentLink = IconData(
+    0xed5c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentStar = IconData(
+    0xed5d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentTick = IconData(
+    0xed5e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const documentUpload = IconData(
+    0xed5f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document = IconData(
+    0xed60,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollarCoin = IconData(
+    0xed61,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollarSwap = IconData(
+    0xed62,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const door = IconData(
+    0xed63,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsHCircle = IconData(
+    0xed64,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsH = IconData(
+    0xed65,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsVCircle = IconData(
+    0xed66,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dotsV = IconData(
+    0xed67,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dress = IconData(
+    0xed68,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dribbble = IconData(
+    0xed69,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dropCap = IconData(
+    0xed6a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const earRing1 = IconData(
+    0xed6b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const earRing = IconData(
+    0xed6c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const editAlt = IconData(
+    0xed6d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const edit = IconData(
+    0xed6e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eggCracked = IconData(
+    0xed6f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const egg = IconData(
+    0xed70,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element = IconData(
+    0xed71,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiHappy = IconData(
+    0xed72,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiNeutral = IconData(
+    0xed73,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiSad = IconData(
+    0xed74,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiSleepy = IconData(
+    0xed75,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emojiWink = IconData(
+    0xed76,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emoji = IconData(
+    0xed77,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eraser = IconData(
+    0xed78,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ethereum = IconData(
+    0xed79,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const euroSwap = IconData(
+    0xed7a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const euro = IconData(
+    0xed7b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const explode = IconData(
+    0xed7c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const explore = IconData(
+    0xed7d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const exponential = IconData(
+    0xed7e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const export = IconData(
+    0xed7f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eyeSlash = IconData(
+    0xed80,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eye = IconData(
+    0xed81,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const faceId = IconData(
+    0xed82,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const facebookAlt = IconData(
+    0xed83,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const facebook = IconData(
+    0xed84,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fan = IconData(
+    0xed85,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const featherAdd = IconData(
+    0xed86,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const featherAI = IconData(
+    0xed87,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const feather = IconData(
+    0xed88,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const figma = IconData(
+    0xed89,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fileConvert = IconData(
+    0xed8a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fileRotate = IconData(
+    0xed8b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filterAlt2 = IconData(
+    0xed8c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filterAlt = IconData(
+    0xed8d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter = IconData(
+    0xed8e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fingerNails1 = IconData(
+    0xed8f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fingerNails = IconData(
+    0xed90,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fingerprint = IconData(
+    0xed91,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fire = IconData(
+    0xed92,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const firstAid = IconData(
+    0xed93,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fishBowl = IconData(
+    0xed94,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fish = IconData(
+    0xed95,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flagAlt = IconData(
+    0xed96,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flag = IconData(
+    0xed97,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flashOff = IconData(
+    0xed98,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash = IconData(
+    0xed99,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flatten = IconData(
+    0xed9a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flower = IconData(
+    0xed9b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderAdd = IconData(
+    0xed9c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderDownload = IconData(
+    0xed9d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderFavourite = IconData(
+    0xed9e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderOpen = IconData(
+    0xed9f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderRemove = IconData(
+    0xeda0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderSecured = IconData(
+    0xeda1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderSync = IconData(
+    0xeda2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderTick = IconData(
+    0xeda3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderTransfer = IconData(
+    0xeda4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderUpload = IconData(
+    0xeda5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folderZip = IconData(
+    0xeda6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder = IconData(
+    0xeda7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const footStep = IconData(
+    0xeda8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkKnifeCrossed = IconData(
+    0xeda9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkKnife = IconData(
+    0xedaa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forkSpoon = IconData(
+    0xedab,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fork = IconData(
+    0xedac,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward5s = IconData(
+    0xedad,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward10s = IconData(
+    0xedae,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forwardCircle = IconData(
+    0xedaf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward = IconData(
+    0xedb0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fraction = IconData(
+    0xedb1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame = IconData(
+    0xedb2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const framer = IconData(
+    0xedb3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const friedEgg = IconData(
+    0xedb4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const function = IconData(
+    0xedb5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gameControls = IconData(
+    0xedb6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gamepadScreen = IconData(
+    0xedb7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gamepad = IconData(
+    0xedb8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gas = IconData(
+    0xedb9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gem = IconData(
+    0xedba,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const genderBoy = IconData(
+    0xedbb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const genderGirl = IconData(
+    0xedbc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ghost = IconData(
+    0xedbd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gIF = IconData(
+    0xedbe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gift = IconData(
+    0xedbf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const girl = IconData(
+    0xedc0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gitCommit = IconData(
+    0xedc1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const github = IconData(
+    0xedc2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassCupBroken = IconData(
+    0xedc3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassCup = IconData(
+    0xedc4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glassesAlt = IconData(
+    0xedc5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glasses = IconData(
+    0xedc6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const globeAlt = IconData(
+    0xedc7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const globe = IconData(
+    0xedc8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const golfCourse = IconData(
+    0xedc9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const google = IconData(
+    0xedca,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gpsSlash = IconData(
+    0xedcb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gps = IconData(
+    0xedcc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const graduationCap = IconData(
+    0xedcd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid1 = IconData(
+    0xedce,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid2 = IconData(
+    0xedcf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid3 = IconData(
+    0xedd0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const groceryBasket = IconData(
+    0xedd1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group = IconData(
+    0xedd2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gun = IconData(
+    0xedd3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gym = IconData(
+    0xedd4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h1 = IconData(
+    0xedd5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h2 = IconData(
+    0xedd6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h3 = IconData(
+    0xedd7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h4 = IconData(
+    0xedd8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h5 = IconData(
+    0xedd9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const h6 = IconData(
+    0xedda,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hairComb1 = IconData(
+    0xeddb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hairComb = IconData(
+    0xeddc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hairDryer1 = IconData(
+    0xeddd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hairDryer = IconData(
+    0xedde,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hamburger = IconData(
+    0xeddf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hammer = IconData(
+    0xede0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hand = IconData(
+    0xede1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hanger = IconData(
+    0xede2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hashtag = IconData(
+    0xede3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hat = IconData(
+    0xede4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hDR = IconData(
+    0xede5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heading = IconData(
+    0xede6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headphoneSlash = IconData(
+    0xede7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headphone = IconData(
+    0xede8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headset = IconData(
+    0xede9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart2 = IconData(
+    0xedea,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartAdd = IconData(
+    0xedeb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartArrow = IconData(
+    0xedec,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartBreak = IconData(
+    0xeded,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart = IconData(
+    0xedee,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartbeatAlt = IconData(
+    0xedef,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heartbeat = IconData(
+    0xedf0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hearts = IconData(
+    0xedf1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heels = IconData(
+    0xedf2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const helicopter = IconData(
+    0xedf3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const helmet = IconData(
+    0xedf4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const help = IconData(
+    0xedf5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy = IconData(
+    0xedf6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const history = IconData(
+    0xedf7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hospital = IconData(
+    0xedf8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hourglass = IconData(
+    0xedf9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const html3 = IconData(
+    0xedfa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const html5 = IconData(
+    0xedfb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hundred = IconData(
+    0xedfc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageAdd = IconData(
+    0xedfd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageAI = IconData(
+    0xedfe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageCross = IconData(
+    0xedff,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageEdit = IconData(
+    0xee00,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageFilter = IconData(
+    0xee01,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageRemove = IconData(
+    0xee02,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageSearch = IconData(
+    0xee03,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const imageTick = IconData(
+    0xee04,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const image = IconData(
+    0xee05,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const import = IconData(
+    0xee06,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const inboxEmpty = IconData(
+    0xee07,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const inboxUnread = IconData(
+    0xee08,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const inbox = IconData(
+    0xee09,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const incognito = IconData(
+    0xee0a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const indentIncrease = IconData(
+    0xee0b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const indentReduce = IconData(
+    0xee0c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const infoTriangle = IconData(
+    0xee0d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const info = IconData(
+    0xee0e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const instagram = IconData(
+    0xee0f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const instance = IconData(
+    0xee10,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const island = IconData(
+    0xee11,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const japanese = IconData(
+    0xee12,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const javascript = IconData(
+    0xee13,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const jigsawPuzzle = IconData(
+    0xee14,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keyAlt = IconData(
+    0xee15,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const key = IconData(
+    0xee16,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keyboard = IconData(
+    0xee17,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const kidney = IconData(
+    0xee18,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const knight = IconData(
+    0xee19,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const korean = IconData(
+    0xee1a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lamp = IconData(
+    0xee1b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lanscape = IconData(
+    0xee1c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const laptop = IconData(
+    0xee1d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const layersAlt = IconData(
+    0xee1e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const layers = IconData(
+    0xee1f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const leaderboard = IconData(
+    0xee20,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const leaf = IconData(
+    0xee21,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const letterBlocks = IconData(
+    0xee22,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const letterSpacing = IconData(
+    0xee23,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightBulbSlash = IconData(
+    0xee24,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightBulb = IconData(
+    0xee25,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightbulbHanging = IconData(
+    0xee26,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lightning = IconData(
+    0xee27,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const like = IconData(
+    0xee28,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lineHeight = IconData(
+    0xee29,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const linear = IconData(
+    0xee2a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const linkedin = IconData(
+    0xee2b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lipstick1 = IconData(
+    0xee2c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lipstick = IconData(
+    0xee2d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const liquidBottle1 = IconData(
+    0xee2e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const liquidBottle2 = IconData(
+    0xee2f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const listsNumbered = IconData(
+    0xee30,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lists = IconData(
+    0xee31,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const litecoin = IconData(
+    0xee32,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationAdd = IconData(
+    0xee33,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationCross = IconData(
+    0xee34,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationRemove = IconData(
+    0xee35,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationSlash = IconData(
+    0xee36,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const locationTick = IconData(
+    0xee37,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const location = IconData(
+    0xee38,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockAltOpen = IconData(
+    0xee39,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockAlt = IconData(
+    0xee3a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockOpen = IconData(
+    0xee3b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lockWarning = IconData(
+    0xee3c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lock = IconData(
+    0xee3d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lollipop = IconData(
+    0xee3e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const loudspeaker = IconData(
+    0xee3f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lungs = IconData(
+    0xee40,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicOrb = IconData(
+    0xee41,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicWand2 = IconData(
+    0xee42,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicWand = IconData(
+    0xee43,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailAdd = IconData(
+    0xee44,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailCross = IconData(
+    0xee45,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailIn = IconData(
+    0xee46,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailInfo = IconData(
+    0xee47,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailLock = IconData(
+    0xee48,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailOut = IconData(
+    0xee49,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailRemove = IconData(
+    0xee4a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailSettings = IconData(
+    0xee4b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailTick = IconData(
+    0xee4c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mailTime = IconData(
+    0xee4d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mail = IconData(
+    0xee4e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const map = IconData(
+    0xee4f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mask = IconData(
+    0xee50,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maths = IconData(
+    0xee51,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const media = IconData(
+    0xee52,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const medicine = IconData(
+    0xee53,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menuAlt2 = IconData(
+    0xee54,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menuAlt = IconData(
+    0xee55,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menu = IconData(
+    0xee56,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message1 = IconData(
+    0xee57,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message3 = IconData(
+    0xee58,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAddAlt = IconData(
+    0xee59,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAdd = IconData(
+    0xee5a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt1 = IconData(
+    0xee5b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt2 = IconData(
+    0xee5c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt3 = IconData(
+    0xee5d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageAlt = IconData(
+    0xee5e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageHelp = IconData(
+    0xee5f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messageQuestion = IconData(
+    0xee60,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message = IconData(
+    0xee61,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messages = IconData(
+    0xee62,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messenger = IconData(
+    0xee63,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone1 = IconData(
+    0xee64,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphoneAlt = IconData(
+    0xee65,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphoneSlash = IconData(
+    0xee66,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone = IconData(
+    0xee67,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microwave = IconData(
+    0xee68,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minusCircle = IconData(
+    0xee69,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minusSquare = IconData(
+    0xee6a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minus = IconData(
+    0xee6b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mirror1 = IconData(
+    0xee6c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mirrorScreen = IconData(
+    0xee6d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mirror = IconData(
+    0xee6e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money2 = IconData(
+    0xee6f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money3 = IconData(
+    0xee70,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moneyBag = IconData(
+    0xee71,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money = IconData(
+    0xee72,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonCloud = IconData(
+    0xee73,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonSnow = IconData(
+    0xee74,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moonStar = IconData(
+    0xee75,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moon = IconData(
+    0xee76,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mosque = IconData(
+    0xee77,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mountain = IconData(
+    0xee78,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouseLeft = IconData(
+    0xee79,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouseRight = IconData(
+    0xee7a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouse = IconData(
+    0xee7b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const musicNote = IconData(
+    0xee7c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music = IconData(
+    0xee7d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nailPolish1 = IconData(
+    0xee7e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nailPolish = IconData(
+    0xee7f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nairaCoin = IconData(
+    0xee80,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nairaSwap = IconData(
+    0xee81,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const naira = IconData(
+    0xee82,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const networkCross = IconData(
+    0xee83,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const network = IconData(
+    0xee84,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nextCircle = IconData(
+    0xee85,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const next = IconData(
+    0xee86,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftAdd = IconData(
+    0xee87,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftCross = IconData(
+    0xee88,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftFavourite = IconData(
+    0xee89,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftProfile = IconData(
+    0xee8a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftRemove = IconData(
+    0xee8b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nftTick = IconData(
+    0xee8c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nft = IconData(
+    0xee8d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note = IconData(
+    0xee8e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notificationSlash = IconData(
+    0xee8f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notificationUnread = IconData(
+    0xee90,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification = IconData(
+    0xee91,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const onionSliced = IconData(
+    0xee92,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const openLink = IconData(
+    0xee93,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const optionKey = IconData(
+    0xee94,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const orange = IconData(
+    0xee95,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintBrush1 = IconData(
+    0xee96,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintBrush = IconData(
+    0xee97,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintBucket = IconData(
+    0xee98,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const palette = IconData(
+    0xee99,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pan = IconData(
+    0xee9a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const panoramaImage = IconData(
+    0xee9b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paperCup = IconData(
+    0xee9c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pasteTick = IconData(
+    0xee9d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paste = IconData(
+    0xee9e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pauseCircle = IconData(
+    0xee9f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pause = IconData(
+    0xeea0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pcSpeaker = IconData(
+    0xeea1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const penBeizer = IconData(
+    0xeea2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const penSignature = IconData(
+    0xeea3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const penTool = IconData(
+    0xeea4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentageCircle = IconData(
+    0xeea5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentageSquare = IconData(
+    0xeea6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentage = IconData(
+    0xeea7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const phoneVibrate = IconData(
+    0xeea8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pieChart = IconData(
+    0xeea9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pill = IconData(
+    0xeeaa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pin = IconData(
+    0xeeab,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pinterest = IconData(
+    0xeeac,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pizzaSlice = IconData(
+    0xeead,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const planet2 = IconData(
+    0xeeae,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const planet = IconData(
+    0xeeaf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const plant2 = IconData(
+    0xeeb0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const plant = IconData(
+    0xeeb1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playCircle = IconData(
+    0xeeb2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const play = IconData(
+    0xeeb3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playback = IconData(
+    0xeeb4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playlistAdd = IconData(
+    0xeeb5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const playlist = IconData(
+    0xeeb6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const polygon = IconData(
+    0xeeb7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const popscicle = IconData(
+    0xeeb8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pot = IconData(
+    0xeeb9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const potrait = IconData(
+    0xeeba,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const poundsSwap = IconData(
+    0xeebb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pounds = IconData(
+    0xeebc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const powerButton = IconData(
+    0xeebd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pressingIron = IconData(
+    0xeebe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const previousCircle = IconData(
+    0xeebf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const previous = IconData(
+    0xeec0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const printer = IconData(
+    0xeec1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const proccessor = IconData(
+    0xeec2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pullRequest = IconData(
+    0xeec3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pullSwitchOff = IconData(
+    0xeec4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pullSwitchOn = IconData(
+    0xeec5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const qouteSingle = IconData(
+    0xeec6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const qrCode = IconData(
+    0xeec7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quoteDouble = IconData(
+    0xeec8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radiation = IconData(
+    0xeec9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radioButtonSelected = IconData(
+    0xeeca,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radioButton = IconData(
+    0xeecb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rainDrop = IconData(
+    0xeecc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recieveMoney = IconData(
+    0xeecd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recordCircle = IconData(
+    0xeece,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const record = IconData(
+    0xeecf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recycle = IconData(
+    0xeed0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const redo = IconData(
+    0xeed1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeatOnce = IconData(
+    0xeed2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeat = IconData(
+    0xeed3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const returnKey = IconData(
+    0xeed4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const riceBowl = IconData(
+    0xeed5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rockectAlt = IconData(
+    0xeed6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rockect = IconData(
+    0xeed7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rollerPaintBrush = IconData(
+    0xeed8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const roundBottomFlask = IconData(
+    0xeed9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const routeSign = IconData(
+    0xeeda,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const route = IconData(
+    0xeedb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rows = IconData(
+    0xeedc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ruler = IconData(
+    0xeedd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const save = IconData(
+    0xeede,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scan = IconData(
+    0xeedf,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const screenshot = IconData(
+    0xeee0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchAlt = IconData(
+    0xeee1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchList = IconData(
+    0xeee2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const searchZoomOut = IconData(
+    0xeee3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search = IconData(
+    0xeee4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendAI = IconData(
+    0xeee5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendAlt = IconData(
+    0xeee6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sendMoney = IconData(
+    0xeee7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const send = IconData(
+    0xeee8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const settingsAI = IconData(
+    0xeee9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const share = IconData(
+    0xeeea,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldLightning = IconData(
+    0xeeeb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldSecurity = IconData(
+    0xeeec,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldTick = IconData(
+    0xeeed,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shieldWarning = IconData(
+    0xeeee,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield = IconData(
+    0xeeef,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ship = IconData(
+    0xeef0,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shop = IconData(
+    0xeef1,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shower = IconData(
+    0xeef2,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shuffle = IconData(
+    0xeef3,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebarLeft = IconData(
+    0xeef4,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebarRight = IconData(
+    0xeef5,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const signin = IconData(
+    0xeef6,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const signout = IconData(
+    0xeef7,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const simCard = IconData(
+    0xeef8,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const skull = IconData(
+    0xeef9,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slack = IconData(
+    0xeefa,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slideshow = IconData(
+    0xeefb,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartView = IconData(
+    0xeefc,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneCharge = IconData(
+    0xeefd,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneRotateH = IconData(
+    0xeefe,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneRotateV = IconData(
+    0xeeff,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphoneSync = IconData(
+    0xef00,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smartphone = IconData(
+    0xef01,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const snapchat = IconData(
+    0xef02,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const snow = IconData(
+    0xef03,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const soccerPitch = IconData(
+    0xef04,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sock = IconData(
+    0xef05,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sofa = IconData(
+    0xef06,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const solana = IconData(
+    0xef07,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sortAscending = IconData(
+    0xef08,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sortDescending = IconData(
+    0xef09,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sort = IconData(
+    0xef0a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spaceshipStanding = IconData(
+    0xef0b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spaceship = IconData(
+    0xef0c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spade = IconData(
+    0xef0d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speaker = IconData(
+    0xef0e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speakers = IconData(
+    0xef0f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speedometer = IconData(
+    0xef10,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spiceContainer2 = IconData(
+    0xef11,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spiceContainer = IconData(
+    0xef12,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const squareRoot = IconData(
+    0xef13,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const squeezeBottle = IconData(
+    0xef14,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stamp = IconData(
+    0xef15,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const star = IconData(
+    0xef16,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const starsShiny = IconData(
+    0xef17,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stars = IconData(
+    0xef18,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stethoscope = IconData(
+    0xef19,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sticker = IconData(
+    0xef1a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stopCircle = IconData(
+    0xef1b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stop = IconData(
+    0xef1c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stopwatch = IconData(
+    0xef1d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const suitcase = IconData(
+    0xef1e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sunRise = IconData(
+    0xef1f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sunSet = IconData(
+    0xef20,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sun = IconData(
+    0xef21,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const supportDollar = IconData(
+    0xef22,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const support = IconData(
+    0xef23,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sweet = IconData(
+    0xef24,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swimmingGoggles = IconData(
+    0xef25,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const switchCamera = IconData(
+    0xef26,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const switchOff = IconData(
+    0xef27,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const switchOn = IconData(
+    0xef28,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swordShield = IconData(
+    0xef29,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sword = IconData(
+    0xef2a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const swords = IconData(
+    0xef2b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sync = IconData(
+    0xef2c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const syringe = IconData(
+    0xef2d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const table1 = IconData(
+    0xef2e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tableTennis = IconData(
+    0xef2f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const table = IconData(
+    0xef30,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tabletH = IconData(
+    0xef31,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tabletV = IconData(
+    0xef32,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tacos = IconData(
+    0xef33,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tag = IconData(
+    0xef34,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const target = IconData(
+    0xef35,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const telegram = IconData(
+    0xef36,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const terminalPc = IconData(
+    0xef37,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const terminal = IconData(
+    0xef38,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tetherUsdt = IconData(
+    0xef39,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textAlt = IconData(
+    0xef3a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textBold = IconData(
+    0xef3b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textCenter = IconData(
+    0xef3c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textCharacter = IconData(
+    0xef3d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textItalics = IconData(
+    0xef3e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textJustify = IconData(
+    0xef3f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textLeftAlign = IconData(
+    0xef40,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textRightAlign = IconData(
+    0xef41,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textStrikeThrough = IconData(
+    0xef42,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textSuperscript = IconData(
+    0xef43,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textUnderline = IconData(
+    0xef44,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textUnderscript = IconData(
+    0xef45,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const text = IconData(
+    0xef46,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const theme = IconData(
+    0xef47,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thermometerCold = IconData(
+    0xef48,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thermometerHot = IconData(
+    0xef49,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thermometerReading = IconData(
+    0xef4a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const threads = IconData(
+    0xef4b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tickCircle = IconData(
+    0xef4c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tick = IconData(
+    0xef4d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticketStar = IconData(
+    0xef4e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticket = IconData(
+    0xef4f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tiktok = IconData(
+    0xef50,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tissue = IconData(
+    0xef51,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tooth = IconData(
+    0xef52,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const toothbrush = IconData(
+    0xef53,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const towerCrane = IconData(
+    0xef54,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const train = IconData(
+    0xef55,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trashAlt = IconData(
+    0xef56,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trash = IconData(
+    0xef57,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const travelingBox = IconData(
+    0xef58,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tree2 = IconData(
+    0xef59,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tree = IconData(
+    0xef5a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trophy = IconData(
+    0xef5b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckAdd = IconData(
+    0xef5c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckCross = IconData(
+    0xef5d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckMinus = IconData(
+    0xef5e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckSpeed = IconData(
+    0xef5f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckTick = IconData(
+    0xef60,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truckTime = IconData(
+    0xef61,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truck = IconData(
+    0xef62,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tv = IconData(
+    0xef63,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const twitter = IconData(
+    0xef64,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const umbrella = IconData(
+    0xef65,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const undo = IconData(
+    0xef66,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userAdd = IconData(
+    0xef67,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userCircle = IconData(
+    0xef68,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userCross = IconData(
+    0xef69,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userGroup = IconData(
+    0xef6a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userHeart = IconData(
+    0xef6b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userRemove = IconData(
+    0xef6c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userSettings = IconData(
+    0xef6d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userShield = IconData(
+    0xef6e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userStory = IconData(
+    0xef6f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const userTick = IconData(
+    0xef70,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user = IconData(
+    0xef71,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const users = IconData(
+    0xef72,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const variables = IconData(
+    0xef73,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const verified = IconData(
+    0xef74,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video1 = IconData(
+    0xef75,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const videoAlt = IconData(
+    0xef76,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const videoSlash = IconData(
+    0xef77,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video = IconData(
+    0xef78,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const voiceNote = IconData(
+    0xef79,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volleyball = IconData(
+    0xef7a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeDecrease = IconData(
+    0xef7b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeHigh = IconData(
+    0xef7c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeIncrease = IconData(
+    0xef7d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeLow = IconData(
+    0xef7e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeMute = IconData(
+    0xef7f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volumeSlash = IconData(
+    0xef80,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume = IconData(
+    0xef81,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRCharge = IconData(
+    0xef82,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRConnect = IconData(
+    0xef83,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vRScreen = IconData(
+    0xef84,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vR = IconData(
+    0xef85,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet1 = IconData(
+    0xef86,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletAdd = IconData(
+    0xef87,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletCheck = IconData(
+    0xef88,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletCross = IconData(
+    0xef89,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletFund = IconData(
+    0xef8a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletRemove = IconData(
+    0xef8b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const walletWithdraw = IconData(
+    0xef8c,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet = IconData(
+    0xef8d,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const washingMachine = IconData(
+    0xef8e,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const weighingScale = IconData(
+    0xef8f,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const whatsapp = IconData(
+    0xef90,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wheelchair = IconData(
+    0xef91,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wifiNoInternet = IconData(
+    0xef92,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wifi = IconData(
+    0xef93,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wind = IconData(
+    0xef94,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const windows = IconData(
+    0xef95,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wristwatchRound = IconData(
+    0xef96,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wristwatchSquare = IconData(
+    0xef97,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const writeAI = IconData(
+    0xef98,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const x = IconData(
+    0xef99,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const youtube = IconData(
+    0xef9a,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const zoom = IconData(
+    0xef9b,
+    fontFamily: 'iconixto',
+    fontPackage: 'flutter_custom_icons',
+  );
 }

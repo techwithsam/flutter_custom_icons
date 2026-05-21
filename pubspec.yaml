@@ -6,7 +6,7 @@ repository: https://github.com/techwithsam/flutter_custom_icons
 issue_tracker: https://github.com/techwithsam/flutter_custom_icons/issues
 
 environment:
-  sdk: ^3.8.1
+  sdk: ">=3.8.1"
   flutter: ">=1.17.0"
 
 dependencies:
@@ -29,5 +29,3 @@ flutter:
     - family: fluenticons
       fonts:
         - asset: assets/fonts/fluent.ttf
-
-

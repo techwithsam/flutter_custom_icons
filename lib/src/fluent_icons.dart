@@ -1,3072 +1,15302 @@
 import 'package:flutter/widgets.dart';
 
-class FluentData extends IconData {
-  const FluentData(super.code)
-    : super(fontFamily: 'fluenticons', fontPackage: 'flutter_custom_icons');
-}
-
-
 /// Fluent Icons Icon Set
 class FluentIcons {
   FluentIcons._();
 
-  static const dcube = FluentData(0xe900);
-  static const d_cube_scan = FluentData(0xe901);
-  static const d_rotate = FluentData(0xe902);
-  static const d_square = FluentData(0xe903);
-  static const full = FluentData(0xe904);
-  static const square = FluentData(0xe905);
-  static const support = FluentData(0xe906);
-  static const aave_aave = FluentData(0xe907);
-  static const activity = FluentData(0xe908);
-  static const add = FluentData(0xe909);
-  static const add_circle = FluentData(0xe90a);
-  static const additem = FluentData(0xe90b);
-  static const add_square = FluentData(0xe90c);
-  static const airdrop = FluentData(0xe90d);
-  static const airplane = FluentData(0xe90e);
-  static const airplane_square = FluentData(0xe90f);
-  static const airpod = FluentData(0xe910);
-  static const airpods = FluentData(0xe911);
-  static const alarm = FluentData(0xe912);
-  static const align_bottom = FluentData(0xe913);
-  static const align_horizontally = FluentData(0xe914);
-  static const align_left = FluentData(0xe915);
-  static const align_right = FluentData(0xe916);
-  static const align_vertically = FluentData(0xe917);
-  static const android = FluentData(0xe918);
-  static const ankr_ankr = FluentData(0xe919);
-  static const apple = FluentData(0xe91a);
-  static const aquarius = FluentData(0xe91b);
-  static const Archive = FluentData(0xe91c);
-  static const archive_1 = FluentData(0xe91d);
-  static const archive_add = FluentData(0xe91e);
-  static const archive_book = FluentData(0xe91f);
-  static const archive_minus = FluentData(0xe920);
-  static const archive_slash = FluentData(0xe921);
-  static const archive_tick = FluentData(0xe922);
-  static const arrange_circle = FluentData(0xe923);
-  static const arrange_circle_2 = FluentData(0xe924);
-  static const arrange_square = FluentData(0xe925);
-  static const arrange_square_2 = FluentData(0xe926);
-  static const Arrow = FluentData(0xe927);
-  static const arrow_2 = FluentData(0xe928);
-  static const arrow_3 = FluentData(0xe929);
-  static const arrow_bottom = FluentData(0xe92a);
-  static const arrow_circle_down = FluentData(0xe92b);
-  static const arrow_circle_left = FluentData(0xe92c);
-  static const arrow_circle_right = FluentData(0xe92d);
-  static const arrow_down = FluentData(0xe92e);
-  static const arrow_down_1 = FluentData(0xe92f);
-  static const arrow_down_2 = FluentData(0xe930);
-  static const arrow_left = FluentData(0xe931);
-  static const arrow_left_1 = FluentData(0xe932);
-  static const arrow_left_2 = FluentData(0xe933);
-  static const arrow_left_3 = FluentData(0xe934);
-  static const arrow_right = FluentData(0xe935);
-  static const arrow_right_1 = FluentData(0xe936);
-  static const arrow_right_2 = FluentData(0xe937);
-  static const arrow_right_3 = FluentData(0xe938);
-  static const arrow_square = FluentData(0xe939);
-  static const arrow_square_down = FluentData(0xe93a);
-  static const arrow_square_left = FluentData(0xe93b);
-  static const arrow_square_right = FluentData(0xe93c);
-  static const arrow_square_up = FluentData(0xe93d);
-  static const arrow_swap_horizontal = FluentData(0xe93e);
-  static const arrow_up = FluentData(0xe93f);
-  static const arrow_up_1 = FluentData(0xe940);
-  static const arrow_up_2 = FluentData(0xe941);
-  static const arrow_up_3 = FluentData(0xe942);
-  static const attach_circle = FluentData(0xe943);
-  static const attach_square = FluentData(0xe944);
-  static const audio_square = FluentData(0xe945);
-  static const augur_rep = FluentData(0xe946);
-  static const autobrightness = FluentData(0xe947);
-  static const autonio_niox = FluentData(0xe948);
-  static const avalanche_avax = FluentData(0xe949);
-  static const award = FluentData(0xe94a);
-  static const back_square = FluentData(0xe94b);
-  static const backward = FluentData(0xe94c);
-  static const backward_5_seconds = FluentData(0xe94d);
-  static const backward_10_seconds = FluentData(0xe94e);
-  static const backward_15_seconds = FluentData(0xe94f);
-  static const backward_item = FluentData(0xe950);
-  static const backward_item_1 = FluentData(0xe951);
-  static const bag = FluentData(0xe952);
-  static const bag_2 = FluentData(0xe953);
-  static const bag_cross = FluentData(0xe954);
-  static const bag_cross_1 = FluentData(0xe955);
-  static const bag_happy = FluentData(0xe956);
-  static const bag_tick = FluentData(0xe957);
-  static const bag_tick_2 = FluentData(0xe958);
-  static const bag_timer = FluentData(0xe959);
-  static const bank = FluentData(0xe95a);
-  static const barcode = FluentData(0xe95b);
-  static const battery_charging = FluentData(0xe95c);
-  static const battery_disable = FluentData(0xe95d);
-  static const battery_empty = FluentData(0xe95e);
-  static const battery_empty_1 = FluentData(0xe95f);
-  static const battery_full = FluentData(0xe960);
-  static const be = FluentData(0xe961);
-  static const bezier = FluentData(0xe962);
-  static const bezier_1 = FluentData(0xe963);
-  static const bill = FluentData(0xe964);
-  static const binance_coin_bnb = FluentData(0xe965);
-  static const binance_usd_busd = FluentData(0xe966);
-  static const bitcoin_btc = FluentData(0xe967);
-  static const bitcoin_card = FluentData(0xe968);
-  static const bitcoin_convert = FluentData(0xe969);
-  static const bitcoin_refresh = FluentData(0xe96a);
-  static const blend = FluentData(0xe96b);
-  static const blend_2 = FluentData(0xe96c);
-  static const blogger = FluentData(0xe96d);
-  static const bluetooth = FluentData(0xe96e);
-  static const bluetooth_2 = FluentData(0xe96f);
-  static const bluetooth_circle = FluentData(0xe970);
-  static const bluetooth_rectangle = FluentData(0xe971);
-  static const blur = FluentData(0xe972);
-  static const blur_1 = FluentData(0xe973);
-  static const book = FluentData(0xe974);
-  static const book_1 = FluentData(0xe975);
-  static const bookmark = FluentData(0xe976);
-  static const bookmark_2 = FluentData(0xe977);
-  static const book_saved = FluentData(0xe978);
-  static const book_square = FluentData(0xe979);
-  static const bootsrap = FluentData(0xe97a);
-  static const box = FluentData(0xe97b);
-  static const box_1 = FluentData(0xe97c);
-  static const box_2 = FluentData(0xe97d);
-  static const box_add = FluentData(0xe97e);
-  static const box_remove = FluentData(0xe97f);
-  static const box_search = FluentData(0xe980);
-  static const box_tick = FluentData(0xe981);
-  static const box_time = FluentData(0xe982);
-  static const briefcase = FluentData(0xe983);
-  static const brifecase_cross = FluentData(0xe984);
-  static const brifecase_tick = FluentData(0xe985);
-  static const brifecase_timer = FluentData(0xe986);
-  static const broom = FluentData(0xe987);
-  static const brush = FluentData(0xe988);
-  static const brush_1 = FluentData(0xe989);
-  static const brush_2 = FluentData(0xe98a);
-  static const brush_3 = FluentData(0xe98b);
-  static const bubble = FluentData(0xe98c);
-  static const bucket_circle = FluentData(0xe98d);
-  static const bucket_circle_1 = FluentData(0xe98e);
-  static const bucket_square = FluentData(0xe98f);
-  static const bucket_square_1 = FluentData(0xe990);
-  static const Building = FluentData(0xe991);
-  static const building_3 = FluentData(0xe992);
-  static const building_4 = FluentData(0xe993);
-  static const buildings = FluentData(0xe994);
-  static const buildings_2 = FluentData(0xe995);
-  static const buliding = FluentData(0xe996);
-  static const bus = FluentData(0xe997);
-  static const buy_crypto = FluentData(0xe998);
-  static const cake = FluentData(0xe999);
-  static const calculator = FluentData(0xe99a);
-  static const calendar = FluentData(0xe99b);
-  static const calendar_1 = FluentData(0xe99c);
-  static const calendar_2 = FluentData(0xe99d);
-  static const calendar_add = FluentData(0xe99e);
-  static const calendar_circle = FluentData(0xe99f);
-  static const calendar_edit = FluentData(0xe9a0);
-  static const calendar_remove = FluentData(0xe9a1);
-  static const calendar_search = FluentData(0xe9a2);
-  static const calendar_tick = FluentData(0xe9a3);
-  static const Call = FluentData(0xe9a4);
-  static const call_add = FluentData(0xe9a5);
-  static const call_calling = FluentData(0xe9a6);
-  static const call_incoming = FluentData(0xe9a7);
-  static const call_minus = FluentData(0xe9a8);
-  static const call_outgoing = FluentData(0xe9a9);
-  static const call_received = FluentData(0xe9aa);
-  static const call_remove = FluentData(0xe9ab);
-  static const call_slash = FluentData(0xe9ac);
-  static const camera = FluentData(0xe9ad);
-  static const camera_slash = FluentData(0xe9ae);
-  static const candle = FluentData(0xe9af);
-  static const candle_2 = FluentData(0xe9b0);
-  static const car = FluentData(0xe9b1);
-  static const card = FluentData(0xe9b2);
-  static const card_add = FluentData(0xe9b3);
-  static const cardano_ada = FluentData(0xe9b4);
-  static const card_coin = FluentData(0xe9b5);
-  static const card_edit = FluentData(0xe9b6);
-  static const card_pos = FluentData(0xe9b7);
-  static const card_receive = FluentData(0xe9b8);
-  static const card_remove = FluentData(0xe9b9);
-  static const card_remove_1 = FluentData(0xe9ba);
-  static const cards = FluentData(0xe9bb);
-  static const card_send = FluentData(0xe9bc);
-  static const card_slash = FluentData(0xe9bd);
-  static const card_tick = FluentData(0xe9be);
-  static const card_tick_1 = FluentData(0xe9bf);
-  static const category = FluentData(0xe9c0);
-  static const category_2 = FluentData(0xe9c1);
-  static const cd = FluentData(0xe9c2);
-  static const celo_celo = FluentData(0xe9c3);
-  static const celsius_cel = FluentData(0xe9c4);
-  static const chainlink_link = FluentData(0xe9c5);
-  static const chart = FluentData(0xe9c6);
-  static const chart_1 = FluentData(0xe9c7);
-  static const chart_2 = FluentData(0xe9c8);
-  static const chart_3 = FluentData(0xe9c9);
-  static const chart_21 = FluentData(0xe9ca);
-  static const chart_square = FluentData(0xe9cb);
-  static const chart_success = FluentData(0xe9cc);
-  static const check = FluentData(0xe9cd);
-  static const chrome = FluentData(0xe9ce);
-  static const civic_cvc = FluentData(0xe9cf);
-  static const clipboard = FluentData(0xe9d0);
-  static const clipboard_close = FluentData(0xe9d1);
-  static const clipboard_export = FluentData(0xe9d2);
-  static const clipboard_import = FluentData(0xe9d3);
-  static const clipboard_text = FluentData(0xe9d4);
-  static const clipboard_tick = FluentData(0xe9d5);
-  static const clock = FluentData(0xe9d6);
-  static const clock_1 = FluentData(0xe9d7);
-  static const close_circle = FluentData(0xe9d8);
-  static const close_square = FluentData(0xe9d9);
-  static const cloud = FluentData(0xe9da);
-  static const cloud_add = FluentData(0xe9db);
-  static const cloud_change = FluentData(0xe9dc);
-  static const cloud_connection = FluentData(0xe9dd);
-  static const cloud_cross = FluentData(0xe9de);
-  static const cloud_drizzle = FluentData(0xe9df);
-  static const cloud_fog = FluentData(0xe9e0);
-  static const cloud_lightning = FluentData(0xe9e1);
-  static const cloud_minus = FluentData(0xe9e2);
-  static const cloud_notif = FluentData(0xe9e3);
-  static const cloud_plus = FluentData(0xe9e4);
-  static const cloud_remove = FluentData(0xe9e5);
-  static const cloud_snow = FluentData(0xe9e6);
-  static const cloud_sunny = FluentData(0xe9e7);
-  static const code = FluentData(0xe9e8);
-  static const code_1 = FluentData(0xe9e9);
-  static const code_circle = FluentData(0xe9ea);
-  static const coffee = FluentData(0xe9eb);
-  static const coin = FluentData(0xe9ec);
-  static const coin_1 = FluentData(0xe9ed);
-  static const colorfilter = FluentData(0xe9ee);
-  static const colors_square = FluentData(0xe9ef);
-  static const colors_square_1 = FluentData(0xe9f0);
-  static const color_swatch = FluentData(0xe9f1);
-  static const command = FluentData(0xe9f2);
-  static const command_square = FluentData(0xe9f3);
-  static const component = FluentData(0xe9f4);
-  static const component_1 = FluentData(0xe9f5);
-  static const computing = FluentData(0xe9f6);
-  static const convert = FluentData(0xe9f7);
-  static const convert_3d_cube = FluentData(0xe9f8);
-  static const convertshape = FluentData(0xe9f9);
-  static const convertshape_2 = FluentData(0xe9fa);
-  static const copy = FluentData(0xe9fb);
-  static const copyright = FluentData(0xe9fc);
-  static const copy_success = FluentData(0xe9fd);
-  static const courthouse = FluentData(0xe9fe);
-  static const cpu = FluentData(0xe9ff);
-  static const cpu_charge = FluentData(0xea00);
-  static const cpu_setting = FluentData(0xea01);
-  static const creative_commons = FluentData(0xea02);
-  static const crop = FluentData(0xea03);
-  static const crown = FluentData(0xea04);
-  static const crown_1 = FluentData(0xea05);
-  static const cup = FluentData(0xea06);
-  static const dai_dai = FluentData(0xea07);
-  static const danger = FluentData(0xea08);
-  static const dash_dash = FluentData(0xea09);
-  static const data = FluentData(0xea0a);
-  static const data_2 = FluentData(0xea0b);
-  static const decred_dcr = FluentData(0xea0c);
-  static const dent_dent = FluentData(0xea0d);
-  static const designtools = FluentData(0xea0e);
-  static const device_message = FluentData(0xea0f);
-  static const devices = FluentData(0xea10);
-  static const devices_1 = FluentData(0xea11);
-  static const diagram = FluentData(0xea12);
-  static const diamonds = FluentData(0xea13);
-  static const direct = FluentData(0xea14);
-  static const directbox_default = FluentData(0xea15);
-  static const directbox_notif = FluentData(0xea16);
-  static const directbox_receive = FluentData(0xea17);
-  static const directbox_send = FluentData(0xea18);
-  static const direct_down = FluentData(0xea19);
-  static const direct_inbox = FluentData(0xea1a);
-  static const direct_left = FluentData(0xea1b);
-  static const direct_normal = FluentData(0xea1c);
-  static const direct_notification = FluentData(0xea1d);
-  static const direct_right = FluentData(0xea1e);
-  static const direct_send = FluentData(0xea1f);
-  static const direct_up = FluentData(0xea20);
-  static const discount_circle = FluentData(0xea21);
-  static const discount_shape = FluentData(0xea22);
-  static const discover = FluentData(0xea23);
-  static const discover_1 = FluentData(0xea24);
-  static const dislike = FluentData(0xea25);
-  static const document = FluentData(0xea26);
-  static const document_1 = FluentData(0xea27);
-  static const document_cloud = FluentData(0xea28);
-  static const document_code = FluentData(0xea29);
-  static const document_code_2 = FluentData(0xea2a);
-  static const document_copy = FluentData(0xea2b);
-  static const document_download = FluentData(0xea2c);
-  static const document_favorite = FluentData(0xea2d);
-  static const document_filter = FluentData(0xea2e);
-  static const document_forward = FluentData(0xea2f);
-  static const document_like = FluentData(0xea30);
-  static const document_normal = FluentData(0xea31);
-  static const document_previous = FluentData(0xea32);
-  static const document_sketch = FluentData(0xea33);
-  static const document_text = FluentData(0xea34);
-  static const document_text_1 = FluentData(0xea35);
-  static const document_upload = FluentData(0xea36);
-  static const dollar_circle = FluentData(0xea37);
-  static const dollar_square = FluentData(0xea38);
-  static const dribbble = FluentData(0xea39);
-  static const driver = FluentData(0xea3a);
-  static const driver_2 = FluentData(0xea3b);
-  static const driver_refresh = FluentData(0xea3c);
-  static const driving = FluentData(0xea3d);
-  static const drop = FluentData(0xea3e);
-  static const dropbox = FluentData(0xea3f);
-  static const edit = FluentData(0xea40);
-  static const edit_2 = FluentData(0xea41);
-  static const educare_ekt = FluentData(0xea42);
-  static const electricity = FluentData(0xea43);
-  static const element_1 = FluentData(0xea44);
-  static const element_2 = FluentData(0xea45);
-  static const element_3 = FluentData(0xea46);
-  static const element_4 = FluentData(0xea47);
-  static const element_equal = FluentData(0xea48);
-  static const element_plus = FluentData(0xea49);
-  static const emercoin_emc = FluentData(0xea4a);
-  static const emoji_happy = FluentData(0xea4b);
-  static const emoji_normal = FluentData(0xea4c);
-  static const emoji_sad = FluentData(0xea4d);
-  static const empty_wallet = FluentData(0xea4e);
-  static const empty_wallet_add = FluentData(0xea4f);
-  static const empty_wallet_change = FluentData(0xea50);
-  static const empty_wallet_remove = FluentData(0xea51);
-  static const empty_wallet_tick = FluentData(0xea52);
-  static const empty_wallet_time = FluentData(0xea53);
-  static const enjin_coin_enj = FluentData(0xea54);
-  static const eos_eos = FluentData(0xea55);
-  static const eraser = FluentData(0xea56);
-  static const eraser_1 = FluentData(0xea57);
-  static const eraser_2 = FluentData(0xea58);
-  static const ethereum_eth = FluentData(0xea59);
-  static const ethereum_classic_etc = FluentData(0xea5a);
-  static const export = FluentData(0xea5b);
-  static const export_1 = FluentData(0xea5c);
-  static const export_2 = FluentData(0xea5d);
-  static const export_3 = FluentData(0xea5e);
-  static const external_drive = FluentData(0xea5f);
-  static const eye = FluentData(0xea60);
-  static const eye_slash = FluentData(0xea61);
-  static const facebook = FluentData(0xea62);
-  static const fatrows = FluentData(0xea63);
-  static const favorite_chart = FluentData(0xea64);
-  static const figma = FluentData(0xea65);
-  static const figma_1 = FluentData(0xea66);
-  static const filter = FluentData(0xea67);
-  static const filter_add = FluentData(0xea68);
-  static const filter_edit = FluentData(0xea69);
-  static const filter_remove = FluentData(0xea6a);
-  static const filter_search = FluentData(0xea6b);
-  static const filter_square = FluentData(0xea6c);
-  static const filter_tick = FluentData(0xea6d);
-  static const finger_cricle = FluentData(0xea6e);
-  static const finger_scan = FluentData(0xea6f);
-  static const firstline = FluentData(0xea70);
-  static const flag = FluentData(0xea71);
-  static const flag_2 = FluentData(0xea72);
-  static const flash = FluentData(0xea73);
-  static const flash_1 = FluentData(0xea74);
-  static const flash_circle = FluentData(0xea75);
-  static const flash_circle_1 = FluentData(0xea76);
-  static const flash_circle_2 = FluentData(0xea77);
-  static const flash_slash = FluentData(0xea78);
-  static const folder = FluentData(0xea79);
-  static const folder_2 = FluentData(0xea7a);
-  static const folder_add = FluentData(0xea7b);
-  static const folder_cloud = FluentData(0xea7c);
-  static const folder_connection = FluentData(0xea7d);
-  static const folder_cross = FluentData(0xea7e);
-  static const folder_favorite = FluentData(0xea7f);
-  static const folder_minus = FluentData(0xea80);
-  static const folder_open = FluentData(0xea81);
-  static const format_circle = FluentData(0xea82);
-  static const format_square = FluentData(0xea83);
-  static const forward = FluentData(0xea84);
-  static const forward_5_seconds = FluentData(0xea85);
-  static const forward_10_seconds = FluentData(0xea86);
-  static const forward_15_seconds = FluentData(0xea87);
-  static const forward_item = FluentData(0xea88);
-  static const forward_item_1 = FluentData(0xea89);
-  static const forward_square = FluentData(0xea8a);
-  static const frame = FluentData(0xea8b);
-  static const frame_1 = FluentData(0xea8c);
-  static const frame_2 = FluentData(0xea8d);
-  static const frame_3 = FluentData(0xea8e);
-  static const frame_4 = FluentData(0xea8f);
-  static const frame_5 = FluentData(0xea90);
-  static const frame_6 = FluentData(0xea91);
-  static const frame_7 = FluentData(0xea92);
-  static const framer = FluentData(0xea93);
-  static const ftx_token_ftt = FluentData(0xea94);
-  static const gallery = FluentData(0xea95);
-  static const gallery_add = FluentData(0xea96);
-  static const gallery_edit = FluentData(0xea97);
-  static const gallery_export = FluentData(0xea98);
-  static const gallery_favorite = FluentData(0xea99);
-  static const gallery_import = FluentData(0xea9a);
-  static const gallery_remove = FluentData(0xea9b);
-  static const gallery_slash = FluentData(0xea9c);
-  static const gallery_tick = FluentData(0xea9d);
-  static const game = FluentData(0xea9e);
-  static const gameboy = FluentData(0xea9f);
-  static const gas_station = FluentData(0xeaa0);
-  static const gemini = FluentData(0xeaa1);
-  static const gemini_2 = FluentData(0xeaa2);
-  static const ghost = FluentData(0xeaa3);
-  static const gift = FluentData(0xeaa4);
-  static const glass = FluentData(0xeaa5);
-  static const glass_1 = FluentData(0xeaa6);
-  static const global = FluentData(0xeaa7);
-  static const global_edit = FluentData(0xeaa8);
-  static const global_refresh = FluentData(0xeaa9);
-  static const global_search = FluentData(0xeaaa);
-  static const google = FluentData(0xeaab);
-  static const google_1 = FluentData(0xeaac);
-  static const google_play = FluentData(0xeaad);
-  static const gps = FluentData(0xeaae);
-  static const gps_slash = FluentData(0xeaaf);
-  static const grammerly = FluentData(0xeab0);
-  static const graph = FluentData(0xeab1);
-  static const grid_1 = FluentData(0xeab2);
-  static const grid_2 = FluentData(0xeab3);
-  static const grid_3 = FluentData(0xeab4);
-  static const grid_4 = FluentData(0xeab5);
-  static const grid_5 = FluentData(0xeab6);
-  static const grid_6 = FluentData(0xeab7);
-  static const grid_7 = FluentData(0xeab8);
-  static const grid_8 = FluentData(0xeab9);
-  static const grid_9 = FluentData(0xeaba);
-  static const grid_edit = FluentData(0xeabb);
-  static const grid_eraser = FluentData(0xeabc);
-  static const grid_lock = FluentData(0xeabd);
-  static const group = FluentData(0xeabe);
-  static const group_1 = FluentData(0xeabf);
-  static const group_2 = FluentData(0xeac0);
-  static const group_3 = FluentData(0xeac1);
-  static const group_4 = FluentData(0xeac2);
-  static const group_5 = FluentData(0xeac3);
-  static const group_6 = FluentData(0xeac4);
-  static const group_7 = FluentData(0xeac5);
-  static const group_8 = FluentData(0xeac6);
-  static const group_9 = FluentData(0xeac7);
-  static const group_10 = FluentData(0xeac8);
-  static const group_11 = FluentData(0xeac9);
-  static const happyemoji = FluentData(0xeaca);
-  static const harmony_one = FluentData(0xeacb);
-  static const hashtag = FluentData(0xeacc);
-  static const hashtag_1 = FluentData(0xeacd);
-  static const hashtag_down = FluentData(0xeace);
-  static const hashtag_up = FluentData(0xeacf);
-  static const headphone = FluentData(0xead0);
-  static const headphones = FluentData(0xead1);
-  static const health = FluentData(0xead2);
-  static const heart = FluentData(0xead3);
-  static const heart_add = FluentData(0xead4);
-  static const heart_circle = FluentData(0xead5);
-  static const heart_edit = FluentData(0xead6);
-  static const heart_remove = FluentData(0xead7);
-  static const heart_search = FluentData(0xead8);
-  static const heart_slash = FluentData(0xead9);
-  static const heart_tick = FluentData(0xeada);
-  static const hedera_hashgraph_hbar = FluentData(0xeadb);
-  static const hex_hex = FluentData(0xeadc);
-  static const hierarchy = FluentData(0xeadd);
-  static const hierarchy_2 = FluentData(0xeade);
-  static const hierarchy_3 = FluentData(0xeadf);
-  static const hierarchy_square = FluentData(0xeae0);
-  static const hierarchy_square_2 = FluentData(0xeae1);
-  static const hierarchy_square_3 = FluentData(0xeae2);
-  static const home = FluentData(0xeae3);
-  static const home_2 = FluentData(0xeae4);
-  static const home_hashtag = FluentData(0xeae5);
-  static const home_trend_down = FluentData(0xeae6);
-  static const home_trend_up = FluentData(0xeae7);
-  static const home_wifi = FluentData(0xeae8);
-  static const hospital = FluentData(0xeae9);
-  static const house = FluentData(0xeaea);
-  static const house_2 = FluentData(0xeaeb);
-  static const html_3 = FluentData(0xeaec);
-  static const html_5 = FluentData(0xeaed);
-  static const huobi_token_ht = FluentData(0xeaee);
-  static const icon_icx = FluentData(0xeaef);
-  static const Icon3dcube = FluentData(0xeaf0);
-  static const Property_1Default = FluentData(0xeaf0);
-  static const Icon3d_cube_scan = FluentData(0xeaf1);
-  static const Property_1Default1 = FluentData(0xeaf1);
-  static const Icon3d_rotate = FluentData(0xeaf2);
-  static const Property_1Default2 = FluentData(0xeaf2);
-  static const Icon3d_square = FluentData(0xeaf3);
-  static const Property_1Default3 = FluentData(0xeaf3);
-  static const Icon3square = FluentData(0xeaf4);
-  static const Property_1Default4 = FluentData(0xeaf4);
-  static const Icon24_support = FluentData(0xeaf5);
-  static const Property_1Default5 = FluentData(0xeaf5);
-  static const Iconaave_aave = FluentData(0xeaf6);
-  static const Property_1Default6 = FluentData(0xeaf6);
-  static const Iconactivity = FluentData(0xeaf7);
-  static const Property_1Default7 = FluentData(0xeaf7);
-  static const Iconadd = FluentData(0xeaf8);
-  static const Property_1Default8 = FluentData(0xeaf8);
-  static const Iconadd_circle = FluentData(0xeaf9);
-  static const Property_1Default9 = FluentData(0xeaf9);
-  static const Iconadditem = FluentData(0xeafa);
-  static const Property_1Default10 = FluentData(0xeafa);
-  static const Iconadd_square = FluentData(0xeafb);
-  static const Property_1Default11 = FluentData(0xeafb);
-  static const Iconairdrop = FluentData(0xeafc);
-  static const Property_1Default12 = FluentData(0xeafc);
-  static const Iconairplane = FluentData(0xeafd);
-  static const Property_1Default13 = FluentData(0xeafd);
-  static const Iconairplane_square = FluentData(0xeafe);
-  static const Property_1Default14 = FluentData(0xeafe);
-  static const Iconairpod = FluentData(0xeaff);
-  static const Property_1Default15 = FluentData(0xeaff);
-  static const Iconairpods = FluentData(0xeb00);
-  static const Property_1Default16 = FluentData(0xeb00);
-  static const Iconalarm = FluentData(0xeb01);
-  static const Property_1Default17 = FluentData(0xeb01);
-  static const Iconalign_bottom = FluentData(0xeb02);
-  static const Property_1Default18 = FluentData(0xeb02);
-  static const Iconalign_horizontally = FluentData(0xeb03);
-  static const Property_1Default19 = FluentData(0xeb03);
-  static const Iconalign_left = FluentData(0xeb04);
-  static const Property_1Default20 = FluentData(0xeb04);
-  static const Iconalign_right = FluentData(0xeb05);
-  static const Property_1Default21 = FluentData(0xeb05);
-  static const Iconalign_vertically = FluentData(0xeb06);
-  static const Property_1Default22 = FluentData(0xeb06);
-  static const Iconandroid = FluentData(0xeb07);
-  static const Property_1Default23 = FluentData(0xeb07);
-  static const Iconankr_ankr = FluentData(0xeb08);
-  static const Property_1Default24 = FluentData(0xeb08);
-  static const Iconapple = FluentData(0xeb09);
-  static const Property_1Default25 = FluentData(0xeb09);
-  static const Iconaquarius = FluentData(0xeb0a);
-  static const Property_1Default26 = FluentData(0xeb0a);
-  static const Iconarchive = FluentData(0xeb0b);
-  static const Property_1Default27 = FluentData(0xeb0b);
-  static const Iconarchive1 = FluentData(0xeb0c);
-  static const Property_1Default_1 = FluentData(0xeb0c);
-  static const Iconarchive_add = FluentData(0xeb0d);
-  static const Property_1Default28 = FluentData(0xeb0d);
-  static const Iconarchive_book = FluentData(0xeb0e);
-  static const Property_1Default29 = FluentData(0xeb0e);
-  static const Iconarchive_minus = FluentData(0xeb0f);
-  static const Property_1Default30 = FluentData(0xeb0f);
-  static const Iconarchive_slash = FluentData(0xeb10);
-  static const Property_1Default31 = FluentData(0xeb10);
-  static const Iconarchive_tick = FluentData(0xeb11);
-  static const Property_1Default32 = FluentData(0xeb11);
-  static const Iconarrange_circle = FluentData(0xeb12);
-  static const Property_1Default33 = FluentData(0xeb12);
-  static const Iconarrange_circle_2 = FluentData(0xeb13);
-  static const Property_1Default34 = FluentData(0xeb13);
-  static const Iconarrange_square = FluentData(0xeb14);
-  static const Property_1Default35 = FluentData(0xeb14);
-  static const Iconarrange_square_2 = FluentData(0xeb15);
-  static const Property_1Default36 = FluentData(0xeb15);
-  static const Iconarrow = FluentData(0xeb16);
-  static const Property_1Default37 = FluentData(0xeb16);
-  static const Iconarrow_2 = FluentData(0xeb17);
-  static const Property_1Default38 = FluentData(0xeb17);
-  static const Iconarrow_3 = FluentData(0xeb18);
-  static const Property_1Default39 = FluentData(0xeb18);
-  static const Iconarrow_bottom = FluentData(0xeb19);
-  static const Property_1Default40 = FluentData(0xeb19);
-  static const Iconarrow_circle_down = FluentData(0xeb1a);
-  static const Property_1Default41 = FluentData(0xeb1a);
-  static const Iconarrow_circle_left = FluentData(0xeb1b);
-  static const Property_1Default42 = FluentData(0xeb1b);
-  static const Iconarrow_circle_right = FluentData(0xeb1c);
-  static const Property_1Default43 = FluentData(0xeb1c);
-  static const Iconarrow_down = FluentData(0xeb1d);
-  static const Property_1Default44 = FluentData(0xeb1d);
-  static const Iconarrow_down1 = FluentData(0xeb1e);
-  static const Property_1Default_11 = FluentData(0xeb1e);
-  static const Iconarrow_down2 = FluentData(0xeb1f);
-  static const Property_1Default_2 = FluentData(0xeb1f);
-  static const Iconarrow_left = FluentData(0xeb20);
-  static const Property_1Default45 = FluentData(0xeb20);
-  static const Iconarrow_left1 = FluentData(0xeb21);
-  static const Property_1Default_12 = FluentData(0xeb21);
-  static const Iconarrow_left2 = FluentData(0xeb22);
-  static const Property_1Default_21 = FluentData(0xeb22);
-  static const Iconarrow_left3 = FluentData(0xeb23);
-  static const Property_1Default_3 = FluentData(0xeb23);
-  static const Iconarrow_right = FluentData(0xeb24);
-  static const Property_1Default46 = FluentData(0xeb24);
-  static const Iconarrow_right1 = FluentData(0xeb25);
-  static const Property_1Default_13 = FluentData(0xeb25);
-  static const Iconarrow_right2 = FluentData(0xeb26);
-  static const Property_1Default_22 = FluentData(0xeb26);
-  static const Iconarrow_right3 = FluentData(0xeb27);
-  static const Property_1Default_31 = FluentData(0xeb27);
-  static const Iconarrow_square = FluentData(0xeb28);
-  static const Property_1Default47 = FluentData(0xeb28);
-  static const Iconarrow_square_down = FluentData(0xeb29);
-  static const Property_1Default48 = FluentData(0xeb29);
-  static const Iconarrow_square_left = FluentData(0xeb2a);
-  static const Property_1Default49 = FluentData(0xeb2a);
-  static const Iconarrow_square_right = FluentData(0xeb2b);
-  static const Property_1Default50 = FluentData(0xeb2b);
-  static const Iconarrow_square_up = FluentData(0xeb2c);
-  static const Property_1Default51 = FluentData(0xeb2c);
-  static const Iconarrow_swap_horizontal = FluentData(0xeb2d);
-  static const Property_1Default52 = FluentData(0xeb2d);
-  static const Iconarrow_up = FluentData(0xeb2e);
-  static const Property_1Default53 = FluentData(0xeb2e);
-  static const Iconarrow_up1 = FluentData(0xeb2f);
-  static const Property_1Default_14 = FluentData(0xeb2f);
-  static const Iconarrow_up2 = FluentData(0xeb30);
-  static const Property_1Default_23 = FluentData(0xeb30);
-  static const Iconarrow_up3 = FluentData(0xeb31);
-  static const Property_1Default_32 = FluentData(0xeb31);
-  static const Iconattach_circle = FluentData(0xeb32);
-  static const Property_1Default54 = FluentData(0xeb32);
-  static const Iconattach_square = FluentData(0xeb33);
-  static const Property_1Default55 = FluentData(0xeb33);
-  static const Iconaudio_square = FluentData(0xeb34);
-  static const Property_1Default56 = FluentData(0xeb34);
-  static const Iconaugur_rep = FluentData(0xeb35);
-  static const Property_1Default57 = FluentData(0xeb35);
-  static const Iconautobrightness = FluentData(0xeb36);
-  static const Property_1Default58 = FluentData(0xeb36);
-  static const Iconautonio_niox = FluentData(0xeb37);
-  static const Property_1Default59 = FluentData(0xeb37);
-  static const Iconavalanche_avax = FluentData(0xeb38);
-  static const Property_1Default60 = FluentData(0xeb38);
-  static const Iconaward = FluentData(0xeb39);
-  static const Property_1Default61 = FluentData(0xeb39);
-  static const Iconback_square = FluentData(0xeb3a);
-  static const Property_1Default62 = FluentData(0xeb3a);
-  static const Iconbackward = FluentData(0xeb3b);
-  static const Property_1Default63 = FluentData(0xeb3b);
-  static const Iconbackward_5_seconds = FluentData(0xeb3c);
-  static const Property_1Default64 = FluentData(0xeb3c);
-  static const Iconbackward_10_seconds = FluentData(0xeb3d);
-  static const Property_1Default65 = FluentData(0xeb3d);
-  static const Iconbackward_15_seconds = FluentData(0xeb3e);
-  static const Property_1Default66 = FluentData(0xeb3e);
-  static const Iconbackward_item = FluentData(0xeb3f);
-  static const Property_1Default67 = FluentData(0xeb3f);
-  static const Iconbackward_item1 = FluentData(0xeb40);
-  static const Property_1Default_15 = FluentData(0xeb40);
-  static const Iconbag = FluentData(0xeb41);
-  static const Property_1Default68 = FluentData(0xeb41);
-  static const Iconbag_2 = FluentData(0xeb42);
-  static const Property_1Default69 = FluentData(0xeb42);
-  static const Iconbag_cross = FluentData(0xeb43);
-  static const Property_1Default70 = FluentData(0xeb43);
-  static const Iconbag_cross1 = FluentData(0xeb44);
-  static const Property_1Default_16 = FluentData(0xeb44);
-  static const Iconbag_happy = FluentData(0xeb45);
-  static const Property_1Default71 = FluentData(0xeb45);
-  static const Iconbag_tick = FluentData(0xeb46);
-  static const Property_1Default72 = FluentData(0xeb46);
-  static const Iconbag_tick_2 = FluentData(0xeb47);
-  static const Property_1Default73 = FluentData(0xeb47);
-  static const Iconbag_timer = FluentData(0xeb48);
-  static const Property_1Default74 = FluentData(0xeb48);
-  static const Iconbank = FluentData(0xeb49);
-  static const Property_1Default75 = FluentData(0xeb49);
-  static const Iconbarcode = FluentData(0xeb4a);
-  static const Property_1Default76 = FluentData(0xeb4a);
-  static const Iconbattery_2 = FluentData(0xeb4b);
-  static const Property_1Default77 = FluentData(0xeb4b);
-  static const Iconbattery_charging = FluentData(0xeb4c);
-  static const Property_1Default78 = FluentData(0xeb4c);
-  static const Iconbattery_disable = FluentData(0xeb4d);
-  static const Property_1Default79 = FluentData(0xeb4d);
-  static const Iconbattery_empty = FluentData(0xeb4e);
-  static const Property_1Default80 = FluentData(0xeb4e);
-  static const Iconbattery_empty1 = FluentData(0xeb4f);
-  static const Property_1Default_17 = FluentData(0xeb4f);
-  static const Iconbattery_full = FluentData(0xeb50);
-  static const Property_1Default81 = FluentData(0xeb50);
-  static const Iconbe = FluentData(0xeb51);
-  static const Property_1Default82 = FluentData(0xeb51);
-  static const Iconbezier = FluentData(0xeb52);
-  static const Property_1Default83 = FluentData(0xeb52);
-  static const Iconbezier1 = FluentData(0xeb53);
-  static const Property_1Default_18 = FluentData(0xeb53);
-  static const Iconbill = FluentData(0xeb54);
-  static const Property_1Default84 = FluentData(0xeb54);
-  static const Iconbinance_coin_bnb = FluentData(0xeb55);
-  static const Property_1Default85 = FluentData(0xeb55);
-  static const Iconbinance_usd_busd = FluentData(0xeb56);
-  static const Property_1Default86 = FluentData(0xeb56);
-  static const Iconbitcoin_btc = FluentData(0xeb57);
-  static const Property_1Default87 = FluentData(0xeb57);
-  static const Iconbitcoin_card = FluentData(0xeb58);
-  static const Property_1Default88 = FluentData(0xeb58);
-  static const Iconbitcoin_convert = FluentData(0xeb59);
-  static const Property_1Default89 = FluentData(0xeb59);
-  static const Iconbitcoin_refresh = FluentData(0xeb5a);
-  static const Property_1Default90 = FluentData(0xeb5a);
-  static const Iconblend = FluentData(0xeb5b);
-  static const Property_1Default91 = FluentData(0xeb5b);
-  static const Iconblend_2 = FluentData(0xeb5c);
-  static const Property_1Default92 = FluentData(0xeb5c);
-  static const Iconblogger = FluentData(0xeb5d);
-  static const Property_1Default93 = FluentData(0xeb5d);
-  static const Iconbluetooth = FluentData(0xeb5e);
-  static const Property_1Default94 = FluentData(0xeb5e);
-  static const Iconbluetooth_2 = FluentData(0xeb5f);
-  static const Property_1Default95 = FluentData(0xeb5f);
-  static const Iconbluetooth_circle = FluentData(0xeb60);
-  static const Property_1Default96 = FluentData(0xeb60);
-  static const Iconbluetooth_rectangle = FluentData(0xeb61);
-  static const Property_1Default97 = FluentData(0xeb61);
-  static const Iconblur = FluentData(0xeb62);
-  static const Property_1Default98 = FluentData(0xeb62);
-  static const Iconblur1 = FluentData(0xeb63);
-  static const Property_1Default_19 = FluentData(0xeb63);
-  static const Iconbook = FluentData(0xeb64);
-  static const Property_1Default99 = FluentData(0xeb64);
-  static const Iconbook1 = FluentData(0xeb65);
-  static const Property_1Default_110 = FluentData(0xeb65);
-  static const Iconbookmark = FluentData(0xeb66);
-  static const Property_1Default100 = FluentData(0xeb66);
-  static const Iconbookmark_2 = FluentData(0xeb67);
-  static const Property_1Default101 = FluentData(0xeb67);
-  static const Iconbook_saved = FluentData(0xeb68);
-  static const Property_1Default102 = FluentData(0xeb68);
-  static const Iconbook_square = FluentData(0xeb69);
-  static const Property_1Default103 = FluentData(0xeb69);
-  static const Iconbootsrap = FluentData(0xeb6a);
-  static const Property_1Default104 = FluentData(0xeb6a);
-  static const Iconbox = FluentData(0xeb6b);
-  static const Property_1Default105 = FluentData(0xeb6b);
-  static const Iconbox1 = FluentData(0xeb6c);
-  static const Property_1Default_111 = FluentData(0xeb6c);
-  static const Iconbox_2 = FluentData(0xeb6d);
-  static const Property_1Default106 = FluentData(0xeb6d);
-  static const Iconbox_add = FluentData(0xeb6e);
-  static const Property_1Default107 = FluentData(0xeb6e);
-  static const Iconbox_remove = FluentData(0xeb6f);
-  static const Property_1Default108 = FluentData(0xeb6f);
-  static const Iconbox_search = FluentData(0xeb70);
-  static const Property_1Default109 = FluentData(0xeb70);
-  static const Iconbox_tick = FluentData(0xeb71);
-  static const Property_1Default110 = FluentData(0xeb71);
-  static const Iconbox_time = FluentData(0xeb72);
-  static const Property_1Default111 = FluentData(0xeb72);
-  static const Iconbriefcase = FluentData(0xeb73);
-  static const Property_1Default112 = FluentData(0xeb73);
-  static const Iconbrifecase_cross = FluentData(0xeb74);
-  static const Property_1Default113 = FluentData(0xeb74);
-  static const Iconbrifecase_tick = FluentData(0xeb75);
-  static const Property_1Default114 = FluentData(0xeb75);
-  static const Iconbrifecase_timer = FluentData(0xeb76);
-  static const Property_1Default115 = FluentData(0xeb76);
-  static const Iconbroom = FluentData(0xeb77);
-  static const Property_1Default116 = FluentData(0xeb77);
-  static const Iconbrush = FluentData(0xeb78);
-  static const Property_1Default117 = FluentData(0xeb78);
-  static const Iconbrush1 = FluentData(0xeb79);
-  static const Property_1Default_112 = FluentData(0xeb79);
-  static const Iconbrush2 = FluentData(0xeb7a);
-  static const Property_1Default_24 = FluentData(0xeb7a);
-  static const Iconbrush3 = FluentData(0xeb7b);
-  static const Property_1Default_33 = FluentData(0xeb7b);
-  static const Iconbubble = FluentData(0xeb7c);
-  static const Property_1Default118 = FluentData(0xeb7c);
-  static const Iconbucket_circle = FluentData(0xeb7d);
-  static const Property_1Default119 = FluentData(0xeb7d);
-  static const Iconbucket_circle1 = FluentData(0xeb7e);
-  static const Property_1Default_113 = FluentData(0xeb7e);
-  static const Iconbucket_square = FluentData(0xeb7f);
-  static const Property_1Default120 = FluentData(0xeb7f);
-  static const Iconbucket_square1 = FluentData(0xeb80);
-  static const Property_1Default_114 = FluentData(0xeb80);
-  static const Iconbuilding = FluentData(0xeb81);
-  static const Property_1Default121 = FluentData(0xeb81);
-  static const Iconbuilding_3 = FluentData(0xeb82);
-  static const Property_1Default122 = FluentData(0xeb82);
-  static const Iconbuilding_4 = FluentData(0xeb83);
-  static const Property_1Default123 = FluentData(0xeb83);
-  static const Iconbuildings = FluentData(0xeb84);
-  static const Property_1Default124 = FluentData(0xeb84);
-  static const Iconbuildings_2 = FluentData(0xeb85);
-  static const Property_1Default125 = FluentData(0xeb85);
-  static const Iconbuliding = FluentData(0xeb86);
-  static const Property_1Default126 = FluentData(0xeb86);
-  static const Iconbus = FluentData(0xeb87);
-  static const Property_1Default127 = FluentData(0xeb87);
-  static const Iconbuy_crypto = FluentData(0xeb88);
-  static const Property_1Default128 = FluentData(0xeb88);
-  static const Iconcake = FluentData(0xeb89);
-  static const Property_1Default129 = FluentData(0xeb89);
-  static const Iconcalculator = FluentData(0xeb8a);
-  static const Property_1Default130 = FluentData(0xeb8a);
-  static const Iconcalendar = FluentData(0xeb8b);
-  static const Property_1Default131 = FluentData(0xeb8b);
-  static const Iconcalendar1 = FluentData(0xeb8c);
-  static const Property_1Default_115 = FluentData(0xeb8c);
-  static const Iconcalendar_2 = FluentData(0xeb8d);
-  static const Property_1Default132 = FluentData(0xeb8d);
-  static const Iconcalendar_add = FluentData(0xeb8e);
-  static const Property_1Default133 = FluentData(0xeb8e);
-  static const Iconcalendar_circle = FluentData(0xeb8f);
-  static const Property_1Default134 = FluentData(0xeb8f);
-  static const Iconcalendar_edit = FluentData(0xeb90);
-  static const Property_1Default135 = FluentData(0xeb90);
-  static const Iconcalendar_remove = FluentData(0xeb91);
-  static const Property_1Default136 = FluentData(0xeb91);
-  static const Iconcalendar_search = FluentData(0xeb92);
-  static const Property_1Default137 = FluentData(0xeb92);
-  static const Iconcalendar_tick = FluentData(0xeb93);
-  static const Property_1Default138 = FluentData(0xeb93);
-  static const Iconcall = FluentData(0xeb94);
-  static const Property_1Default139 = FluentData(0xeb94);
-  static const Iconcall_add = FluentData(0xeb95);
-  static const Property_1Default140 = FluentData(0xeb95);
-  static const Iconcall_calling = FluentData(0xeb96);
-  static const Property_1Default141 = FluentData(0xeb96);
-  static const Iconcall_incoming = FluentData(0xeb97);
-  static const Property_1Default142 = FluentData(0xeb97);
-  static const Iconcall_minus = FluentData(0xeb98);
-  static const Property_1Default143 = FluentData(0xeb98);
-  static const Iconcall_outgoing = FluentData(0xeb99);
-  static const Property_1Default144 = FluentData(0xeb99);
-  static const Iconcall_received = FluentData(0xeb9a);
-  static const Property_1Default145 = FluentData(0xeb9a);
-  static const Iconcall_remove = FluentData(0xeb9b);
-  static const Property_1Default146 = FluentData(0xeb9b);
-  static const Iconcall_slash = FluentData(0xeb9c);
-  static const Property_1Default147 = FluentData(0xeb9c);
-  static const Iconcamera = FluentData(0xeb9d);
-  static const Property_1Default148 = FluentData(0xeb9d);
-  static const Iconcamera_slash = FluentData(0xeb9e);
-  static const Property_1Default149 = FluentData(0xeb9e);
-  static const Iconcandle = FluentData(0xeb9f);
-  static const Property_1Default150 = FluentData(0xeb9f);
-  static const Iconcandle_2 = FluentData(0xeba0);
-  static const Property_1Default151 = FluentData(0xeba0);
-  static const Iconcar = FluentData(0xeba1);
-  static const Property_1Default152 = FluentData(0xeba1);
-  static const Iconcard = FluentData(0xeba2);
-  static const Property_1Default153 = FluentData(0xeba2);
-  static const Iconcard_add = FluentData(0xeba3);
-  static const Property_1Default154 = FluentData(0xeba3);
-  static const Iconcardano_ada = FluentData(0xeba4);
-  static const Property_1Default155 = FluentData(0xeba4);
-  static const Iconcard_coin = FluentData(0xeba5);
-  static const Property_1Default156 = FluentData(0xeba5);
-  static const Iconcard_edit = FluentData(0xeba6);
-  static const Property_1Default157 = FluentData(0xeba6);
-  static const Iconcard_pos = FluentData(0xeba7);
-  static const Property_1Default158 = FluentData(0xeba7);
-  static const Iconcard_receive = FluentData(0xeba8);
-  static const Property_1Default159 = FluentData(0xeba8);
-  static const Iconcard_remove = FluentData(0xeba9);
-  static const Property_1Default160 = FluentData(0xeba9);
-  static const Iconcard_remove1 = FluentData(0xebaa);
-  static const Property_1Default_116 = FluentData(0xebaa);
-  static const Iconcards = FluentData(0xebab);
-  static const Property_1Default161 = FluentData(0xebab);
-  static const Iconcard_send = FluentData(0xebac);
-  static const Property_1Default162 = FluentData(0xebac);
-  static const Iconcard_slash = FluentData(0xebad);
-  static const Property_1Default163 = FluentData(0xebad);
-  static const Iconcard_tick = FluentData(0xebae);
-  static const Property_1Default164 = FluentData(0xebae);
-  static const Iconcard_tick1 = FluentData(0xebaf);
-  static const Property_1Default_117 = FluentData(0xebaf);
-  static const Iconcategory = FluentData(0xebb0);
-  static const Property_1Default165 = FluentData(0xebb0);
-  static const Iconcategory_2 = FluentData(0xebb1);
-  static const Property_1Default166 = FluentData(0xebb1);
-  static const Iconcd = FluentData(0xebb2);
-  static const Property_1Default167 = FluentData(0xebb2);
-  static const Iconcelo_celo = FluentData(0xebb3);
-  static const Property_1Default168 = FluentData(0xebb3);
-  static const Iconcelsius_cel_ = FluentData(0xebb4);
-  static const Property_1Default169 = FluentData(0xebb4);
-  static const Iconchainlink_link = FluentData(0xebb5);
-  static const Property_1Default170 = FluentData(0xebb5);
-  static const Iconchart = FluentData(0xebb6);
-  static const Property_1Default171 = FluentData(0xebb6);
-  static const Iconchart1 = FluentData(0xebb7);
-  static const Property_1Default_118 = FluentData(0xebb7);
-  static const Iconchart2 = FluentData(0xebb8);
-  static const Property_1Default_25 = FluentData(0xebb8);
-  static const Iconchart3 = FluentData(0xebb9);
-  static const Property_1Default_34 = FluentData(0xebb9);
-  static const Iconchart_2 = FluentData(0xebba);
-  static const Property_1Default172 = FluentData(0xebba);
-  static const Iconchart_square = FluentData(0xebbb);
-  static const Property_1Default173 = FluentData(0xebbb);
-  static const Iconchart_success = FluentData(0xebbc);
-  static const Property_1Default174 = FluentData(0xebbc);
-  static const Iconcheck = FluentData(0xebbd);
-  static const Property_1Default175 = FluentData(0xebbd);
-  static const Iconchrome = FluentData(0xebbe);
-  static const Property_1Default176 = FluentData(0xebbe);
-  static const Iconcivic_cvc = FluentData(0xebbf);
-  static const Property_1Default177 = FluentData(0xebbf);
-  static const Iconclipboard = FluentData(0xebc0);
-  static const Property_1Default178 = FluentData(0xebc0);
-  static const Iconclipboard_close = FluentData(0xebc1);
-  static const Property_1Default179 = FluentData(0xebc1);
-  static const Iconclipboard_export = FluentData(0xebc2);
-  static const Property_1Default180 = FluentData(0xebc2);
-  static const Iconclipboard_import = FluentData(0xebc3);
-  static const Property_1Default181 = FluentData(0xebc3);
-  static const Iconclipboard_text = FluentData(0xebc4);
-  static const Property_1Default182 = FluentData(0xebc4);
-  static const Iconclipboard_tick = FluentData(0xebc5);
-  static const Property_1Default183 = FluentData(0xebc5);
-  static const Iconclock = FluentData(0xebc6);
-  static const Property_1Default184 = FluentData(0xebc6);
-  static const Iconclock1 = FluentData(0xebc7);
-  static const Property_1Default_119 = FluentData(0xebc7);
-  static const Iconclose_circle = FluentData(0xebc8);
-  static const Property_1Default185 = FluentData(0xebc8);
-  static const Iconclose_square = FluentData(0xebc9);
-  static const Property_1Default186 = FluentData(0xebc9);
-  static const Iconcloud = FluentData(0xebca);
-  static const Property_1Default187 = FluentData(0xebca);
-  static const Iconcloud_add = FluentData(0xebcb);
-  static const Property_1Default188 = FluentData(0xebcb);
-  static const Iconcloud_change = FluentData(0xebcc);
-  static const Property_1Default189 = FluentData(0xebcc);
-  static const Iconcloud_connection = FluentData(0xebcd);
-  static const Property_1Default190 = FluentData(0xebcd);
-  static const Iconcloud_cross = FluentData(0xebce);
-  static const Property_1Default191 = FluentData(0xebce);
-  static const Iconcloud_drizzle = FluentData(0xebcf);
-  static const Property_1Default192 = FluentData(0xebcf);
-  static const Iconcloud_fog = FluentData(0xebd0);
-  static const Property_1Default193 = FluentData(0xebd0);
-  static const Iconcloud_lightning = FluentData(0xebd1);
-  static const Property_1Default194 = FluentData(0xebd1);
-  static const Iconcloud_minus = FluentData(0xebd2);
-  static const Property_1Default195 = FluentData(0xebd2);
-  static const Iconcloud_notif = FluentData(0xebd3);
-  static const Property_1Default196 = FluentData(0xebd3);
-  static const Iconcloud_plus = FluentData(0xebd4);
-  static const Property_1Default197 = FluentData(0xebd4);
-  static const Iconcloud_remove = FluentData(0xebd5);
-  static const Property_1Default198 = FluentData(0xebd5);
-  static const Iconcloud_snow = FluentData(0xebd6);
-  static const Property_1Default199 = FluentData(0xebd6);
-  static const Iconcloud_sunny = FluentData(0xebd7);
-  static const Property_1Default200 = FluentData(0xebd7);
-  static const Iconcode = FluentData(0xebd8);
-  static const Property_1Default201 = FluentData(0xebd8);
-  static const Iconcode1 = FluentData(0xebd9);
-  static const Property_1Default_120 = FluentData(0xebd9);
-  static const Iconcode_circle = FluentData(0xebda);
-  static const Property_1Default202 = FluentData(0xebda);
-  static const Iconcoffee = FluentData(0xebdb);
-  static const Property_1Default203 = FluentData(0xebdb);
-  static const Iconcoin = FluentData(0xebdc);
-  static const Property_1Default204 = FluentData(0xebdc);
-  static const Iconcoin1 = FluentData(0xebdd);
-  static const Property_1Default_121 = FluentData(0xebdd);
-  static const Iconcolorfilter = FluentData(0xebde);
-  static const Property_1Default205 = FluentData(0xebde);
-  static const Iconcolors_square = FluentData(0xebdf);
-  static const Property_1Default206 = FluentData(0xebdf);
-  static const Iconcolors_square1 = FluentData(0xebe0);
-  static const Property_1Default_122 = FluentData(0xebe0);
-  static const Iconcolor_swatch = FluentData(0xebe1);
-  static const Property_1Default207 = FluentData(0xebe1);
-  static const Iconcommand = FluentData(0xebe2);
-  static const Property_1Default208 = FluentData(0xebe2);
-  static const Iconcommand_square = FluentData(0xebe3);
-  static const Property_1Default209 = FluentData(0xebe3);
-  static const Iconcomponent = FluentData(0xebe4);
-  static const Property_1Default210 = FluentData(0xebe4);
-  static const Iconcomponent1 = FluentData(0xebe5);
-  static const Property_1Default_123 = FluentData(0xebe5);
-  static const Iconcomputing = FluentData(0xebe6);
-  static const Property_1Default211 = FluentData(0xebe6);
-  static const Iconconvert = FluentData(0xebe7);
-  static const Property_1Default212 = FluentData(0xebe7);
-  static const Iconconvert_3d_cube = FluentData(0xebe8);
-  static const Property_1Default213 = FluentData(0xebe8);
-  static const Iconconvertshape = FluentData(0xebe9);
-  static const Property_1Default214 = FluentData(0xebe9);
-  static const Iconconvertshape_2 = FluentData(0xebea);
-  static const Property_1Default215 = FluentData(0xebea);
-  static const Iconcopy = FluentData(0xebeb);
-  static const Property_1Default216 = FluentData(0xebeb);
-  static const Iconcopyright = FluentData(0xebec);
-  static const Property_1Default217 = FluentData(0xebec);
-  static const Iconcopy_success = FluentData(0xebed);
-  static const Property_1Default218 = FluentData(0xebed);
-  static const Iconcourthouse = FluentData(0xebee);
-  static const Property_1Default219 = FluentData(0xebee);
-  static const Iconcpu = FluentData(0xebef);
-  static const Property_1Default220 = FluentData(0xebef);
-  static const Iconcpu_charge = FluentData(0xebf0);
-  static const Property_1Default221 = FluentData(0xebf0);
-  static const Iconcpu_setting = FluentData(0xebf1);
-  static const Property_1Default222 = FluentData(0xebf1);
-  static const Iconcreative_commons = FluentData(0xebf2);
-  static const Property_1Default223 = FluentData(0xebf2);
-  static const Iconcrop = FluentData(0xebf3);
-  static const Property_1Default224 = FluentData(0xebf3);
-  static const Iconcrown = FluentData(0xebf4);
-  static const Property_1Default225 = FluentData(0xebf4);
-  static const Iconcrown1 = FluentData(0xebf5);
-  static const Property_1Default_124 = FluentData(0xebf5);
-  static const Iconcup = FluentData(0xebf6);
-  static const Property_1Default226 = FluentData(0xebf6);
-  static const Icondai_dai = FluentData(0xebf7);
-  static const Property_1Default227 = FluentData(0xebf7);
-  static const Icondanger = FluentData(0xebf8);
-  static const Property_1Default228 = FluentData(0xebf8);
-  static const Icondash_dash = FluentData(0xebf9);
-  static const Property_1Default229 = FluentData(0xebf9);
-  static const Icondata = FluentData(0xebfa);
-  static const Property_1Default230 = FluentData(0xebfa);
-  static const Icondata_2 = FluentData(0xebfb);
-  static const Property_1Default231 = FluentData(0xebfb);
-  static const Icondecred_dcr = FluentData(0xebfc);
-  static const Property_1Default232 = FluentData(0xebfc);
-  static const Icondent_dent = FluentData(0xebfd);
-  static const Property_1Default233 = FluentData(0xebfd);
-  static const Icondesigntools = FluentData(0xebfe);
-  static const Property_1Default234 = FluentData(0xebfe);
-  static const Icondevice_message = FluentData(0xebff);
-  static const Property_1Default235 = FluentData(0xebff);
-  static const Icondevices = FluentData(0xec00);
-  static const Property_1Default236 = FluentData(0xec00);
-  static const Icondevices1 = FluentData(0xec01);
-  static const Property_1Default_125 = FluentData(0xec01);
-  static const Icondiagram = FluentData(0xec02);
-  static const Property_1Default237 = FluentData(0xec02);
-  static const Icondiamonds = FluentData(0xec03);
-  static const Property_1Default238 = FluentData(0xec03);
-  static const Icondirect = FluentData(0xec04);
-  static const Property_1Default239 = FluentData(0xec04);
-  static const Icondirectbox_default = FluentData(0xec05);
-  static const Property_1Default240 = FluentData(0xec05);
-  static const Icondirectbox_notif = FluentData(0xec06);
-  static const Property_1Default241 = FluentData(0xec06);
-  static const Icondirectbox_receive = FluentData(0xec07);
-  static const Property_1Default242 = FluentData(0xec07);
-  static const Icondirectbox_send = FluentData(0xec08);
-  static const Property_1Default243 = FluentData(0xec08);
-  static const Icondirect_down = FluentData(0xec09);
-  static const Property_1Default244 = FluentData(0xec09);
-  static const Icondirect_inbox = FluentData(0xec0a);
-  static const Property_1Default245 = FluentData(0xec0a);
-  static const Icondirect_left = FluentData(0xec0b);
-  static const Property_1Default246 = FluentData(0xec0b);
-  static const Icondirect_normal = FluentData(0xec0c);
-  static const Property_1Default247 = FluentData(0xec0c);
-  static const Icondirect_notification = FluentData(0xec0d);
-  static const Property_1Default248 = FluentData(0xec0d);
-  static const Icondirect_right = FluentData(0xec0e);
-  static const Property_1Default249 = FluentData(0xec0e);
-  static const Icondirect_send = FluentData(0xec0f);
-  static const Property_1Default250 = FluentData(0xec0f);
-  static const Icondirect_up = FluentData(0xec10);
-  static const Property_1Default251 = FluentData(0xec10);
-  static const Icondiscount_circle = FluentData(0xec11);
-  static const Property_1Default252 = FluentData(0xec11);
-  static const Icondiscount_shape = FluentData(0xec12);
-  static const Property_1Default253 = FluentData(0xec12);
-  static const Icondiscover = FluentData(0xec13);
-  static const Property_1Default254 = FluentData(0xec13);
-  static const Icondiscover1 = FluentData(0xec14);
-  static const Property_1Default_126 = FluentData(0xec14);
-  static const Icondislike = FluentData(0xec15);
-  static const Property_1Default255 = FluentData(0xec15);
-  static const Icondocument = FluentData(0xec16);
-  static const Property_1Default256 = FluentData(0xec16);
-  static const Icondocument1 = FluentData(0xec17);
-  static const Property_1Default_127 = FluentData(0xec17);
-  static const Icondocument_cloud = FluentData(0xec18);
-  static const Property_1Default257 = FluentData(0xec18);
-  static const Icondocument_code = FluentData(0xec19);
-  static const Property_1Default258 = FluentData(0xec19);
-  static const Icondocument_code_2 = FluentData(0xec1a);
-  static const Property_1Default259 = FluentData(0xec1a);
-  static const Icondocument_copy = FluentData(0xec1b);
-  static const Property_1Default260 = FluentData(0xec1b);
-  static const Icondocument_download = FluentData(0xec1c);
-  static const Property_1Default261 = FluentData(0xec1c);
-  static const Icondocument_favorite = FluentData(0xec1d);
-  static const Property_1Default262 = FluentData(0xec1d);
-  static const Icondocument_filter = FluentData(0xec1e);
-  static const Property_1Default263 = FluentData(0xec1e);
-  static const Icondocument_forward = FluentData(0xec1f);
-  static const Property_1Default264 = FluentData(0xec1f);
-  static const Icondocument_like = FluentData(0xec20);
-  static const Property_1Default265 = FluentData(0xec20);
-  static const Icondocument_previous = FluentData(0xec21);
-  static const Property_1Default266 = FluentData(0xec21);
-  static const Icondocument_sketch = FluentData(0xec22);
-  static const Property_1Default267 = FluentData(0xec22);
-  static const Icondocument_text = FluentData(0xec23);
-  static const Property_1Default268 = FluentData(0xec23);
-  static const Icondocument_text1 = FluentData(0xec24);
-  static const Property_1Default_128 = FluentData(0xec24);
-  static const Icondocument_upload = FluentData(0xec25);
-  static const Property_1Default269 = FluentData(0xec25);
-  static const Icondollar_circle = FluentData(0xec26);
-  static const Property_1Default270 = FluentData(0xec26);
-  static const Icondollar_square = FluentData(0xec27);
-  static const Property_1Default271 = FluentData(0xec27);
-  static const Icondribbble = FluentData(0xec28);
-  static const Property_1Default272 = FluentData(0xec28);
-  static const Icondriver = FluentData(0xec29);
-  static const Property_1Default273 = FluentData(0xec29);
-  static const Icondriver_2 = FluentData(0xec2a);
-  static const Property_1Default274 = FluentData(0xec2a);
-  static const Icondriver_refresh = FluentData(0xec2b);
-  static const Property_1Default275 = FluentData(0xec2b);
-  static const Icondriving = FluentData(0xec2c);
-  static const Property_1Default276 = FluentData(0xec2c);
-  static const Icondrop = FluentData(0xec2d);
-  static const Property_1Default277 = FluentData(0xec2d);
-  static const Icondropbox = FluentData(0xec2e);
-  static const Property_1Default278 = FluentData(0xec2e);
-  static const Iconedit = FluentData(0xec2f);
-  static const Property_1Default279 = FluentData(0xec2f);
-  static const Iconedit_2 = FluentData(0xec30);
-  static const Property_1Default280 = FluentData(0xec30);
-  static const Iconeducare_ekt = FluentData(0xec31);
-  static const Property_1Default281 = FluentData(0xec31);
-  static const Iconelectricity = FluentData(0xec32);
-  static const Property_1Default282 = FluentData(0xec32);
-  static const Iconelement_1 = FluentData(0xec33);
-  static const Property_1Default283 = FluentData(0xec33);
-  static const Iconelement_2 = FluentData(0xec34);
-  static const Property_1Default284 = FluentData(0xec34);
-  static const Iconelement_3 = FluentData(0xec35);
-  static const Property_1Default285 = FluentData(0xec35);
-  static const Iconelement_4 = FluentData(0xec36);
-  static const Property_1Default286 = FluentData(0xec36);
-  static const Iconelement_equal = FluentData(0xec37);
-  static const Property_1Default287 = FluentData(0xec37);
-  static const Iconelement_plus = FluentData(0xec38);
-  static const Property_1Default288 = FluentData(0xec38);
-  static const Iconemercoin_emc = FluentData(0xec39);
-  static const Property_1Default289 = FluentData(0xec39);
-  static const Iconemoji_happy = FluentData(0xec3a);
-  static const Property_1Default290 = FluentData(0xec3a);
-  static const Iconemoji_normal = FluentData(0xec3b);
-  static const Property_1Default291 = FluentData(0xec3b);
-  static const Iconemoji_sad = FluentData(0xec3c);
-  static const Property_1Default292 = FluentData(0xec3c);
-  static const Iconempty_wallet = FluentData(0xec3d);
-  static const Property_1Default293 = FluentData(0xec3d);
-  static const Iconempty_wallet_add = FluentData(0xec3e);
-  static const Property_1Default294 = FluentData(0xec3e);
-  static const Iconempty_wallet_change = FluentData(0xec3f);
-  static const Property_1Default295 = FluentData(0xec3f);
-  static const Iconempty_wallet_remove = FluentData(0xec40);
-  static const Property_1Default296 = FluentData(0xec40);
-  static const Iconempty_wallet_tick = FluentData(0xec41);
-  static const Property_1Default297 = FluentData(0xec41);
-  static const Iconempty_wallet_time = FluentData(0xec42);
-  static const Property_1Default298 = FluentData(0xec42);
-  static const Iconenjin_coin_enj = FluentData(0xec43);
-  static const Property_1Default299 = FluentData(0xec43);
-  static const Iconeos_eos = FluentData(0xec44);
-  static const Property_1Default300 = FluentData(0xec44);
-  static const Iconeraser = FluentData(0xec45);
-  static const Property_1Default301 = FluentData(0xec45);
-  static const Iconeraser1 = FluentData(0xec46);
-  static const Property_1Default_129 = FluentData(0xec46);
-  static const Iconeraser2 = FluentData(0xec47);
-  static const Property_1Default_26 = FluentData(0xec47);
-  static const Iconethereum_eth = FluentData(0xec48);
-  static const Property_1Default302 = FluentData(0xec48);
-  static const Iconethereum_classic_etc = FluentData(0xec49);
-  static const Property_1Default303 = FluentData(0xec49);
-  static const Iconexport = FluentData(0xec4a);
-  static const Property_1Default304 = FluentData(0xec4a);
-  static const Iconexport1 = FluentData(0xec4b);
-  static const Property_1Default_130 = FluentData(0xec4b);
-  static const Iconexport2 = FluentData(0xec4c);
-  static const Property_1Default_27 = FluentData(0xec4c);
-  static const Iconexport3 = FluentData(0xec4d);
-  static const Property_1Default_35 = FluentData(0xec4d);
-  static const Iconexternal_drive = FluentData(0xec4e);
-  static const Property_1Default305 = FluentData(0xec4e);
-  static const Iconeye = FluentData(0xec4f);
-  static const Property_1Default306 = FluentData(0xec4f);
-  static const Iconeye_slash = FluentData(0xec50);
-  static const Property_1Default307 = FluentData(0xec50);
-  static const Iconfacebook = FluentData(0xec51);
-  static const Property_1Default308 = FluentData(0xec51);
-  static const Iconfatrows = FluentData(0xec52);
-  static const Property_1Default309 = FluentData(0xec52);
-  static const Iconfavorite_chart = FluentData(0xec53);
-  static const Property_1Default310 = FluentData(0xec53);
-  static const Iconfigma = FluentData(0xec54);
-  static const Property_1Default311 = FluentData(0xec54);
-  static const Iconfigma1 = FluentData(0xec55);
-  static const Property_1Default_131 = FluentData(0xec55);
-  static const Iconfilter = FluentData(0xec56);
-  static const Property_1Default312 = FluentData(0xec56);
-  static const Iconfilter_add = FluentData(0xec57);
-  static const Property_1Default313 = FluentData(0xec57);
-  static const Iconfilter_edit = FluentData(0xec58);
-  static const Property_1Default314 = FluentData(0xec58);
-  static const Iconfilter_remove = FluentData(0xec59);
-  static const Property_1Default315 = FluentData(0xec59);
-  static const Iconfilter_search = FluentData(0xec5a);
-  static const Property_1Default316 = FluentData(0xec5a);
-  static const Iconfilter_square = FluentData(0xec5b);
-  static const Property_1Default317 = FluentData(0xec5b);
-  static const Iconfilter_tick = FluentData(0xec5c);
-  static const Property_1Default318 = FluentData(0xec5c);
-  static const Iconfinger_cricle = FluentData(0xec5d);
-  static const Property_1Default319 = FluentData(0xec5d);
-  static const Iconfinger_scan = FluentData(0xec5e);
-  static const Property_1Default320 = FluentData(0xec5e);
-  static const Iconfirstline = FluentData(0xec5f);
-  static const Property_1Default321 = FluentData(0xec5f);
-  static const Iconflag = FluentData(0xec60);
-  static const Property_1Default322 = FluentData(0xec60);
-  static const Iconflag_2 = FluentData(0xec61);
-  static const Property_1Default323 = FluentData(0xec61);
-  static const Iconflash = FluentData(0xec62);
-  static const Property_1Default324 = FluentData(0xec62);
-  static const Iconflash1 = FluentData(0xec63);
-  static const Property_1Default_132 = FluentData(0xec63);
-  static const Iconflash_circle = FluentData(0xec64);
-  static const Property_1Default325 = FluentData(0xec64);
-  static const Iconflash_circle1 = FluentData(0xec65);
-  static const Property_1Default_133 = FluentData(0xec65);
-  static const Iconflash_circle2 = FluentData(0xec66);
-  static const Property_1Default_28 = FluentData(0xec66);
-  static const Iconflash_slash = FluentData(0xec67);
-  static const Property_1Default326 = FluentData(0xec67);
-  static const Iconfolder = FluentData(0xec68);
-  static const Property_1Default327 = FluentData(0xec68);
-  static const Iconfolder_2 = FluentData(0xec69);
-  static const Property_1Default328 = FluentData(0xec69);
-  static const Iconfolder_add = FluentData(0xec6a);
-  static const Property_1Default329 = FluentData(0xec6a);
-  static const Iconfolder_cloud = FluentData(0xec6b);
-  static const Property_1Default330 = FluentData(0xec6b);
-  static const Iconfolder_connection = FluentData(0xec6c);
-  static const Property_1Default331 = FluentData(0xec6c);
-  static const Iconfolder_cross = FluentData(0xec6d);
-  static const Property_1Default332 = FluentData(0xec6d);
-  static const Iconfolder_favorite = FluentData(0xec6e);
-  static const Property_1Default333 = FluentData(0xec6e);
-  static const Iconfolder_minus = FluentData(0xec6f);
-  static const Property_1Default334 = FluentData(0xec6f);
-  static const Iconfolder_open = FluentData(0xec70);
-  static const Property_1Default335 = FluentData(0xec70);
-  static const Iconformat_circle = FluentData(0xec71);
-  static const Property_1Default336 = FluentData(0xec71);
-  static const Iconformat_square = FluentData(0xec72);
-  static const Property_1Default337 = FluentData(0xec72);
-  static const Iconforward = FluentData(0xec73);
-  static const Property_1Default338 = FluentData(0xec73);
-  static const Iconforward_5_seconds = FluentData(0xec74);
-  static const Property_1Default339 = FluentData(0xec74);
-  static const Iconforward_10_seconds = FluentData(0xec75);
-  static const Property_1Default340 = FluentData(0xec75);
-  static const Iconforward_15_seconds = FluentData(0xec76);
-  static const Property_1Default341 = FluentData(0xec76);
-  static const Iconforward_item = FluentData(0xec77);
-  static const Property_1Default342 = FluentData(0xec77);
-  static const Iconforward_item1 = FluentData(0xec78);
-  static const Property_1Default_134 = FluentData(0xec78);
-  static const Iconforward_square = FluentData(0xec79);
-  static const Property_1Default343 = FluentData(0xec79);
-  static const Iconframe = FluentData(0xec7a);
-  static const Property_1Default344 = FluentData(0xec7a);
-  static const Iconframe1 = FluentData(0xec7b);
-  static const Property_1Default_135 = FluentData(0xec7b);
-  static const Iconframe2 = FluentData(0xec7c);
-  static const Property_1Default_29 = FluentData(0xec7c);
-  static const Iconframe3 = FluentData(0xec7d);
-  static const Property_1Default_36 = FluentData(0xec7d);
-  static const Iconframe4 = FluentData(0xec7e);
-  static const Property_1Default_4 = FluentData(0xec7e);
-  static const Iconframe5 = FluentData(0xec7f);
-  static const Property_1Default_5 = FluentData(0xec7f);
-  static const Iconframe6 = FluentData(0xec80);
-  static const Property_1Default_6 = FluentData(0xec80);
-  static const Iconframe7 = FluentData(0xec81);
-  static const Property_1Default_7 = FluentData(0xec81);
-  static const Iconframer = FluentData(0xec82);
-  static const Property_1Default345 = FluentData(0xec82);
-  static const Iconftx_token_ftt = FluentData(0xec83);
-  static const Property_1Default346 = FluentData(0xec83);
-  static const Icongallery = FluentData(0xec84);
-  static const Property_1Default347 = FluentData(0xec84);
-  static const Icongallery_add = FluentData(0xec85);
-  static const Property_1Default348 = FluentData(0xec85);
-  static const Icongallery_edit = FluentData(0xec86);
-  static const Property_1Default349 = FluentData(0xec86);
-  static const Icongallery_export = FluentData(0xec87);
-  static const Property_1Default350 = FluentData(0xec87);
-  static const Icongallery_favorite = FluentData(0xec88);
-  static const Property_1Default351 = FluentData(0xec88);
-  static const Icongallery_import = FluentData(0xec89);
-  static const Property_1Default352 = FluentData(0xec89);
-  static const Icongallery_remove = FluentData(0xec8a);
-  static const Property_1Default353 = FluentData(0xec8a);
-  static const Icongallery_slash = FluentData(0xec8b);
-  static const Property_1Default354 = FluentData(0xec8b);
-  static const Icongallery_tick = FluentData(0xec8c);
-  static const Property_1Default355 = FluentData(0xec8c);
-  static const Icongame = FluentData(0xec8d);
-  static const Property_1Default356 = FluentData(0xec8d);
-  static const Icongameboy = FluentData(0xec8e);
-  static const Property_1Default357 = FluentData(0xec8e);
-  static const Icongas_station = FluentData(0xec8f);
-  static const Property_1Default358 = FluentData(0xec8f);
-  static const Icongemini = FluentData(0xec90);
-  static const Property_1Default359 = FluentData(0xec90);
-  static const Icongemini_2 = FluentData(0xec91);
-  static const Property_1Default360 = FluentData(0xec91);
-  static const Iconghost = FluentData(0xec92);
-  static const Property_1Default361 = FluentData(0xec92);
-  static const Icongift = FluentData(0xec93);
-  static const Property_1Default362 = FluentData(0xec93);
-  static const Iconglass = FluentData(0xec94);
-  static const Property_1Default363 = FluentData(0xec94);
-  static const Iconglass1 = FluentData(0xec95);
-  static const Property_1Default_136 = FluentData(0xec95);
-  static const Iconglobal = FluentData(0xec96);
-  static const Property_1Default364 = FluentData(0xec96);
-  static const Iconglobal_edit = FluentData(0xec97);
-  static const Property_1Default365 = FluentData(0xec97);
-  static const Iconglobal_refresh = FluentData(0xec98);
-  static const Property_1Default366 = FluentData(0xec98);
-  static const Iconglobal_search = FluentData(0xec99);
-  static const Property_1Default367 = FluentData(0xec99);
-  static const Icongoogle = FluentData(0xec9a);
-  static const Property_1Default368 = FluentData(0xec9a);
-  static const Icongoogle1 = FluentData(0xec9b);
-  static const Property_1Default_137 = FluentData(0xec9b);
-  static const Icongoogle_play = FluentData(0xec9c);
-  static const Property_1Default369 = FluentData(0xec9c);
-  static const Icongps = FluentData(0xec9d);
-  static const Property_1Default370 = FluentData(0xec9d);
-  static const Icongps_slash = FluentData(0xec9e);
-  static const Property_1Default371 = FluentData(0xec9e);
-  static const Icongrammerly = FluentData(0xec9f);
-  static const Property_1Default372 = FluentData(0xec9f);
-  static const Icongraph = FluentData(0xeca0);
-  static const Property_1Default373 = FluentData(0xeca0);
-  static const Icongrid_1 = FluentData(0xeca1);
-  static const Property_1Default374 = FluentData(0xeca1);
-  static const Icongrid_2 = FluentData(0xeca2);
-  static const Property_1Default375 = FluentData(0xeca2);
-  static const Icongrid_3 = FluentData(0xeca3);
-  static const Property_1Default376 = FluentData(0xeca3);
-  static const Icongrid_4 = FluentData(0xeca4);
-  static const Property_1Default377 = FluentData(0xeca4);
-  static const Icongrid_5 = FluentData(0xeca5);
-  static const Property_1Default378 = FluentData(0xeca5);
-  static const Icongrid_6 = FluentData(0xeca6);
-  static const Property_1Default379 = FluentData(0xeca6);
-  static const Icongrid_7 = FluentData(0xeca7);
-  static const Property_1Default380 = FluentData(0xeca7);
-  static const Icongrid_8 = FluentData(0xeca8);
-  static const Property_1Default381 = FluentData(0xeca8);
-  static const Icongrid_9 = FluentData(0xeca9);
-  static const Property_1Default382 = FluentData(0xeca9);
-  static const Icongrid_edit = FluentData(0xecaa);
-  static const Property_1Default383 = FluentData(0xecaa);
-  static const Icongrid_eraser = FluentData(0xecab);
-  static const Property_1Default384 = FluentData(0xecab);
-  static const Icongrid_lock = FluentData(0xecac);
-  static const Property_1Default385 = FluentData(0xecac);
-  static const Icongroup = FluentData(0xecad);
-  static const Property_1Default386 = FluentData(0xecad);
-  static const Icongroup1 = FluentData(0xecae);
-  static const Property_1Default_138 = FluentData(0xecae);
-  static const Icongroup2 = FluentData(0xecaf);
-  static const Property_1Default_210 = FluentData(0xecaf);
-  static const Icongroup3 = FluentData(0xecb0);
-  static const Property_1Default_37 = FluentData(0xecb0);
-  static const Icongroup4 = FluentData(0xecb1);
-  static const Property_1Default_41 = FluentData(0xecb1);
-  static const Icongroup5 = FluentData(0xecb2);
-  static const Property_1Default_51 = FluentData(0xecb2);
-  static const Icongroup6 = FluentData(0xecb3);
-  static const Property_1Default_61 = FluentData(0xecb3);
-  static const Icongroup7 = FluentData(0xecb4);
-  static const Property_1Default_71 = FluentData(0xecb4);
-  static const Icongroup8 = FluentData(0xecb5);
-  static const Property_1Default_8 = FluentData(0xecb5);
-  static const Icongroup9 = FluentData(0xecb6);
-  static const Property_1Default_9 = FluentData(0xecb6);
-  static const Icongroup10 = FluentData(0xecb7);
-  static const Property_1Default_10 = FluentData(0xecb7);
-  static const Icongroup11 = FluentData(0xecb8);
-  static const Property_1Default_1110 = FluentData(0xecb8);
-  static const Iconhappyemoji = FluentData(0xecb9);
-  static const Property_1Default387 = FluentData(0xecb9);
-  static const Iconharmony_one = FluentData(0xecba);
-  static const Property_1Default388 = FluentData(0xecba);
-  static const Iconhashtag = FluentData(0xecbb);
-  static const Property_1Default389 = FluentData(0xecbb);
-  static const Iconhashtag1 = FluentData(0xecbc);
-  static const Property_1Default_139 = FluentData(0xecbc);
-  static const Iconhashtag_down = FluentData(0xecbd);
-  static const Property_1Default390 = FluentData(0xecbd);
-  static const Iconhashtag_up = FluentData(0xecbe);
-  static const Property_1Default391 = FluentData(0xecbe);
-  static const Iconheadphone = FluentData(0xecbf);
-  static const Property_1Default392 = FluentData(0xecbf);
-  static const Iconheadphones = FluentData(0xecc0);
-  static const Property_1Default393 = FluentData(0xecc0);
-  static const Iconhealth = FluentData(0xecc1);
-  static const Property_1Default394 = FluentData(0xecc1);
-  static const Iconheart = FluentData(0xecc2);
-  static const Property_1Default395 = FluentData(0xecc2);
-  static const Iconheart_add = FluentData(0xecc3);
-  static const Property_1Default396 = FluentData(0xecc3);
-  static const Iconheart_circle = FluentData(0xecc4);
-  static const Property_1Default397 = FluentData(0xecc4);
-  static const Iconheart_edit = FluentData(0xecc5);
-  static const Property_1Default398 = FluentData(0xecc5);
-  static const Iconheart_remove = FluentData(0xecc6);
-  static const Property_1Default399 = FluentData(0xecc6);
-  static const Iconheart_search = FluentData(0xecc7);
-  static const Property_1Default400 = FluentData(0xecc7);
-  static const Iconheart_slash = FluentData(0xecc8);
-  static const Property_1Default401 = FluentData(0xecc8);
-  static const Iconheart_tick = FluentData(0xecc9);
-  static const Property_1Default402 = FluentData(0xecc9);
-  static const Iconhedera_hashgraph_hbar = FluentData(0xecca);
-  static const Property_1Default403 = FluentData(0xecca);
-  static const Iconhex_hex = FluentData(0xeccb);
-  static const Property_1Default404 = FluentData(0xeccb);
-  static const Iconhierarchy = FluentData(0xeccc);
-  static const Property_1Default405 = FluentData(0xeccc);
-  static const Iconhierarchy_2 = FluentData(0xeccd);
-  static const Property_1Default406 = FluentData(0xeccd);
-  static const Iconhierarchy_3 = FluentData(0xecce);
-  static const Property_1Default407 = FluentData(0xecce);
-  static const Iconhierarchy_square = FluentData(0xeccf);
-  static const Property_1Default408 = FluentData(0xeccf);
-  static const Iconhierarchy_square_2 = FluentData(0xecd0);
-  static const Property_1Default409 = FluentData(0xecd0);
-  static const Iconhierarchy_square_3 = FluentData(0xecd1);
-  static const Property_1Default410 = FluentData(0xecd1);
-  static const Iconhome = FluentData(0xecd2);
-  static const Property_1Default411 = FluentData(0xecd2);
-  static const Iconhome_2 = FluentData(0xecd3);
-  static const Property_1Default412 = FluentData(0xecd3);
-  static const Iconhome_hashtag = FluentData(0xecd4);
-  static const Property_1Default413 = FluentData(0xecd4);
-  static const Iconhome_trend_down = FluentData(0xecd5);
-  static const Property_1Default414 = FluentData(0xecd5);
-  static const Iconhome_trend_up = FluentData(0xecd6);
-  static const Property_1Default415 = FluentData(0xecd6);
-  static const Iconhome_wifi = FluentData(0xecd7);
-  static const Property_1Default416 = FluentData(0xecd7);
-  static const Iconhospital = FluentData(0xecd8);
-  static const Property_1Default417 = FluentData(0xecd8);
-  static const Iconhouse = FluentData(0xecd9);
-  static const Property_1Default418 = FluentData(0xecd9);
-  static const Iconhouse_2 = FluentData(0xecda);
-  static const Property_1Default419 = FluentData(0xecda);
-  static const Iconhtml_3 = FluentData(0xecdb);
-  static const Property_1Default420 = FluentData(0xecdb);
-  static const Iconhtml_5 = FluentData(0xecdc);
-  static const Property_1Default421 = FluentData(0xecdc);
-  static const Iconhuobi_token_ht = FluentData(0xecdd);
-  static const Property_1Default422 = FluentData(0xecdd);
-  static const Iconicon_icx = FluentData(0xecde);
-  static const Property_1Default423 = FluentData(0xecde);
-  static const Iconillustrator = FluentData(0xecdf);
-  static const Property_1Default424 = FluentData(0xecdf);
-  static const Iconimage = FluentData(0xece0);
-  static const Property_1Default425 = FluentData(0xece0);
-  static const Iconimport = FluentData(0xece1);
-  static const Property_1Default426 = FluentData(0xece1);
-  static const Iconimport1 = FluentData(0xece2);
-  static const Property_1Default_140 = FluentData(0xece2);
-  static const Iconimport2 = FluentData(0xece3);
-  static const Property_1Default_211 = FluentData(0xece3);
-  static const Iconinfo_circle = FluentData(0xece4);
-  static const Property_1Default427 = FluentData(0xece4);
-  static const Iconinformation = FluentData(0xece5);
-  static const Property_1Default428 = FluentData(0xece5);
-  static const Iconinstagram = FluentData(0xece6);
-  static const Property_1Default429 = FluentData(0xece6);
-  static const Iconiost_iost = FluentData(0xece7);
-  static const Property_1Default430 = FluentData(0xece7);
-  static const Iconjava_script = FluentData(0xece8);
-  static const Property_1Default431 = FluentData(0xece8);
-  static const Iconjs = FluentData(0xece9);
-  static const Property_1Default432 = FluentData(0xece9);
-  static const Iconjudge = FluentData(0xecea);
-  static const Property_1Default433 = FluentData(0xecea);
-  static const Iconkanban = FluentData(0xeceb);
-  static const Property_1Default434 = FluentData(0xeceb);
-  static const Iconkey = FluentData(0xecec);
-  static const Property_1Default435 = FluentData(0xecec);
-  static const Iconkeyboard = FluentData(0xeced);
-  static const Property_1Default436 = FluentData(0xeced);
-  static const Iconkeyboard_open = FluentData(0xecee);
-  static const Property_1Default437 = FluentData(0xecee);
-  static const Iconkey_square = FluentData(0xecef);
-  static const Property_1Default438 = FluentData(0xecef);
-  static const Iconkyber_network_knc = FluentData(0xecf0);
-  static const Property_1Default439 = FluentData(0xecf0);
-  static const Iconlamp = FluentData(0xecf1);
-  static const Property_1Default440 = FluentData(0xecf1);
-  static const Iconlamp1 = FluentData(0xecf2);
-  static const Property_1Default_141 = FluentData(0xecf2);
-  static const Iconlamp_charge = FluentData(0xecf3);
-  static const Property_1Default441 = FluentData(0xecf3);
-  static const Iconlamp_on = FluentData(0xecf4);
-  static const Property_1Default442 = FluentData(0xecf4);
-  static const Iconlamp_slash = FluentData(0xecf5);
-  static const Property_1Default443 = FluentData(0xecf5);
-  static const Iconlanguage_circle = FluentData(0xecf6);
-  static const Property_1Default444 = FluentData(0xecf6);
-  static const Iconlanguage_square = FluentData(0xecf7);
-  static const Property_1Default445 = FluentData(0xecf7);
-  static const Iconlayer = FluentData(0xecf8);
-  static const Property_1Default446 = FluentData(0xecf8);
-  static const Iconlevel = FluentData(0xecf9);
-  static const Property_1Default447 = FluentData(0xecf9);
-  static const Iconlifebuoy = FluentData(0xecfa);
-  static const Property_1Default448 = FluentData(0xecfa);
-  static const Iconlike = FluentData(0xecfb);
-  static const Property_1Default449 = FluentData(0xecfb);
-  static const Iconlike1 = FluentData(0xecfc);
-  static const Property_1Default_142 = FluentData(0xecfc);
-  static const Iconlike_dislike = FluentData(0xecfd);
-  static const Property_1Default450 = FluentData(0xecfd);
-  static const Iconlike_shapes = FluentData(0xecfe);
-  static const Property_1Default451 = FluentData(0xecfe);
-  static const Iconlike_tag = FluentData(0xecff);
-  static const Property_1Default452 = FluentData(0xecff);
-  static const Iconlink = FluentData(0xed00);
-  static const Property_1Default453 = FluentData(0xed00);
-  static const Iconlink1 = FluentData(0xed01);
-  static const Property_1Default_143 = FluentData(0xed01);
-  static const Iconlink2 = FluentData(0xed02);
-  static const Property_1Default_212 = FluentData(0xed02);
-  static const Iconlink_2 = FluentData(0xed03);
-  static const Property_1Default454 = FluentData(0xed03);
-  static const Iconlink_circle = FluentData(0xed04);
-  static const Property_1Default455 = FluentData(0xed04);
-  static const Iconlink_square = FluentData(0xed05);
-  static const Property_1Default456 = FluentData(0xed05);
-  static const Iconlitecoinltc = FluentData(0xed06);
-  static const Property_1Default457 = FluentData(0xed06);
-  static const Iconlocation = FluentData(0xed07);
-  static const Property_1Default458 = FluentData(0xed07);
-  static const Iconlocation_add = FluentData(0xed08);
-  static const Property_1Default459 = FluentData(0xed08);
-  static const Iconlocation_cross = FluentData(0xed09);
-  static const Property_1Default460 = FluentData(0xed09);
-  static const Iconlocation_minus = FluentData(0xed0a);
-  static const Property_1Default461 = FluentData(0xed0a);
-  static const Iconlocation_slash = FluentData(0xed0b);
-  static const Property_1Default462 = FluentData(0xed0b);
-  static const Iconlocation_tick = FluentData(0xed0c);
-  static const Property_1Default463 = FluentData(0xed0c);
-  static const Iconlock = FluentData(0xed0d);
-  static const Property_1Default464 = FluentData(0xed0d);
-  static const Iconlock1 = FluentData(0xed0e);
-  static const Property_1Default_144 = FluentData(0xed0e);
-  static const Iconlock_circle = FluentData(0xed0f);
-  static const Property_1Default465 = FluentData(0xed0f);
-  static const Iconlock_slash = FluentData(0xed10);
-  static const Property_1Default466 = FluentData(0xed10);
-  static const Iconlogin = FluentData(0xed11);
-  static const Property_1Default467 = FluentData(0xed11);
-  static const Iconlogin1 = FluentData(0xed12);
-  static const Property_1Default_145 = FluentData(0xed12);
-  static const Iconlogout = FluentData(0xed13);
-  static const Property_1Default468 = FluentData(0xed13);
-  static const Iconlogout1 = FluentData(0xed14);
-  static const Property_1Default_146 = FluentData(0xed14);
-  static const Iconlovely = FluentData(0xed15);
-  static const Property_1Default469 = FluentData(0xed15);
-  static const Iconmagicpen = FluentData(0xed16);
-  static const Property_1Default470 = FluentData(0xed16);
-  static const Iconmagic_star = FluentData(0xed17);
-  static const Property_1Default471 = FluentData(0xed17);
-  static const Iconmain_component = FluentData(0xed18);
-  static const Property_1Default472 = FluentData(0xed18);
-  static const Iconmain_component1 = FluentData(0xed19);
-  static const Property_1Default_147 = FluentData(0xed19);
-  static const Iconmaker_mkr = FluentData(0xed1a);
-  static const Property_1Default473 = FluentData(0xed1a);
-  static const Iconman = FluentData(0xed1b);
-  static const Property_1Default474 = FluentData(0xed1b);
-  static const Iconmap = FluentData(0xed1c);
-  static const Property_1Default475 = FluentData(0xed1c);
-  static const Iconmap1 = FluentData(0xed1d);
-  static const Property_1Default_148 = FluentData(0xed1d);
-  static const Iconmask = FluentData(0xed1e);
-  static const Property_1Default476 = FluentData(0xed1e);
-  static const Iconmask1 = FluentData(0xed1f);
-  static const Property_1Default_149 = FluentData(0xed1f);
-  static const Iconmask2 = FluentData(0xed20);
-  static const Property_1Default_213 = FluentData(0xed20);
-  static const Iconmask3 = FluentData(0xed21);
-  static const Property_1Default_38 = FluentData(0xed21);
-  static const Iconmath = FluentData(0xed22);
-  static const Property_1Default477 = FluentData(0xed22);
-  static const Iconmaximize = FluentData(0xed23);
-  static const Property_1Default478 = FluentData(0xed23);
-  static const Iconmaximize1 = FluentData(0xed24);
-  static const Property_1Default_150 = FluentData(0xed24);
-  static const Iconmaximize2 = FluentData(0xed25);
-  static const Property_1Default_214 = FluentData(0xed25);
-  static const Iconmaximize_2 = FluentData(0xed26);
-  static const Property_1Default479 = FluentData(0xed26);
-  static const Iconmaximize_3 = FluentData(0xed27);
-  static const Property_1Default480 = FluentData(0xed27);
-  static const Iconmaximize_4 = FluentData(0xed28);
-  static const Property_1Default481 = FluentData(0xed28);
-  static const Iconmaximize_circle = FluentData(0xed29);
-  static const Property_1Default482 = FluentData(0xed29);
-  static const Iconmedal = FluentData(0xed2a);
-  static const Property_1Default483 = FluentData(0xed2a);
-  static const Iconmedal_star = FluentData(0xed2b);
-  static const Property_1Default484 = FluentData(0xed2b);
-  static const Iconmenu = FluentData(0xed2c);
-  static const Property_1Default485 = FluentData(0xed2c);
-  static const Iconmenu1 = FluentData(0xed2d);
-  static const Property_1Default_151 = FluentData(0xed2d);
-  static const Iconmenu_board = FluentData(0xed2e);
-  static const Property_1Default486 = FluentData(0xed2e);
-  static const Iconmessage = FluentData(0xed2f);
-  static const Property_1Default487 = FluentData(0xed2f);
-  static const Iconmessage_2 = FluentData(0xed30);
-  static const Property_1Default488 = FluentData(0xed30);
-  static const Iconmessage_add = FluentData(0xed31);
-  static const Property_1Default489 = FluentData(0xed31);
-  static const Iconmessage_add1 = FluentData(0xed32);
-  static const Property_1Default_152 = FluentData(0xed32);
-  static const Iconmessage_circle = FluentData(0xed33);
-  static const Property_1Default490 = FluentData(0xed33);
-  static const Iconmessage_edit = FluentData(0xed34);
-  static const Property_1Default491 = FluentData(0xed34);
-  static const Iconmessage_favorite = FluentData(0xed35);
-  static const Property_1Default492 = FluentData(0xed35);
-  static const Iconmessage_minus = FluentData(0xed36);
-  static const Property_1Default493 = FluentData(0xed36);
-  static const Iconmessage_notif = FluentData(0xed37);
-  static const Property_1Default494 = FluentData(0xed37);
-  static const Iconmessage_programming = FluentData(0xed38);
-  static const Property_1Default495 = FluentData(0xed38);
-  static const Iconmessage_question = FluentData(0xed39);
-  static const Property_1Default496 = FluentData(0xed39);
-  static const Iconmessage_remove = FluentData(0xed3a);
-  static const Property_1Default497 = FluentData(0xed3a);
-  static const Iconmessages = FluentData(0xed3b);
-  static const Property_1Default498 = FluentData(0xed3b);
-  static const Iconmessages1 = FluentData(0xed3c);
-  static const Property_1Default_153 = FluentData(0xed3c);
-  static const Iconmessages_2 = FluentData(0xed3d);
-  static const Property_1Default499 = FluentData(0xed3d);
-  static const Iconmessages_3 = FluentData(0xed3e);
-  static const Property_1Default500 = FluentData(0xed3e);
-  static const Iconmessage_search = FluentData(0xed3f);
-  static const Property_1Default501 = FluentData(0xed3f);
-  static const Iconmessage_square = FluentData(0xed40);
-  static const Property_1Default502 = FluentData(0xed40);
-  static const Iconmessage_text = FluentData(0xed41);
-  static const Property_1Default503 = FluentData(0xed41);
-  static const Iconmessage_text1 = FluentData(0xed42);
-  static const Property_1Default_154 = FluentData(0xed42);
-  static const Iconmessage_tick = FluentData(0xed43);
-  static const Property_1Default504 = FluentData(0xed43);
-  static const Iconmessage_time = FluentData(0xed44);
-  static const Property_1Default505 = FluentData(0xed44);
-  static const Iconmessenger = FluentData(0xed45);
-  static const Property_1Default506 = FluentData(0xed45);
-  static const Iconmicrophone = FluentData(0xed46);
-  static const Property_1Default507 = FluentData(0xed46);
-  static const Iconmicrophone_2 = FluentData(0xed47);
-  static const Property_1Default508 = FluentData(0xed47);
-  static const Iconmicrophone_slash = FluentData(0xed48);
-  static const Property_1Default509 = FluentData(0xed48);
-  static const Iconmicrophone_slash1 = FluentData(0xed49);
-  static const Property_1Default_155 = FluentData(0xed49);
-  static const Iconmicroscope = FluentData(0xed4a);
-  static const Property_1Default510 = FluentData(0xed4a);
-  static const Iconmilk = FluentData(0xed4b);
-  static const Property_1Default511 = FluentData(0xed4b);
-  static const Iconmini_music_sqaure = FluentData(0xed4c);
-  static const Property_1Default512 = FluentData(0xed4c);
-  static const Iconminus = FluentData(0xed4d);
-  static const Property_1Default513 = FluentData(0xed4d);
-  static const Iconminus_cirlce = FluentData(0xed4e);
-  static const Property_1Default514 = FluentData(0xed4e);
-  static const Iconminus_square = FluentData(0xed4f);
-  static const Property_1Default515 = FluentData(0xed4f);
-  static const Iconmirror = FluentData(0xed50);
-  static const Property_1Default516 = FluentData(0xed50);
-  static const Iconmirroring_screen = FluentData(0xed51);
-  static const Property_1Default517 = FluentData(0xed51);
-  static const Iconmobile = FluentData(0xed52);
-  static const Property_1Default518 = FluentData(0xed52);
-  static const Iconmobile_programming = FluentData(0xed53);
-  static const Property_1Default519 = FluentData(0xed53);
-  static const Iconmonero_xmr = FluentData(0xed54);
-  static const Property_1Default520 = FluentData(0xed54);
-  static const Iconmoney = FluentData(0xed55);
-  static const Property_1Default521 = FluentData(0xed55);
-  static const Iconmoney_2 = FluentData(0xed56);
-  static const Property_1Default522 = FluentData(0xed56);
-  static const Iconmoney_3 = FluentData(0xed57);
-  static const Property_1Default523 = FluentData(0xed57);
-  static const Iconmoney_4 = FluentData(0xed58);
-  static const Property_1Default524 = FluentData(0xed58);
-  static const Iconmoney_add = FluentData(0xed59);
-  static const Property_1Default525 = FluentData(0xed59);
-  static const Iconmoney_change = FluentData(0xed5a);
-  static const Property_1Default526 = FluentData(0xed5a);
-  static const Iconmoney_forbidden = FluentData(0xed5b);
-  static const Property_1Default527 = FluentData(0xed5b);
-  static const Iconmoney_recive = FluentData(0xed5c);
-  static const Property_1Default528 = FluentData(0xed5c);
-  static const Iconmoney_remove = FluentData(0xed5d);
-  static const Property_1Default529 = FluentData(0xed5d);
-  static const Iconmoneys = FluentData(0xed5e);
-  static const Property_1Default530 = FluentData(0xed5e);
-  static const Iconmoney_send = FluentData(0xed5f);
-  static const Property_1Default531 = FluentData(0xed5f);
-  static const Iconmoney_tick = FluentData(0xed60);
-  static const Property_1Default532 = FluentData(0xed60);
-  static const Iconmoney_time = FluentData(0xed61);
-  static const Property_1Default533 = FluentData(0xed61);
-  static const Iconmonitor = FluentData(0xed62);
-  static const Property_1Default534 = FluentData(0xed62);
-  static const Iconmonitor_mobbile = FluentData(0xed63);
-  static const Property_1Default535 = FluentData(0xed63);
-  static const Iconmonitor_recorder = FluentData(0xed64);
-  static const Property_1Default536 = FluentData(0xed64);
-  static const Iconmoon = FluentData(0xed65);
-  static const Property_1Default537 = FluentData(0xed65);
-  static const Iconmore = FluentData(0xed66);
-  static const Property_1Default538 = FluentData(0xed66);
-  static const Iconmore_2 = FluentData(0xed67);
-  static const Property_1Default539 = FluentData(0xed67);
-  static const Iconmore_circle = FluentData(0xed68);
-  static const Property_1Default540 = FluentData(0xed68);
-  static const Iconmore_square = FluentData(0xed69);
-  static const Property_1Default541 = FluentData(0xed69);
-  static const Iconmouse = FluentData(0xed6a);
-  static const Property_1Default542 = FluentData(0xed6a);
-  static const Iconmouse1 = FluentData(0xed6b);
-  static const Property_1Default_156 = FluentData(0xed6b);
-  static const Iconmouse_circle = FluentData(0xed6c);
-  static const Property_1Default543 = FluentData(0xed6c);
-  static const Iconmouse_square = FluentData(0xed6d);
-  static const Property_1Default544 = FluentData(0xed6d);
-  static const Iconmusic = FluentData(0xed6e);
-  static const Property_1Default545 = FluentData(0xed6e);
-  static const Iconmusic_circle = FluentData(0xed6f);
-  static const Property_1Default546 = FluentData(0xed6f);
-  static const Iconmusic_dashboard = FluentData(0xed70);
-  static const Property_1Default547 = FluentData(0xed70);
-  static const Iconmusic_filter = FluentData(0xed71);
-  static const Property_1Default548 = FluentData(0xed71);
-  static const Iconmusic_library_2 = FluentData(0xed72);
-  static const Property_1Default549 = FluentData(0xed72);
-  static const Iconmusicnote = FluentData(0xed73);
-  static const Property_1Default550 = FluentData(0xed73);
-  static const Iconmusic_play = FluentData(0xed74);
-  static const Property_1Default551 = FluentData(0xed74);
-  static const Iconmusic_playlist = FluentData(0xed75);
-  static const Property_1Default552 = FluentData(0xed75);
-  static const Iconmusic_square = FluentData(0xed76);
-  static const Property_1Default553 = FluentData(0xed76);
-  static const Iconmusic_square_add = FluentData(0xed77);
-  static const Property_1Default554 = FluentData(0xed77);
-  static const Iconmusic_square_remove = FluentData(0xed78);
-  static const Property_1Default555 = FluentData(0xed78);
-  static const Iconmusic_square_search = FluentData(0xed79);
-  static const Property_1Default556 = FluentData(0xed79);
-  static const Iconnebulas_nas = FluentData(0xed7a);
-  static const Property_1Default557 = FluentData(0xed7a);
-  static const Iconnem_xem = FluentData(0xed7b);
-  static const Property_1Default558 = FluentData(0xed7b);
-  static const Iconnexo_nexo = FluentData(0xed7c);
-  static const Property_1Default559 = FluentData(0xed7c);
-  static const Iconnext = FluentData(0xed7d);
-  static const Property_1Default560 = FluentData(0xed7d);
-  static const Iconnote = FluentData(0xed7e);
-  static const Property_1Default561 = FluentData(0xed7e);
-  static const Iconnote1 = FluentData(0xed7f);
-  static const Property_1Default_157 = FluentData(0xed7f);
-  static const Iconnote2 = FluentData(0xed80);
-  static const Property_1Default_215 = FluentData(0xed80);
-  static const Iconnote_2 = FluentData(0xed81);
-  static const Property_1Default562 = FluentData(0xed81);
-  static const Iconnote_add = FluentData(0xed82);
-  static const Property_1Default563 = FluentData(0xed82);
-  static const Iconnote_favorite = FluentData(0xed83);
-  static const Property_1Default564 = FluentData(0xed83);
-  static const Iconnote_remove = FluentData(0xed84);
-  static const Property_1Default565 = FluentData(0xed84);
-  static const Iconnote_square = FluentData(0xed85);
-  static const Property_1Default566 = FluentData(0xed85);
-  static const Iconnote_text = FluentData(0xed86);
-  static const Property_1Default567 = FluentData(0xed86);
-  static const Iconnotification = FluentData(0xed87);
-  static const Property_1Default568 = FluentData(0xed87);
-  static const Iconnotification1 = FluentData(0xed88);
-  static const Property_1Default_158 = FluentData(0xed88);
-  static const Iconnotification_bing = FluentData(0xed89);
-  static const Property_1Default569 = FluentData(0xed89);
-  static const Iconnotification_circle = FluentData(0xed8a);
-  static const Property_1Default570 = FluentData(0xed8a);
-  static const Iconnotification_favorite = FluentData(0xed8b);
-  static const Property_1Default571 = FluentData(0xed8b);
-  static const Iconnotification_status = FluentData(0xed8c);
-  static const Property_1Default572 = FluentData(0xed8c);
-  static const Iconocean_protocol_ocean = FluentData(0xed8d);
-  static const Property_1Default573 = FluentData(0xed8d);
-  static const Iconokb_okb = FluentData(0xed8e);
-  static const Property_1Default574 = FluentData(0xed8e);
-  static const Iconomega_circle = FluentData(0xed8f);
-  static const Property_1Default575 = FluentData(0xed8f);
-  static const Iconomega_circle1 = FluentData(0xed90);
-  static const Property_1Default_159 = FluentData(0xed90);
-  static const Iconomega_square = FluentData(0xed91);
-  static const Property_1Default576 = FluentData(0xed91);
-  static const Iconomega_square1 = FluentData(0xed92);
-  static const Property_1Default_160 = FluentData(0xed92);
-  static const Iconontology_ont = FluentData(0xed93);
-  static const Property_1Default577 = FluentData(0xed93);
-  static const Iconpaintbucket = FluentData(0xed94);
-  static const Property_1Default578 = FluentData(0xed94);
-  static const Iconpaperclip = FluentData(0xed95);
-  static const Property_1Default579 = FluentData(0xed95);
-  static const Iconpaperclip_2 = FluentData(0xed96);
-  static const Property_1Default580 = FluentData(0xed96);
-  static const Iconpassword_check = FluentData(0xed97);
-  static const Property_1Default581 = FluentData(0xed97);
-  static const Iconpath = FluentData(0xed98);
-  static const Property_1Default582 = FluentData(0xed98);
-  static const Iconpath_2 = FluentData(0xed99);
-  static const Property_1Default583 = FluentData(0xed99);
-  static const Iconpath_square = FluentData(0xed9a);
-  static const Property_1Default584 = FluentData(0xed9a);
-  static const Iconpause = FluentData(0xed9b);
-  static const Property_1Default585 = FluentData(0xed9b);
-  static const Iconpause_circle = FluentData(0xed9c);
-  static const Property_1Default586 = FluentData(0xed9c);
-  static const Iconpaypal = FluentData(0xed9d);
-  static const Property_1Default587 = FluentData(0xed9d);
-  static const Iconpen_add = FluentData(0xed9e);
-  static const Property_1Default588 = FluentData(0xed9e);
-  static const Iconpen_add1 = FluentData(0xed9f);
-  static const Property_1Default_161 = FluentData(0xed9f);
-  static const Iconpen_close = FluentData(0xeda0);
-  static const Property_1Default589 = FluentData(0xeda0);
-  static const Iconpen_close1 = FluentData(0xeda1);
-  static const Property_1Default_162 = FluentData(0xeda1);
-  static const Iconpen_remove = FluentData(0xeda2);
-  static const Property_1Default590 = FluentData(0xeda2);
-  static const Iconpen_remove1 = FluentData(0xeda3);
-  static const Property_1Default_163 = FluentData(0xeda3);
-  static const Iconpen_tool = FluentData(0xeda4);
-  static const Property_1Default591 = FluentData(0xeda4);
-  static const Iconpen_tool1 = FluentData(0xeda5);
-  static const Property_1Default_164 = FluentData(0xeda5);
-  static const Iconpen_tool_2 = FluentData(0xeda6);
-  static const Property_1Default592 = FluentData(0xeda6);
-  static const Iconpen_tool_21 = FluentData(0xeda7);
-  static const Property_1Default_165 = FluentData(0xeda7);
-  static const Iconpeople = FluentData(0xeda8);
-  static const Property_1Default593 = FluentData(0xeda8);
-  static const Iconpercentage_square = FluentData(0xeda9);
-  static const Property_1Default594 = FluentData(0xeda9);
-  static const Iconpersonalcard = FluentData(0xedaa);
-  static const Property_1Default595 = FluentData(0xedaa);
-  static const Iconpet = FluentData(0xedab);
-  static const Property_1Default596 = FluentData(0xedab);
-  static const Iconpharagraphspacing = FluentData(0xedac);
-  static const Property_1Default597 = FluentData(0xedac);
-  static const Iconphotoshop = FluentData(0xedad);
-  static const Property_1Default598 = FluentData(0xedad);
-  static const Iconpicture_frame = FluentData(0xedae);
-  static const Property_1Default599 = FluentData(0xedae);
-  static const Iconplay = FluentData(0xedaf);
-  static const Property_1Default600 = FluentData(0xedaf);
-  static const Iconplay_add = FluentData(0xedb0);
-  static const Property_1Default601 = FluentData(0xedb0);
-  static const Iconplay_circle = FluentData(0xedb1);
-  static const Property_1Default602 = FluentData(0xedb1);
-  static const Iconplay_cricle = FluentData(0xedb2);
-  static const Property_1Default603 = FluentData(0xedb2);
-  static const Iconplay_remove = FluentData(0xedb3);
-  static const Property_1Default604 = FluentData(0xedb3);
-  static const Iconpolkadot_dot = FluentData(0xedb4);
-  static const Property_1Default605 = FluentData(0xedb4);
-  static const Iconpolygon_matic = FluentData(0xedb5);
-  static const Property_1Default606 = FluentData(0xedb5);
-  static const Iconpolyswarm_nct = FluentData(0xedb6);
-  static const Property_1Default607 = FluentData(0xedb6);
-  static const Iconpresention_chart = FluentData(0xedb7);
-  static const Property_1Default608 = FluentData(0xedb7);
-  static const Iconprevious = FluentData(0xedb8);
-  static const Property_1Default609 = FluentData(0xedb8);
-  static const Iconprinter = FluentData(0xedb9);
-  static const Property_1Default610 = FluentData(0xedb9);
-  static const Iconprinter_slash = FluentData(0xedba);
-  static const Property_1Default611 = FluentData(0xedba);
-  static const Iconprofile = FluentData(0xedbb);
-  static const Property_1Default612 = FluentData(0xedbb);
-  static const Iconprofile_2user = FluentData(0xedbc);
-  static const Property_1Default613 = FluentData(0xedbc);
-  static const Iconprofile_add = FluentData(0xedbd);
-  static const Property_1Default614 = FluentData(0xedbd);
-  static const Iconprofile_circle = FluentData(0xedbe);
-  static const Property_1Default615 = FluentData(0xedbe);
-  static const Iconprofile_delete = FluentData(0xedbf);
-  static const Property_1Default616 = FluentData(0xedbf);
-  static const Iconprofile_remove = FluentData(0xedc0);
-  static const Property_1Default617 = FluentData(0xedc0);
-  static const Iconprofile_tick = FluentData(0xedc1);
-  static const Property_1Default618 = FluentData(0xedc1);
-  static const Iconprogramming_arrow = FluentData(0xedc2);
-  static const Property_1Default619 = FluentData(0xedc2);
-  static const Iconprogramming_arrows = FluentData(0xedc3);
-  static const Property_1Default620 = FluentData(0xedc3);
-  static const Iconpython = FluentData(0xedc4);
-  static const Property_1Default621 = FluentData(0xedc4);
-  static const Iconquant_qnt = FluentData(0xedc5);
-  static const Property_1Default622 = FluentData(0xedc5);
-  static const Iconquote_down = FluentData(0xedc6);
-  static const Property_1Default623 = FluentData(0xedc6);
-  static const Iconquote_down_circle = FluentData(0xedc7);
-  static const Property_1Default624 = FluentData(0xedc7);
-  static const Iconquote_down_square = FluentData(0xedc8);
-  static const Property_1Default625 = FluentData(0xedc8);
-  static const Iconquote_up = FluentData(0xedc9);
-  static const Property_1Default626 = FluentData(0xedc9);
-  static const Iconquote_up_circle = FluentData(0xedca);
-  static const Property_1Default627 = FluentData(0xedca);
-  static const Iconquote_up_square = FluentData(0xedcb);
-  static const Property_1Default628 = FluentData(0xedcb);
-  static const Iconradar = FluentData(0xedcc);
-  static const Property_1Default629 = FluentData(0xedcc);
-  static const Iconradar1 = FluentData(0xedcd);
-  static const Property_1Default_166 = FluentData(0xedcd);
-  static const Iconradar_2 = FluentData(0xedce);
-  static const Property_1Default630 = FluentData(0xedce);
-  static const Iconradio = FluentData(0xedcf);
-  static const Property_1Default631 = FluentData(0xedcf);
-  static const Iconram = FluentData(0xedd0);
-  static const Property_1Default632 = FluentData(0xedd0);
-  static const Iconram_2 = FluentData(0xedd1);
-  static const Property_1Default633 = FluentData(0xedd1);
-  static const Iconranking = FluentData(0xedd2);
-  static const Property_1Default634 = FluentData(0xedd2);
-  static const Iconranking1 = FluentData(0xedd3);
-  static const Property_1Default_167 = FluentData(0xedd3);
-  static const Iconreceipt = FluentData(0xedd4);
-  static const Property_1Default635 = FluentData(0xedd4);
-  static const Iconreceipt1 = FluentData(0xedd5);
-  static const Property_1Default_168 = FluentData(0xedd5);
-  static const Iconreceipt_2 = FluentData(0xedd6);
-  static const Property_1Default636 = FluentData(0xedd6);
-  static const Iconreceipt_21 = FluentData(0xedd7);
-  static const Property_1Default_169 = FluentData(0xedd7);
-  static const Iconreceipt_add = FluentData(0xedd8);
-  static const Property_1Default637 = FluentData(0xedd8);
-  static const Iconreceipt_discount = FluentData(0xedd9);
-  static const Property_1Default638 = FluentData(0xedd9);
-  static const Iconreceipt_disscount = FluentData(0xedda);
-  static const Property_1Default639 = FluentData(0xedda);
-  static const Iconreceipt_edit = FluentData(0xeddb);
-  static const Property_1Default640 = FluentData(0xeddb);
-  static const Iconreceipt_item = FluentData(0xeddc);
-  static const Property_1Default641 = FluentData(0xeddc);
-  static const Iconreceipt_minus = FluentData(0xeddd);
-  static const Property_1Default642 = FluentData(0xeddd);
-  static const Iconreceipt_search = FluentData(0xedde);
-  static const Property_1Default643 = FluentData(0xedde);
-  static const Iconreceipt_square = FluentData(0xeddf);
-  static const Property_1Default644 = FluentData(0xeddf);
-  static const Iconreceipt_text = FluentData(0xede0);
-  static const Property_1Default645 = FluentData(0xede0);
-  static const Iconreceived = FluentData(0xede1);
-  static const Property_1Default646 = FluentData(0xede1);
-  static const Iconreceive_square = FluentData(0xede2);
-  static const Property_1Default647 = FluentData(0xede2);
-  static const Iconreceive_square_2 = FluentData(0xede3);
-  static const Property_1Default648 = FluentData(0xede3);
-  static const Iconrecord = FluentData(0xede4);
-  static const Property_1Default649 = FluentData(0xede4);
-  static const Iconrecord_circle = FluentData(0xede5);
-  static const Property_1Default650 = FluentData(0xede5);
-  static const Iconrecovery_convert = FluentData(0xede6);
-  static const Property_1Default651 = FluentData(0xede6);
-  static const Iconredo = FluentData(0xede7);
-  static const Property_1Default652 = FluentData(0xede7);
-  static const Iconrefresh = FluentData(0xede8);
-  static const Property_1Default653 = FluentData(0xede8);
-  static const Iconrefresh_2 = FluentData(0xede9);
-  static const Property_1Default654 = FluentData(0xede9);
-  static const Iconrefresh_circle = FluentData(0xedea);
-  static const Property_1Default655 = FluentData(0xedea);
-  static const Iconrefresh_left_square = FluentData(0xedeb);
-  static const Property_1Default656 = FluentData(0xedeb);
-  static const Iconrefresh_right_square = FluentData(0xedec);
-  static const Property_1Default657 = FluentData(0xedec);
-  static const Iconrefresh_square_2 = FluentData(0xeded);
-  static const Property_1Default658 = FluentData(0xeded);
-  static const Iconrepeat = FluentData(0xedee);
-  static const Property_1Default659 = FluentData(0xedee);
-  static const Iconrepeat_circle = FluentData(0xedef);
-  static const Property_1Default660 = FluentData(0xedef);
-  static const Iconrepeate_music = FluentData(0xedf0);
-  static const Property_1Default661 = FluentData(0xedf0);
-  static const Iconrepeate_one = FluentData(0xedf1);
-  static const Property_1Default662 = FluentData(0xedf1);
-  static const Iconreserve = FluentData(0xedf2);
-  static const Property_1Default663 = FluentData(0xedf2);
-  static const Iconrotate_left = FluentData(0xedf3);
-  static const Property_1Default664 = FluentData(0xedf3);
-  static const Iconrotate_left1 = FluentData(0xedf4);
-  static const Property_1Default_170 = FluentData(0xedf4);
-  static const Iconrotate_right = FluentData(0xedf5);
-  static const Property_1Default665 = FluentData(0xedf5);
-  static const Iconrotate_right1 = FluentData(0xedf6);
-  static const Property_1Default_171 = FluentData(0xedf6);
-  static const Iconroute_square = FluentData(0xedf7);
-  static const Property_1Default666 = FluentData(0xedf7);
-  static const Iconrouting = FluentData(0xedf8);
-  static const Property_1Default667 = FluentData(0xedf8);
-  static const Iconrouting_2 = FluentData(0xedf9);
-  static const Property_1Default668 = FluentData(0xedf9);
-  static const Iconrow_horizontal = FluentData(0xedfa);
-  static const Property_1Default669 = FluentData(0xedfa);
-  static const Iconrow_vertical = FluentData(0xedfb);
-  static const Property_1Default670 = FluentData(0xedfb);
-  static const Iconrulerpen = FluentData(0xedfc);
-  static const Property_1Default671 = FluentData(0xedfc);
-  static const Iconruler = FluentData(0xedfd);
-  static const Property_1Default672 = FluentData(0xedfd);
-  static const Iconsafe_home = FluentData(0xedfe);
-  static const Property_1Default673 = FluentData(0xedfe);
-  static const Iconsagittarius = FluentData(0xedff);
-  static const Property_1Default674 = FluentData(0xedff);
-  static const Iconsave_2 = FluentData(0xee00);
-  static const Property_1Default675 = FluentData(0xee00);
-  static const Iconsave_add = FluentData(0xee01);
-  static const Property_1Default676 = FluentData(0xee01);
-  static const Iconsave_minus = FluentData(0xee02);
-  static const Property_1Default677 = FluentData(0xee02);
-  static const Iconsave_remove = FluentData(0xee03);
-  static const Property_1Default678 = FluentData(0xee03);
-  static const Iconscan = FluentData(0xee04);
-  static const Property_1Default679 = FluentData(0xee04);
-  static const Iconscan_barcode = FluentData(0xee05);
-  static const Property_1Default680 = FluentData(0xee05);
-  static const Iconscanner = FluentData(0xee06);
-  static const Property_1Default681 = FluentData(0xee06);
-  static const Iconscanning = FluentData(0xee07);
-  static const Property_1Default682 = FluentData(0xee07);
-  static const Iconscissor = FluentData(0xee08);
-  static const Property_1Default683 = FluentData(0xee08);
-  static const Iconscissor1 = FluentData(0xee09);
-  static const Property_1Default_172 = FluentData(0xee09);
-  static const Iconscissor2 = FluentData(0xee0a);
-  static const Property_1Default_216 = FluentData(0xee0a);
-  static const Iconscreenmirroring = FluentData(0xee0b);
-  static const Property_1Default684 = FluentData(0xee0b);
-  static const Iconscroll = FluentData(0xee0c);
-  static const Property_1Default685 = FluentData(0xee0c);
-  static const Iconsearch_favorite = FluentData(0xee0d);
-  static const Property_1Default686 = FluentData(0xee0d);
-  static const Iconsearch_favorite1 = FluentData(0xee0e);
-  static const Property_1Default_173 = FluentData(0xee0e);
-  static const Iconsearch_normal = FluentData(0xee0f);
-  static const Property_1Default687 = FluentData(0xee0f);
-  static const Iconsearch_normal1 = FluentData(0xee10);
-  static const Property_1Default_174 = FluentData(0xee10);
-  static const Iconsearch_status = FluentData(0xee11);
-  static const Property_1Default688 = FluentData(0xee11);
-  static const Iconsearch_status1 = FluentData(0xee12);
-  static const Property_1Default_175 = FluentData(0xee12);
-  static const Iconsearch_zoom_in = FluentData(0xee13);
-  static const Property_1Default689 = FluentData(0xee13);
-  static const Iconsearch_zoom_in1 = FluentData(0xee14);
-  static const Property_1Default_176 = FluentData(0xee14);
-  static const Iconsearch_zoom_out = FluentData(0xee15);
-  static const Property_1Default690 = FluentData(0xee15);
-  static const Iconsearch_zoom_out1 = FluentData(0xee16);
-  static const Property_1Default_177 = FluentData(0xee16);
-  static const Iconsecurity = FluentData(0xee17);
-  static const Property_1Default691 = FluentData(0xee17);
-  static const Iconsecurity_card = FluentData(0xee18);
-  static const Property_1Default692 = FluentData(0xee18);
-  static const Iconsecurity_safe = FluentData(0xee19);
-  static const Property_1Default693 = FluentData(0xee19);
-  static const Iconsecurity_time = FluentData(0xee1a);
-  static const Property_1Default694 = FluentData(0xee1a);
-  static const Iconsecurity_user = FluentData(0xee1b);
-  static const Property_1Default695 = FluentData(0xee1b);
-  static const Iconsend = FluentData(0xee1c);
-  static const Property_1Default696 = FluentData(0xee1c);
-  static const Iconsend1 = FluentData(0xee1d);
-  static const Property_1Default_178 = FluentData(0xee1d);
-  static const Iconsend_2 = FluentData(0xee1e);
-  static const Property_1Default697 = FluentData(0xee1e);
-  static const Iconsend_sqaure_2 = FluentData(0xee1f);
-  static const Property_1Default698 = FluentData(0xee1f);
-  static const Iconsend_square = FluentData(0xee20);
-  static const Property_1Default699 = FluentData(0xee20);
-  static const Iconsetting = FluentData(0xee21);
-  static const Property_1Default700 = FluentData(0xee21);
-  static const Iconsetting_2 = FluentData(0xee22);
-  static const Property_1Default701 = FluentData(0xee22);
-  static const Iconsetting_3 = FluentData(0xee23);
-  static const Property_1Default702 = FluentData(0xee23);
-  static const Iconsetting_4 = FluentData(0xee24);
-  static const Property_1Default703 = FluentData(0xee24);
-  static const Iconsetting_5 = FluentData(0xee25);
-  static const Property_1Default704 = FluentData(0xee25);
-  static const Iconsettings = FluentData(0xee26);
-  static const Property_1Default705 = FluentData(0xee26);
-  static const Iconshapes = FluentData(0xee27);
-  static const Property_1Default706 = FluentData(0xee27);
-  static const Iconshapes1 = FluentData(0xee28);
-  static const Property_1Default_179 = FluentData(0xee28);
-  static const Iconshapes2 = FluentData(0xee29);
-  static const Property_1Default_217 = FluentData(0xee29);
-  static const Iconshare = FluentData(0xee2a);
-  static const Property_1Default707 = FluentData(0xee2a);
-  static const Iconshield = FluentData(0xee2b);
-  static const Property_1Default708 = FluentData(0xee2b);
-  static const Iconshield_cross = FluentData(0xee2c);
-  static const Property_1Default709 = FluentData(0xee2c);
-  static const Iconshield_search = FluentData(0xee2d);
-  static const Property_1Default710 = FluentData(0xee2d);
-  static const Iconshield_security = FluentData(0xee2e);
-  static const Property_1Default711 = FluentData(0xee2e);
-  static const Iconshield_slash = FluentData(0xee2f);
-  static const Property_1Default712 = FluentData(0xee2f);
-  static const Iconshield_tick = FluentData(0xee30);
-  static const Property_1Default713 = FluentData(0xee30);
-  static const Iconship = FluentData(0xee31);
-  static const Property_1Default714 = FluentData(0xee31);
-  static const Iconshop = FluentData(0xee32);
-  static const Property_1Default715 = FluentData(0xee32);
-  static const Iconshop_add = FluentData(0xee33);
-  static const Property_1Default716 = FluentData(0xee33);
-  static const Iconshopping_bag = FluentData(0xee34);
-  static const Property_1Default717 = FluentData(0xee34);
-  static const Iconshopping_cart = FluentData(0xee35);
-  static const Property_1Default718 = FluentData(0xee35);
-  static const Iconshop_remove = FluentData(0xee36);
-  static const Property_1Default719 = FluentData(0xee36);
-  static const Iconsiacoin_sc = FluentData(0xee37);
-  static const Property_1Default720 = FluentData(0xee37);
-  static const Iconsidebar_bottom = FluentData(0xee38);
-  static const Property_1Default721 = FluentData(0xee38);
-  static const Iconsidebar_left = FluentData(0xee39);
-  static const Property_1Default722 = FluentData(0xee39);
-  static const Iconsidebar_right = FluentData(0xee3a);
-  static const Property_1Default723 = FluentData(0xee3a);
-  static const Iconsidebar_top = FluentData(0xee3b);
-  static const Property_1Default724 = FluentData(0xee3b);
-  static const Iconsignpost = FluentData(0xee3c);
-  static const Property_1Default725 = FluentData(0xee3c);
-  static const Iconsimcard = FluentData(0xee3d);
-  static const Property_1Default726 = FluentData(0xee3d);
-  static const Iconsimcard1 = FluentData(0xee3e);
-  static const Property_1Default_180 = FluentData(0xee3e);
-  static const Iconsimcard_2 = FluentData(0xee3f);
-  static const Property_1Default727 = FluentData(0xee3f);
-  static const Iconsize = FluentData(0xee40);
-  static const Property_1Default728 = FluentData(0xee40);
-  static const Iconslack = FluentData(0xee41);
-  static const Property_1Default729 = FluentData(0xee41);
-  static const Iconslash = FluentData(0xee42);
-  static const Property_1Default730 = FluentData(0xee42);
-  static const Iconslider = FluentData(0xee43);
-  static const Property_1Default731 = FluentData(0xee43);
-  static const Iconslider_horizontal = FluentData(0xee44);
-  static const Property_1Default732 = FluentData(0xee44);
-  static const Iconslider_horizontal1 = FluentData(0xee45);
-  static const Property_1Default_181 = FluentData(0xee45);
-  static const Iconslider_vertical = FluentData(0xee46);
-  static const Property_1Default733 = FluentData(0xee46);
-  static const Iconslider_vertical1 = FluentData(0xee47);
-  static const Property_1Default_182 = FluentData(0xee47);
-  static const Iconsmallcaps = FluentData(0xee48);
-  static const Property_1Default734 = FluentData(0xee48);
-  static const Iconsmart_car = FluentData(0xee49);
-  static const Property_1Default735 = FluentData(0xee49);
-  static const Iconsmart_home = FluentData(0xee4a);
-  static const Property_1Default736 = FluentData(0xee4a);
-  static const Iconsmileys = FluentData(0xee4b);
-  static const Property_1Default737 = FluentData(0xee4b);
-  static const Iconsms = FluentData(0xee4c);
-  static const Property_1Default738 = FluentData(0xee4c);
-  static const Iconsms_edit = FluentData(0xee4d);
-  static const Property_1Default739 = FluentData(0xee4d);
-  static const Iconsms_notification = FluentData(0xee4e);
-  static const Property_1Default740 = FluentData(0xee4e);
-  static const Iconsms_search = FluentData(0xee4f);
-  static const Property_1Default741 = FluentData(0xee4f);
-  static const Iconsms_star = FluentData(0xee50);
-  static const Property_1Default742 = FluentData(0xee50);
-  static const Iconsms_tracking = FluentData(0xee51);
-  static const Property_1Default743 = FluentData(0xee51);
-  static const Iconsnapchat = FluentData(0xee52);
-  static const Property_1Default744 = FluentData(0xee52);
-  static const Iconsolana_sol = FluentData(0xee53);
-  static const Property_1Default745 = FluentData(0xee53);
-  static const Iconsort = FluentData(0xee54);
-  static const Property_1Default746 = FluentData(0xee54);
-  static const Iconsound = FluentData(0xee55);
-  static const Property_1Default747 = FluentData(0xee55);
-  static const Iconspeaker = FluentData(0xee56);
-  static const Property_1Default748 = FluentData(0xee56);
-  static const Iconspeedometer = FluentData(0xee57);
-  static const Property_1Default749 = FluentData(0xee57);
-  static const Iconspotify = FluentData(0xee58);
-  static const Property_1Default750 = FluentData(0xee58);
-  static const Iconstacks_stx = FluentData(0xee59);
-  static const Property_1Default751 = FluentData(0xee59);
-  static const Iconstar = FluentData(0xee5a);
-  static const Property_1Default752 = FluentData(0xee5a);
-  static const Iconstar1 = FluentData(0xee5b);
-  static const Property_1Default_183 = FluentData(0xee5b);
-  static const Iconstar_slash = FluentData(0xee5c);
-  static const Property_1Default753 = FluentData(0xee5c);
-  static const Iconstatus = FluentData(0xee5d);
-  static const Property_1Default754 = FluentData(0xee5d);
-  static const Iconstatus_up = FluentData(0xee5e);
-  static const Property_1Default755 = FluentData(0xee5e);
-  static const Iconstellar_xlm = FluentData(0xee5f);
-  static const Property_1Default756 = FluentData(0xee5f);
-  static const Iconsticker = FluentData(0xee60);
-  static const Property_1Default757 = FluentData(0xee60);
-  static const Iconstickynote = FluentData(0xee61);
-  static const Property_1Default758 = FluentData(0xee61);
-  static const Iconstop = FluentData(0xee62);
-  static const Property_1Default759 = FluentData(0xee62);
-  static const Iconstop_circle = FluentData(0xee63);
-  static const Property_1Default760 = FluentData(0xee63);
-  static const Iconstory = FluentData(0xee64);
-  static const Property_1Default761 = FluentData(0xee64);
-  static const Iconstrongbox = FluentData(0xee65);
-  static const Property_1Default762 = FluentData(0xee65);
-  static const Iconstrongbox_2 = FluentData(0xee66);
-  static const Property_1Default763 = FluentData(0xee66);
-  static const Iconsubtitle = FluentData(0xee67);
-  static const Property_1Default764 = FluentData(0xee67);
-  static const Iconsun = FluentData(0xee68);
-  static const Property_1Default765 = FluentData(0xee68);
-  static const Iconsun1 = FluentData(0xee69);
-  static const Property_1Default_184 = FluentData(0xee69);
-  static const Iconsun_fog = FluentData(0xee6a);
-  static const Property_1Default766 = FluentData(0xee6a);
-  static const Icontag = FluentData(0xee6b);
-  static const Property_1Default767 = FluentData(0xee6b);
-  static const Icontag_2 = FluentData(0xee6c);
-  static const Property_1Default768 = FluentData(0xee6c);
-  static const Icontag_cross = FluentData(0xee6d);
-  static const Property_1Default769 = FluentData(0xee6d);
-  static const Icontag_right = FluentData(0xee6e);
-  static const Property_1Default770 = FluentData(0xee6e);
-  static const Icontag_user = FluentData(0xee6f);
-  static const Property_1Default771 = FluentData(0xee6f);
-  static const Icontask = FluentData(0xee70);
-  static const Property_1Default772 = FluentData(0xee70);
-  static const Icontask_square = FluentData(0xee71);
-  static const Property_1Default773 = FluentData(0xee71);
-  static const Iconteacher = FluentData(0xee72);
-  static const Property_1Default774 = FluentData(0xee72);
-  static const Icontenx_pay = FluentData(0xee73);
-  static const Property_1Default775 = FluentData(0xee73);
-  static const Icontether_usdt = FluentData(0xee74);
-  static const Property_1Default776 = FluentData(0xee74);
-  static const Icontext = FluentData(0xee75);
-  static const Property_1Default777 = FluentData(0xee75);
-  static const Icontextalign_center = FluentData(0xee76);
-  static const Property_1Default778 = FluentData(0xee76);
-  static const Icontextalign_justifycenter = FluentData(0xee77);
-  static const Property_1Default779 = FluentData(0xee77);
-  static const Icontextalign_justifyleft = FluentData(0xee78);
-  static const Property_1Default780 = FluentData(0xee78);
-  static const Icontextalign_justifyright = FluentData(0xee79);
-  static const Property_1Default781 = FluentData(0xee79);
-  static const Icontextalign_left = FluentData(0xee7a);
-  static const Property_1Default782 = FluentData(0xee7a);
-  static const Icontextalign_right = FluentData(0xee7b);
-  static const Property_1Default783 = FluentData(0xee7b);
-  static const Icontext_block = FluentData(0xee7c);
-  static const Property_1Default784 = FluentData(0xee7c);
-  static const Icontext_bold = FluentData(0xee7d);
-  static const Property_1Default785 = FluentData(0xee7d);
-  static const Icontext_italic = FluentData(0xee7e);
-  static const Property_1Default786 = FluentData(0xee7e);
-  static const Icontext_underline = FluentData(0xee7f);
-  static const Property_1Default787 = FluentData(0xee7f);
-  static const Iconthe_graph_grt = FluentData(0xee80);
-  static const Property_1Default788 = FluentData(0xee80);
-  static const Icontheta_theta = FluentData(0xee81);
-  static const Property_1Default789 = FluentData(0xee81);
-  static const Iconthorchain_rune = FluentData(0xee82);
-  static const Property_1Default790 = FluentData(0xee82);
-  static const Icontick_circle = FluentData(0xee83);
-  static const Property_1Default791 = FluentData(0xee83);
-  static const Iconticket = FluentData(0xee84);
-  static const Property_1Default792 = FluentData(0xee84);
-  static const Iconticket_2 = FluentData(0xee85);
-  static const Property_1Default793 = FluentData(0xee85);
-  static const Iconticket_discount = FluentData(0xee86);
-  static const Property_1Default794 = FluentData(0xee86);
-  static const Iconticket_expired = FluentData(0xee87);
-  static const Property_1Default795 = FluentData(0xee87);
-  static const Iconticket_star = FluentData(0xee88);
-  static const Property_1Default796 = FluentData(0xee88);
-  static const Icontick_square = FluentData(0xee89);
-  static const Property_1Default797 = FluentData(0xee89);
-  static const Icontimer = FluentData(0xee8a);
-  static const Property_1Default798 = FluentData(0xee8a);
-  static const Icontimer1 = FluentData(0xee8b);
-  static const Property_1Default_185 = FluentData(0xee8b);
-  static const Icontimer_pause = FluentData(0xee8c);
-  static const Property_1Default799 = FluentData(0xee8c);
-  static const Icontimer_start = FluentData(0xee8d);
-  static const Property_1Default800 = FluentData(0xee8d);
-  static const Icontoggle_off = FluentData(0xee8e);
-  static const Property_1Default801 = FluentData(0xee8e);
-  static const Icontoggle_off_circle = FluentData(0xee8f);
-  static const Property_1Default802 = FluentData(0xee8f);
-  static const Icontoggle_on = FluentData(0xee90);
-  static const Property_1Default803 = FluentData(0xee90);
-  static const Icontoggle_on_circle = FluentData(0xee91);
-  static const Property_1Default804 = FluentData(0xee91);
-  static const Icontrade = FluentData(0xee92);
-  static const Property_1Default805 = FluentData(0xee92);
-  static const Icontransaction_minus = FluentData(0xee93);
-  static const Property_1Default806 = FluentData(0xee93);
-  static const Icontranslate = FluentData(0xee94);
-  static const Property_1Default807 = FluentData(0xee94);
-  static const Icontrash = FluentData(0xee95);
-  static const Property_1Default808 = FluentData(0xee95);
-  static const Icontree = FluentData(0xee96);
-  static const Property_1Default809 = FluentData(0xee96);
-  static const Icontrello = FluentData(0xee97);
-  static const Property_1Default810 = FluentData(0xee97);
-  static const Icontrend_down = FluentData(0xee98);
-  static const Property_1Default811 = FluentData(0xee98);
-  static const Icontrend_up = FluentData(0xee99);
-  static const Property_1Default812 = FluentData(0xee99);
-  static const Icontriangle = FluentData(0xee9a);
-  static const Property_1Default813 = FluentData(0xee9a);
-  static const Icontriangle1 = FluentData(0xee9b);
-  static const Property_1Default_186 = FluentData(0xee9b);
-  static const Icontrontron_trx = FluentData(0xee9c);
-  static const Property_1Default814 = FluentData(0xee9c);
-  static const Icontruck_remove = FluentData(0xee9d);
-  static const Property_1Default815 = FluentData(0xee9d);
-  static const Icontruck_tick = FluentData(0xee9e);
-  static const Property_1Default816 = FluentData(0xee9e);
-  static const Icontruck_time = FluentData(0xee9f);
-  static const Property_1Default817 = FluentData(0xee9f);
-  static const Icontrush_square = FluentData(0xeea0);
-  static const Property_1Default818 = FluentData(0xeea0);
-  static const Icontwitch = FluentData(0xeea1);
-  static const Property_1Default819 = FluentData(0xeea1);
-  static const Iconui8 = FluentData(0xeea2);
-  static const Property_1Default820 = FluentData(0xeea2);
-  static const Iconundo = FluentData(0xeea3);
-  static const Property_1Default821 = FluentData(0xeea3);
-  static const Iconunlimited = FluentData(0xeea4);
-  static const Property_1Default822 = FluentData(0xeea4);
-  static const Iconunlock = FluentData(0xeea5);
-  static const Property_1Default823 = FluentData(0xeea5);
-  static const Iconusd_coin_usdc = FluentData(0xeea6);
-  static const Property_1Default824 = FluentData(0xeea6);
-  static const Iconuser = FluentData(0xeea7);
-  static const Property_1Default825 = FluentData(0xeea7);
-  static const Iconuser_add = FluentData(0xeea8);
-  static const Property_1Default826 = FluentData(0xeea8);
-  static const Iconuser_cirlce_add = FluentData(0xeea9);
-  static const Property_1Default827 = FluentData(0xeea9);
-  static const Iconuser_edit = FluentData(0xeeaa);
-  static const Property_1Default828 = FluentData(0xeeaa);
-  static const Iconuser_minus = FluentData(0xeeab);
-  static const Property_1Default829 = FluentData(0xeeab);
-  static const Iconuser_octagon = FluentData(0xeeac);
-  static const Property_1Default830 = FluentData(0xeeac);
-  static const Iconuser_remove = FluentData(0xeead);
-  static const Property_1Default831 = FluentData(0xeead);
-  static const Iconuser_search = FluentData(0xeeae);
-  static const Property_1Default832 = FluentData(0xeeae);
-  static const Iconuser_square = FluentData(0xeeaf);
-  static const Property_1Default833 = FluentData(0xeeaf);
-  static const Iconuser_tag = FluentData(0xeeb0);
-  static const Property_1Default834 = FluentData(0xeeb0);
-  static const Iconuser_tick = FluentData(0xeeb1);
-  static const Property_1Default835 = FluentData(0xeeb1);
-  static const Iconvelas_vlx = FluentData(0xeeb2);
-  static const Property_1Default836 = FluentData(0xeeb2);
-  static const Iconverify = FluentData(0xeeb3);
-  static const Property_1Default837 = FluentData(0xeeb3);
-  static const Iconvibe_vibe = FluentData(0xeeb4);
-  static const Property_1Default838 = FluentData(0xeeb4);
-  static const Iconvideo = FluentData(0xeeb5);
-  static const Property_1Default839 = FluentData(0xeeb5);
-  static const Iconvideo_add = FluentData(0xeeb6);
-  static const Property_1Default840 = FluentData(0xeeb6);
-  static const Iconvideo_circle = FluentData(0xeeb7);
-  static const Property_1Default841 = FluentData(0xeeb7);
-  static const Iconvideo_horizontal = FluentData(0xeeb8);
-  static const Property_1Default842 = FluentData(0xeeb8);
-  static const Iconvideo_octagon = FluentData(0xeeb9);
-  static const Property_1Default843 = FluentData(0xeeb9);
-  static const Iconvideo_play = FluentData(0xeeba);
-  static const Property_1Default844 = FluentData(0xeeba);
-  static const Iconvideo_remove = FluentData(0xeebb);
-  static const Property_1Default845 = FluentData(0xeebb);
-  static const Iconvideo_slash = FluentData(0xeebc);
-  static const Property_1Default846 = FluentData(0xeebc);
-  static const Iconvideo_square = FluentData(0xeebd);
-  static const Property_1Default847 = FluentData(0xeebd);
-  static const Iconvideo_tick = FluentData(0xeebe);
-  static const Property_1Default848 = FluentData(0xeebe);
-  static const Iconvideo_time = FluentData(0xeebf);
-  static const Property_1Default849 = FluentData(0xeebf);
-  static const Iconvideo_vertical = FluentData(0xeec0);
-  static const Property_1Default850 = FluentData(0xeec0);
-  static const Iconvoice_cricle = FluentData(0xeec1);
-  static const Property_1Default851 = FluentData(0xeec1);
-  static const Iconvoice_square = FluentData(0xeec2);
-  static const Property_1Default852 = FluentData(0xeec2);
-  static const Iconvolume_cross = FluentData(0xeec3);
-  static const Property_1Default853 = FluentData(0xeec3);
-  static const Iconvolume_high = FluentData(0xeec4);
-  static const Property_1Default854 = FluentData(0xeec4);
-  static const Iconvolume_low = FluentData(0xeec5);
-  static const Property_1Default855 = FluentData(0xeec5);
-  static const Iconvolume_low1 = FluentData(0xeec6);
-  static const Property_1Default_187 = FluentData(0xeec6);
-  static const Iconvolume_mute = FluentData(0xeec7);
-  static const Property_1Default856 = FluentData(0xeec7);
-  static const Iconvolume_slash = FluentData(0xeec8);
-  static const Property_1Default857 = FluentData(0xeec8);
-  static const Iconvolume_up = FluentData(0xeec9);
-  static const Property_1Default858 = FluentData(0xeec9);
-  static const Iconvuesax = FluentData(0xeeca);
-  static const Property_1Default859 = FluentData(0xeeca);
-  static const Iconwallet = FluentData(0xeecb);
-  static const Property_1Default860 = FluentData(0xeecb);
-  static const Iconwallet1 = FluentData(0xeecc);
-  static const Property_1Default_188 = FluentData(0xeecc);
-  static const Iconwallet_2 = FluentData(0xeecd);
-  static const Property_1Default861 = FluentData(0xeecd);
-  static const Iconwallet_3 = FluentData(0xeece);
-  static const Property_1Default862 = FluentData(0xeece);
-  static const Iconwallet_add = FluentData(0xeecf);
-  static const Property_1Default863 = FluentData(0xeecf);
-  static const Iconwallet_add1 = FluentData(0xeed0);
-  static const Property_1Default_189 = FluentData(0xeed0);
-  static const Iconwallet_check = FluentData(0xeed1);
-  static const Property_1Default864 = FluentData(0xeed1);
-  static const Iconwallet_minus = FluentData(0xeed2);
-  static const Property_1Default865 = FluentData(0xeed2);
-  static const Iconwallet_money = FluentData(0xeed3);
-  static const Property_1Default866 = FluentData(0xeed3);
-  static const Iconwallet_remove = FluentData(0xeed4);
-  static const Property_1Default867 = FluentData(0xeed4);
-  static const Iconwallet_search = FluentData(0xeed5);
-  static const Property_1Default868 = FluentData(0xeed5);
-  static const Iconwanchain_wan = FluentData(0xeed6);
-  static const Property_1Default869 = FluentData(0xeed6);
-  static const Iconwanchain_wan1 = FluentData(0xeed7);
-  static const Property_1Default_190 = FluentData(0xeed7);
-  static const Iconwarning_2 = FluentData(0xeed8);
-  static const Property_1Default870 = FluentData(0xeed8);
-  static const Iconwatch = FluentData(0xeed9);
-  static const Property_1Default871 = FluentData(0xeed9);
-  static const Iconwatch_status = FluentData(0xeeda);
-  static const Property_1Default872 = FluentData(0xeeda);
-  static const Iconweight = FluentData(0xeedb);
-  static const Property_1Default873 = FluentData(0xeedb);
-  static const Iconweight1 = FluentData(0xeedc);
-  static const Property_1Default_191 = FluentData(0xeedc);
-  static const Iconwhatsapp = FluentData(0xeedd);
-  static const Property_1Default874 = FluentData(0xeedd);
-  static const Iconwifi = FluentData(0xeede);
-  static const Property_1Default875 = FluentData(0xeede);
-  static const Iconwifi_square = FluentData(0xeedf);
-  static const Property_1Default876 = FluentData(0xeedf);
-  static const Iconwind = FluentData(0xeee0);
-  static const Property_1Default877 = FluentData(0xeee0);
-  static const Iconwind_2 = FluentData(0xeee1);
-  static const Property_1Default878 = FluentData(0xeee1);
-  static const Iconwindows = FluentData(0xeee2);
-  static const Property_1Default879 = FluentData(0xeee2);
-  static const Iconwing_wing = FluentData(0xeee3);
-  static const Property_1Default880 = FluentData(0xeee3);
-  static const Iconwoman = FluentData(0xeee4);
-  static const Property_1Default881 = FluentData(0xeee4);
-  static const Iconxd = FluentData(0xeee5);
-  static const Property_1Default882 = FluentData(0xeee5);
-  static const Iconxiaomi = FluentData(0xeee6);
-  static const Property_1Default883 = FluentData(0xeee6);
-  static const Iconxrp_xrp = FluentData(0xeee7);
-  static const Property_1Default884 = FluentData(0xeee7);
-  static const Iconyoutube = FluentData(0xeee8);
-  static const Property_1Default885 = FluentData(0xeee8);
-  static const Iconzel_zel = FluentData(0xeee9);
-  static const Property_1Default886 = FluentData(0xeee9);
-  static const Iconzoom = FluentData(0xeeea);
-  static const Property_1Default887 = FluentData(0xeeea);
-  static const illustrator = FluentData(0xeeeb);
-  static const image = FluentData(0xeeec);
-  static const import = FluentData(0xeeed);
-  static const import_1 = FluentData(0xeeee);
-  static const import_2 = FluentData(0xeeef);
-  static const info_circle = FluentData(0xeef0);
-  static const information = FluentData(0xeef1);
-  static const instagram = FluentData(0xeef2);
-  static const iost_iost = FluentData(0xeef3);
-  static const java_script = FluentData(0xeef4);
-  static const js = FluentData(0xeef5);
-  static const judge = FluentData(0xeef6);
-  static const kanban = FluentData(0xeef7);
-  static const key = FluentData(0xeef8);
-  static const keyboard = FluentData(0xeef9);
-  static const keyboard_open = FluentData(0xeefa);
-  static const key_square = FluentData(0xeefb);
-  static const kyber_network_knc = FluentData(0xeefc);
-  static const lamp = FluentData(0xeefd);
-  static const lamp_1 = FluentData(0xeefe);
-  static const lamp_charge = FluentData(0xeeff);
-  static const lamp_on = FluentData(0xef00);
-  static const lamp_slash = FluentData(0xef01);
-  static const language_circle = FluentData(0xef02);
-  static const language_square = FluentData(0xef03);
-  static const layer = FluentData(0xef04);
-  static const level = FluentData(0xef05);
-  static const lifebuoy = FluentData(0xef06);
-  static const like = FluentData(0xef07);
-  static const like_1 = FluentData(0xef08);
-  static const like_dislike = FluentData(0xef09);
-  static const like_shapes = FluentData(0xef0a);
-  static const like_tag = FluentData(0xef0b);
-  static const link = FluentData(0xef0c);
-  static const link_1 = FluentData(0xef0d);
-  static const link_2 = FluentData(0xef0e);
-  static const link_21 = FluentData(0xef0f);
-  static const link_circle = FluentData(0xef10);
-  static const link_square = FluentData(0xef11);
-  static const litecoinltc = FluentData(0xef12);
-  static const Location = FluentData(0xef13);
-  static const location_add = FluentData(0xef14);
-  static const location_cross = FluentData(0xef15);
-  static const location_minus = FluentData(0xef16);
-  static const location_slash = FluentData(0xef17);
-  static const location_tick = FluentData(0xef18);
-  static const lock = FluentData(0xef19);
-  static const lock_1 = FluentData(0xef1a);
-  static const lock_circle = FluentData(0xef1b);
-  static const lock_slash = FluentData(0xef1c);
-  static const login = FluentData(0xef1d);
-  static const login_1 = FluentData(0xef1e);
-  static const logout = FluentData(0xef1f);
-  static const logout_1 = FluentData(0xef20);
-  static const lovely = FluentData(0xef21);
-  static const magicpen = FluentData(0xef22);
-  static const magic_star = FluentData(0xef23);
-  static const main_component = FluentData(0xef24);
-  static const main_component_1 = FluentData(0xef25);
-  static const maker_mkr = FluentData(0xef26);
-  static const man = FluentData(0xef27);
-  static const map = FluentData(0xef28);
-  static const map_1 = FluentData(0xef29);
-  static const mask = FluentData(0xef2a);
-  static const mask_1 = FluentData(0xef2b);
-  static const mask_2 = FluentData(0xef2c);
-  static const mask_3 = FluentData(0xef2d);
-  static const math = FluentData(0xef2e);
-  static const maximize = FluentData(0xef2f);
-  static const maximize_1 = FluentData(0xef30);
-  static const maximize_2 = FluentData(0xef31);
-  static const maximize_3 = FluentData(0xef32);
-  static const maximize_4 = FluentData(0xef33);
-  static const maximize_21 = FluentData(0xef34);
-  static const maximize_circle = FluentData(0xef35);
-  static const medal = FluentData(0xef36);
-  static const medal_star = FluentData(0xef37);
-  static const menu = FluentData(0xef38);
-  static const menu_1 = FluentData(0xef39);
-  static const menu_board = FluentData(0xef3a);
-  static const message = FluentData(0xef3b);
-  static const message_2 = FluentData(0xef3c);
-  static const message_add = FluentData(0xef3d);
-  static const message_add_1 = FluentData(0xef3e);
-  static const message_circle = FluentData(0xef3f);
-  static const message_edit = FluentData(0xef40);
-  static const message_favorite = FluentData(0xef41);
-  static const message_minus = FluentData(0xef42);
-  static const message_notif = FluentData(0xef43);
-  static const message_programming = FluentData(0xef44);
-  static const message_question = FluentData(0xef45);
-  static const message_remove = FluentData(0xef46);
-  static const messages = FluentData(0xef47);
-  static const messages_1 = FluentData(0xef48);
-  static const messages_2 = FluentData(0xef49);
-  static const messages_3 = FluentData(0xef4a);
-  static const message_search = FluentData(0xef4b);
-  static const message_square = FluentData(0xef4c);
-  static const message_text = FluentData(0xef4d);
-  static const message_text_1 = FluentData(0xef4e);
-  static const message_tick = FluentData(0xef4f);
-  static const message_time = FluentData(0xef50);
-  static const messenger = FluentData(0xef51);
-  static const microphone = FluentData(0xef52);
-  static const microphone_2 = FluentData(0xef53);
-  static const microphone_slash = FluentData(0xef54);
-  static const microphone_slash_1 = FluentData(0xef55);
-  static const microscope = FluentData(0xef56);
-  static const milk = FluentData(0xef57);
-  static const mini_music_sqaure = FluentData(0xef58);
-  static const minus = FluentData(0xef59);
-  static const minus_cirlce = FluentData(0xef5a);
-  static const minus_square = FluentData(0xef5b);
-  static const mirror = FluentData(0xef5c);
-  static const mirroring_screen = FluentData(0xef5d);
-  static const mobile = FluentData(0xef5e);
-  static const mobile_programming = FluentData(0xef5f);
-  static const monero_xmr = FluentData(0xef60);
-  static const Money = FluentData(0xef61);
-  static const money_2 = FluentData(0xef62);
-  static const money_3 = FluentData(0xef63);
-  static const money_4 = FluentData(0xef64);
-  static const money_add = FluentData(0xef65);
-  static const money_change = FluentData(0xef66);
-  static const money_forbidden = FluentData(0xef67);
-  static const money_recive = FluentData(0xef68);
-  static const money_remove = FluentData(0xef69);
-  static const moneys = FluentData(0xef6a);
-  static const money_send = FluentData(0xef6b);
-  static const money_tick = FluentData(0xef6c);
-  static const money_time = FluentData(0xef6d);
-  static const monitor = FluentData(0xef6e);
-  static const monitor_mobbile = FluentData(0xef6f);
-  static const monitor_recorder = FluentData(0xef70);
-  static const moon = FluentData(0xef71);
-  static const more = FluentData(0xef72);
-  static const more_2 = FluentData(0xef73);
-  static const more_circle = FluentData(0xef74);
-  static const more_square = FluentData(0xef75);
-  static const mouse = FluentData(0xef76);
-  static const mouse_1 = FluentData(0xef77);
-  static const mouse_circle = FluentData(0xef78);
-  static const mouse_square = FluentData(0xef79);
-  static const music = FluentData(0xef7a);
-  static const music_circle = FluentData(0xef7b);
-  static const music_dashboard = FluentData(0xef7c);
-  static const music_filter = FluentData(0xef7d);
-  static const music_library_2 = FluentData(0xef7e);
-  static const musicnote = FluentData(0xef7f);
-  static const music_play = FluentData(0xef80);
-  static const music_playlist = FluentData(0xef81);
-  static const music_square = FluentData(0xef82);
-  static const music_square_add = FluentData(0xef83);
-  static const music_square_remove = FluentData(0xef84);
-  static const music_square_search = FluentData(0xef85);
-  static const nebulas_nas = FluentData(0xef86);
-  static const nem_xem = FluentData(0xef87);
-  static const nexo_nexo = FluentData(0xef88);
-  static const next = FluentData(0xef89);
-  static const note = FluentData(0xef8a);
-  static const note_1 = FluentData(0xef8b);
-  static const note_2 = FluentData(0xef8c);
-  static const note_21 = FluentData(0xef8d);
-  static const note_add = FluentData(0xef8e);
-  static const note_favorite = FluentData(0xef8f);
-  static const note_remove = FluentData(0xef90);
-  static const note_square = FluentData(0xef91);
-  static const note_text = FluentData(0xef92);
-  static const notification = FluentData(0xef93);
-  static const notification_1 = FluentData(0xef94);
-  static const notification_bing = FluentData(0xef95);
-  static const notification_circle = FluentData(0xef96);
-  static const notification_favorite = FluentData(0xef97);
-  static const notification_status = FluentData(0xef98);
-  static const ocean_protocol_ocean = FluentData(0xef99);
-  static const okb_okb = FluentData(0xef9a);
-  static const omega_circle = FluentData(0xef9b);
-  static const omega_circle_1 = FluentData(0xef9c);
-  static const omega_square = FluentData(0xef9d);
-  static const omega_square_1 = FluentData(0xef9e);
-  static const ontology_ont = FluentData(0xef9f);
-  static const paintbucket = FluentData(0xefa0);
-  static const paperclip = FluentData(0xefa1);
-  static const paperclip_2 = FluentData(0xefa2);
-  static const password_check = FluentData(0xefa3);
-  static const path = FluentData(0xefa4);
-  static const path_2 = FluentData(0xefa5);
-  static const path_square = FluentData(0xefa6);
-  static const pause = FluentData(0xefa7);
-  static const pause_circle = FluentData(0xefa8);
-  static const paypal = FluentData(0xefa9);
-  static const pen_add = FluentData(0xefaa);
-  static const pen_add_1 = FluentData(0xefab);
-  static const pen_close = FluentData(0xefac);
-  static const pen_close_1 = FluentData(0xefad);
-  static const pen_remove = FluentData(0xefae);
-  static const pen_remove_1 = FluentData(0xefaf);
-  static const pen_tool = FluentData(0xefb0);
-  static const pen_tool_1 = FluentData(0xefb1);
-  static const pen_tool_2 = FluentData(0xefb2);
-  static const pen_tool_2_1 = FluentData(0xefb3);
-  static const people = FluentData(0xefb4);
-  static const percentage_square = FluentData(0xefb5);
-  static const personalcard = FluentData(0xefb6);
-  static const pet = FluentData(0xefb7);
-  static const pharagraphspacing = FluentData(0xefb8);
-  static const photoshop = FluentData(0xefb9);
-  static const picture_frame = FluentData(0xefba);
-  static const play = FluentData(0xefbb);
-  static const play_add = FluentData(0xefbc);
-  static const play_circle = FluentData(0xefbd);
-  static const play_cricle = FluentData(0xefbe);
-  static const play_remove = FluentData(0xefbf);
-  static const polkadot_dot = FluentData(0xefc0);
-  static const polygon_matic = FluentData(0xefc1);
-  static const polyswarm_nct = FluentData(0xefc2);
-  static const presention_chart = FluentData(0xefc3);
-  static const previous = FluentData(0xefc4);
-  static const printer = FluentData(0xefc5);
-  static const printer_slash = FluentData(0xefc6);
-  static const profile = FluentData(0xefc7);
-  static const profile_2user = FluentData(0xefc8);
-  static const profile_add = FluentData(0xefc9);
-  static const profile_circle = FluentData(0xefca);
-  static const profile_delete = FluentData(0xefcb);
-  static const profile_remove = FluentData(0xefcc);
-  static const profile_tick = FluentData(0xefcd);
-  static const programming_arrow = FluentData(0xefce);
-  static const programming_arrows = FluentData(0xefcf);
-  static const Property_1Default888 = FluentData(0xefd0);
-  static const python = FluentData(0xefd1);
-  static const quant_qnt = FluentData(0xefd2);
-  static const quote_down = FluentData(0xefd3);
-  static const quote_down_circle = FluentData(0xefd4);
-  static const quote_down_square = FluentData(0xefd5);
-  static const quote_up = FluentData(0xefd6);
-  static const quote_up_circle = FluentData(0xefd7);
-  static const quote_up_square = FluentData(0xefd8);
-  static const radar = FluentData(0xefd9);
-  static const radar_1 = FluentData(0xefda);
-  static const radar_2 = FluentData(0xefdb);
-  static const radio = FluentData(0xefdc);
-  static const ram = FluentData(0xefdd);
-  static const ram_2 = FluentData(0xefde);
-  static const ranking = FluentData(0xefdf);
-  static const ranking_1 = FluentData(0xefe0);
-  static const receipt = FluentData(0xefe1);
-  static const receipt_1 = FluentData(0xefe2);
-  static const receipt_2 = FluentData(0xefe3);
-  static const receipt_2_1 = FluentData(0xefe4);
-  static const receipt_add = FluentData(0xefe5);
-  static const receipt_discount = FluentData(0xefe6);
-  static const receipt_disscount = FluentData(0xefe7);
-  static const receipt_edit = FluentData(0xefe8);
-  static const receipt_item = FluentData(0xefe9);
-  static const receipt_minus = FluentData(0xefea);
-  static const receipt_search = FluentData(0xefeb);
-  static const receipt_square = FluentData(0xefec);
-  static const receipt_text = FluentData(0xefed);
-  static const received = FluentData(0xefee);
-  static const receive_square = FluentData(0xefef);
-  static const receive_square_2 = FluentData(0xeff0);
-  static const record = FluentData(0xeff1);
-  static const record_circle = FluentData(0xeff2);
-  static const recovery_convert = FluentData(0xeff3);
-  static const redo = FluentData(0xeff4);
-  static const refresh = FluentData(0xeff5);
-  static const refresh_2 = FluentData(0xeff6);
-  static const refresh_circle = FluentData(0xeff7);
-  static const refresh_left_square = FluentData(0xeff8);
-  static const refresh_right_square = FluentData(0xeff9);
-  static const refresh_square_2 = FluentData(0xeffa);
-  static const repeat = FluentData(0xeffb);
-  static const repeat_circle = FluentData(0xeffc);
-  static const repeate_music = FluentData(0xeffd);
-  static const repeate_one = FluentData(0xeffe);
-  static const reserve = FluentData(0xefff);
-  static const rotate_left = FluentData(0xf000);
-  static const rotate_left_1 = FluentData(0xf001);
-  static const rotate_right = FluentData(0xf002);
-  static const rotate_right_1 = FluentData(0xf003);
-  static const route_square = FluentData(0xf004);
-  static const routing = FluentData(0xf005);
-  static const routing_2 = FluentData(0xf006);
-  static const row_horizontal = FluentData(0xf007);
-  static const row_vertical = FluentData(0xf008);
-  static const rulerpen = FluentData(0xf009);
-  static const ruler = FluentData(0xf00a);
-  static const safe_home = FluentData(0xf00b);
-  static const sagittarius = FluentData(0xf00c);
-  static const save_2 = FluentData(0xf00d);
-  static const save_add = FluentData(0xf00e);
-  static const save_minus = FluentData(0xf00f);
-  static const save_remove = FluentData(0xf010);
-  static const scan = FluentData(0xf011);
-  static const scan_barcode = FluentData(0xf012);
-  static const scanner = FluentData(0xf013);
-  static const scanning = FluentData(0xf014);
-  static const scissor = FluentData(0xf015);
-  static const scissor_1 = FluentData(0xf016);
-  static const scissor_2 = FluentData(0xf017);
-  static const screenmirroring = FluentData(0xf018);
-  static const scroll = FluentData(0xf019);
-  static const search_favorite = FluentData(0xf01a);
-  static const search_favorite_1 = FluentData(0xf01b);
-  static const search_normal = FluentData(0xf01c);
-  static const search_normal_1 = FluentData(0xf01d);
-  static const search_status = FluentData(0xf01e);
-  static const search_status_1 = FluentData(0xf01f);
-  static const search_zoom_in = FluentData(0xf020);
-  static const search_zoom_in_1 = FluentData(0xf021);
-  static const search_zoom_out = FluentData(0xf022);
-  static const search_zoom_out_1 = FluentData(0xf023);
-  static const Security = FluentData(0xf024);
-  static const security_card = FluentData(0xf025);
-  static const security_safe = FluentData(0xf026);
-  static const security_time = FluentData(0xf027);
-  static const security_user = FluentData(0xf028);
-  static const send = FluentData(0xf029);
-  static const send_1 = FluentData(0xf02a);
-  static const send_2 = FluentData(0xf02b);
-  static const send_sqaure_2 = FluentData(0xf02c);
-  static const send_square = FluentData(0xf02d);
-  static const setting = FluentData(0xf02e);
-  static const setting_2 = FluentData(0xf02f);
-  static const setting_3 = FluentData(0xf030);
-  static const setting_4 = FluentData(0xf031);
-  static const setting_5 = FluentData(0xf032);
-  static const Settings = FluentData(0xf033);
-  static const shapes = FluentData(0xf034);
-  static const shapes_1 = FluentData(0xf035);
-  static const shapes_2 = FluentData(0xf036);
-  static const share = FluentData(0xf037);
-  static const shield = FluentData(0xf038);
-  static const shield_cross = FluentData(0xf039);
-  static const shield_search = FluentData(0xf03a);
-  static const shield_security = FluentData(0xf03b);
-  static const shield_slash = FluentData(0xf03c);
-  static const shield_tick = FluentData(0xf03d);
-  static const ship = FluentData(0xf03e);
-  static const Shop = FluentData(0xf03f);
-  static const shop_add = FluentData(0xf040);
-  static const shopping_bag = FluentData(0xf041);
-  static const shopping_cart = FluentData(0xf042);
-  static const shop_remove = FluentData(0xf043);
-  static const siacoin_sc = FluentData(0xf044);
-  static const sidebar_bottom = FluentData(0xf045);
-  static const sidebar_left = FluentData(0xf046);
-  static const sidebar_right = FluentData(0xf047);
-  static const sidebar_top = FluentData(0xf048);
-  static const signpost = FluentData(0xf049);
-  static const simcard = FluentData(0xf04a);
-  static const simcard_1 = FluentData(0xf04b);
-  static const simcard_2 = FluentData(0xf04c);
-  static const size = FluentData(0xf04d);
-  static const slack = FluentData(0xf04e);
-  static const slash = FluentData(0xf04f);
-  static const slider = FluentData(0xf050);
-  static const slider_horizontal = FluentData(0xf051);
-  static const slider_horizontal_1 = FluentData(0xf052);
-  static const slider_vertical = FluentData(0xf053);
-  static const slider_vertical_1 = FluentData(0xf054);
-  static const smallcaps = FluentData(0xf055);
-  static const smart_car = FluentData(0xf056);
-  static const smart_home = FluentData(0xf057);
-  static const smileys = FluentData(0xf058);
-  static const sms = FluentData(0xf059);
-  static const sms_edit = FluentData(0xf05a);
-  static const sms_notification = FluentData(0xf05b);
-  static const sms_search = FluentData(0xf05c);
-  static const sms_star = FluentData(0xf05d);
-  static const sms_tracking = FluentData(0xf05e);
-  static const snapchat = FluentData(0xf05f);
-  static const solana_sol = FluentData(0xf060);
-  static const sort = FluentData(0xf061);
-  static const sound = FluentData(0xf062);
-  static const speaker = FluentData(0xf063);
-  static const speedometer = FluentData(0xf064);
-  static const spotify = FluentData(0xf065);
-  static const stacks_stx = FluentData(0xf066);
-  static const star = FluentData(0xf067);
-  static const star_1 = FluentData(0xf068);
-  static const star_slash = FluentData(0xf069);
-  static const status = FluentData(0xf06a);
-  static const status_up = FluentData(0xf06b);
-  static const stellar_xlm = FluentData(0xf06c);
-  static const sticker = FluentData(0xf06d);
-  static const stickynote = FluentData(0xf06e);
-  static const stop = FluentData(0xf06f);
-  static const stop_circle = FluentData(0xf070);
-  static const story = FluentData(0xf071);
-  static const strongbox = FluentData(0xf072);
-  static const strongbox_2 = FluentData(0xf073);
-  static const subtitle = FluentData(0xf074);
-  static const sun = FluentData(0xf075);
-  static const sun_1 = FluentData(0xf076);
-  static const sun_fog = FluentData(0xf077);
-  static const tag = FluentData(0xf078);
-  static const tag_2 = FluentData(0xf079);
-  static const tag_cross = FluentData(0xf07a);
-  static const tag_right = FluentData(0xf07b);
-  static const tag_user = FluentData(0xf07c);
-  static const task = FluentData(0xf07d);
-  static const task_square = FluentData(0xf07e);
-  static const teacher = FluentData(0xf07f);
-  static const tenx_pay = FluentData(0xf080);
-  static const tether_usdt = FluentData(0xf081);
-  static const text = FluentData(0xf082);
-  static const textalign_center = FluentData(0xf083);
-  static const textalign_justifycenter = FluentData(0xf084);
-  static const textalign_justifyleft = FluentData(0xf085);
-  static const textalign_justifyright = FluentData(0xf086);
-  static const textalign_left = FluentData(0xf087);
-  static const textalign_right = FluentData(0xf088);
-  static const text_block = FluentData(0xf089);
-  static const text_bold = FluentData(0xf08a);
-  static const text_italic = FluentData(0xf08b);
-  static const text_underline = FluentData(0xf08c);
-  static const the_graph_grt = FluentData(0xf08d);
-  static const theta_theta = FluentData(0xf08e);
-  static const thorchain_rune = FluentData(0xf08f);
-  static const tick_circle = FluentData(0xf090);
-  static const ticket = FluentData(0xf091);
-  static const ticket_2 = FluentData(0xf092);
-  static const ticket_discount = FluentData(0xf093);
-  static const ticket_expired = FluentData(0xf094);
-  static const ticket_star = FluentData(0xf095);
-  static const tick_square = FluentData(0xf096);
-  static const timer = FluentData(0xf097);
-  static const timer_1 = FluentData(0xf098);
-  static const timer_pause = FluentData(0xf099);
-  static const timer_start = FluentData(0xf09a);
-  static const toggle_off = FluentData(0xf09b);
-  static const toggle_off_circle = FluentData(0xf09c);
-  static const toggle_on = FluentData(0xf09d);
-  static const toggle_on_circle = FluentData(0xf09e);
-  static const trade = FluentData(0xf09f);
-  static const transaction_minus = FluentData(0xf0a0);
-  static const translate = FluentData(0xf0a1);
-  static const trash = FluentData(0xf0a2);
-  static const tree = FluentData(0xf0a3);
-  static const trello = FluentData(0xf0a4);
-  static const trend_down = FluentData(0xf0a5);
-  static const trend_up = FluentData(0xf0a6);
-  static const triangle = FluentData(0xf0a7);
-  static const triangle_1 = FluentData(0xf0a8);
-  static const trontron_trx = FluentData(0xf0a9);
-  static const truck_remove = FluentData(0xf0aa);
-  static const truck_tick = FluentData(0xf0ab);
-  static const truck_time = FluentData(0xf0ac);
-  static const trush_square = FluentData(0xf0ad);
-  static const twitch = FluentData(0xf0ae);
-  static const ui8 = FluentData(0xf0af);
-  static const undo = FluentData(0xf0b0);
-  static const unlimited = FluentData(0xf0b1);
-  static const unlock = FluentData(0xf0b2);
-  static const usd_coin_usdc = FluentData(0xf0b3);
-  static const user = FluentData(0xf0b4);
-  static const user_add = FluentData(0xf0b5);
-  static const user_cirlce_add = FluentData(0xf0b6);
-  static const user_edit = FluentData(0xf0b7);
-  static const user_minus = FluentData(0xf0b8);
-  static const user_octagon = FluentData(0xf0b9);
-  static const user_remove = FluentData(0xf0ba);
-  static const user_search = FluentData(0xf0bb);
-  static const user_square = FluentData(0xf0bc);
-  static const user_tag = FluentData(0xf0bd);
-  static const user_tick = FluentData(0xf0be);
-  static const velas_vlx = FluentData(0xf0bf);
-  static const verify = FluentData(0xf0c0);
-  static const vibe_vibe = FluentData(0xf0c1);
-  static const video = FluentData(0xf0c2);
-  static const video_add = FluentData(0xf0c3);
-  static const video_circle = FluentData(0xf0c4);
-  static const video_horizontal = FluentData(0xf0c5);
-  static const video_octagon = FluentData(0xf0c6);
-  static const video_play = FluentData(0xf0c7);
-  static const video_remove = FluentData(0xf0c8);
-  static const video_slash = FluentData(0xf0c9);
-  static const video_square = FluentData(0xf0ca);
-  static const video_tick = FluentData(0xf0cb);
-  static const video_time = FluentData(0xf0cc);
-  static const video_vertical = FluentData(0xf0cd);
-  static const voice_cricle = FluentData(0xf0ce);
-  static const voice_square = FluentData(0xf0cf);
-  static const volume_cross = FluentData(0xf0d0);
-  static const volume_high = FluentData(0xf0d1);
-  static const volume_low = FluentData(0xf0d2);
-  static const volume_low_1 = FluentData(0xf0d3);
-  static const volume_mute = FluentData(0xf0d4);
-  static const volume_slash = FluentData(0xf0d5);
-  static const volume_up = FluentData(0xf0d6);
-  static const vuesax = FluentData(0xf0d7);
-  static const wallet = FluentData(0xf0d8);
-  static const wallet_1 = FluentData(0xf0d9);
-  static const wallet_2 = FluentData(0xf0da);
-  static const wallet_3 = FluentData(0xf0db);
-  static const wallet_add = FluentData(0xf0dc);
-  static const wallet_add_1 = FluentData(0xf0dd);
-  static const wallet_check = FluentData(0xf0de);
-  static const wallet_minus = FluentData(0xf0df);
-  static const wallet_money = FluentData(0xf0e0);
-  static const wallet_remove = FluentData(0xf0e1);
-  static const wallet_search = FluentData(0xf0e2);
-  static const wanchain_wan = FluentData(0xf0e3);
-  static const wanchain_wan_1 = FluentData(0xf0e4);
-  static const warning_2 = FluentData(0xf0e5);
-  static const watch = FluentData(0xf0e6);
-  static const watch_status = FluentData(0xf0e7);
-  static const weight = FluentData(0xf0e8);
-  static const weight_1 = FluentData(0xf0e9);
-  static const whatsapp = FluentData(0xf0ea);
-  static const wifi = FluentData(0xf0eb);
-  static const wifi_square = FluentData(0xf0ec);
-  static const wind = FluentData(0xf0ed);
-  static const wind_2 = FluentData(0xf0ee);
-  static const windows = FluentData(0xf0ef);
-  static const wing_wing = FluentData(0xf0f0);
-  static const woman = FluentData(0xf0f1);
-  static const xd = FluentData(0xf0f2);
-  static const xiaomi = FluentData(0xf0f3);
-  static const xrp_xrp = FluentData(0xf0f4);
-  static const youtube = FluentData(0xf0f5);
-  static const zel_zel = FluentData(0xf0f6);
-  static const zoom = FluentData(0xf0f7);
+  static const dcube = IconData(
+    0xe900,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const d_cube_scan = IconData(
+    0xe901,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const d_rotate = IconData(
+    0xe902,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const d_square = IconData(
+    0xe903,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const full = IconData(
+    0xe904,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const square = IconData(
+    0xe905,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const support = IconData(
+    0xe906,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const aave_aave = IconData(
+    0xe907,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const activity = IconData(
+    0xe908,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const add = IconData(
+    0xe909,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const add_circle = IconData(
+    0xe90a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const additem = IconData(
+    0xe90b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const add_square = IconData(
+    0xe90c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airdrop = IconData(
+    0xe90d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplane = IconData(
+    0xe90e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airplane_square = IconData(
+    0xe90f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airpod = IconData(
+    0xe910,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const airpods = IconData(
+    0xe911,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const alarm = IconData(
+    0xe912,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const align_bottom = IconData(
+    0xe913,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const align_horizontally = IconData(
+    0xe914,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const align_left = IconData(
+    0xe915,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const align_right = IconData(
+    0xe916,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const align_vertically = IconData(
+    0xe917,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const android = IconData(
+    0xe918,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ankr_ankr = IconData(
+    0xe919,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const apple = IconData(
+    0xe91a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const aquarius = IconData(
+    0xe91b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Archive = IconData(
+    0xe91c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const archive_1 = IconData(
+    0xe91d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const archive_add = IconData(
+    0xe91e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const archive_book = IconData(
+    0xe91f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const archive_minus = IconData(
+    0xe920,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const archive_slash = IconData(
+    0xe921,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const archive_tick = IconData(
+    0xe922,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrange_circle = IconData(
+    0xe923,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrange_circle_2 = IconData(
+    0xe924,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrange_square = IconData(
+    0xe925,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrange_square_2 = IconData(
+    0xe926,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Arrow = IconData(
+    0xe927,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_2 = IconData(
+    0xe928,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_3 = IconData(
+    0xe929,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_bottom = IconData(
+    0xe92a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_circle_down = IconData(
+    0xe92b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_circle_left = IconData(
+    0xe92c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_circle_right = IconData(
+    0xe92d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_down = IconData(
+    0xe92e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_down_1 = IconData(
+    0xe92f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_down_2 = IconData(
+    0xe930,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_left = IconData(
+    0xe931,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_left_1 = IconData(
+    0xe932,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_left_2 = IconData(
+    0xe933,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_left_3 = IconData(
+    0xe934,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_right = IconData(
+    0xe935,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_right_1 = IconData(
+    0xe936,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_right_2 = IconData(
+    0xe937,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_right_3 = IconData(
+    0xe938,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_square = IconData(
+    0xe939,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_square_down = IconData(
+    0xe93a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_square_left = IconData(
+    0xe93b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_square_right = IconData(
+    0xe93c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_square_up = IconData(
+    0xe93d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_swap_horizontal = IconData(
+    0xe93e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_up = IconData(
+    0xe93f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_up_1 = IconData(
+    0xe940,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_up_2 = IconData(
+    0xe941,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const arrow_up_3 = IconData(
+    0xe942,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const attach_circle = IconData(
+    0xe943,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const attach_square = IconData(
+    0xe944,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const audio_square = IconData(
+    0xe945,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const augur_rep = IconData(
+    0xe946,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const autobrightness = IconData(
+    0xe947,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const autonio_niox = IconData(
+    0xe948,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const avalanche_avax = IconData(
+    0xe949,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const award = IconData(
+    0xe94a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const back_square = IconData(
+    0xe94b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward = IconData(
+    0xe94c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward_5_seconds = IconData(
+    0xe94d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward_10_seconds = IconData(
+    0xe94e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward_15_seconds = IconData(
+    0xe94f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward_item = IconData(
+    0xe950,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const backward_item_1 = IconData(
+    0xe951,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag = IconData(
+    0xe952,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_2 = IconData(
+    0xe953,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_cross = IconData(
+    0xe954,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_cross_1 = IconData(
+    0xe955,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_happy = IconData(
+    0xe956,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_tick = IconData(
+    0xe957,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_tick_2 = IconData(
+    0xe958,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bag_timer = IconData(
+    0xe959,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bank = IconData(
+    0xe95a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const barcode = IconData(
+    0xe95b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const battery_charging = IconData(
+    0xe95c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const battery_disable = IconData(
+    0xe95d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const battery_empty = IconData(
+    0xe95e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const battery_empty_1 = IconData(
+    0xe95f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const battery_full = IconData(
+    0xe960,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const be = IconData(
+    0xe961,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bezier = IconData(
+    0xe962,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bezier_1 = IconData(
+    0xe963,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bill = IconData(
+    0xe964,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const binance_coin_bnb = IconData(
+    0xe965,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const binance_usd_busd = IconData(
+    0xe966,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoin_btc = IconData(
+    0xe967,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoin_card = IconData(
+    0xe968,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoin_convert = IconData(
+    0xe969,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bitcoin_refresh = IconData(
+    0xe96a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blend = IconData(
+    0xe96b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blend_2 = IconData(
+    0xe96c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blogger = IconData(
+    0xe96d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bluetooth = IconData(
+    0xe96e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bluetooth_2 = IconData(
+    0xe96f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bluetooth_circle = IconData(
+    0xe970,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bluetooth_rectangle = IconData(
+    0xe971,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blur = IconData(
+    0xe972,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const blur_1 = IconData(
+    0xe973,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const book = IconData(
+    0xe974,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const book_1 = IconData(
+    0xe975,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmark = IconData(
+    0xe976,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bookmark_2 = IconData(
+    0xe977,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const book_saved = IconData(
+    0xe978,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const book_square = IconData(
+    0xe979,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bootsrap = IconData(
+    0xe97a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box = IconData(
+    0xe97b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_1 = IconData(
+    0xe97c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_2 = IconData(
+    0xe97d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_add = IconData(
+    0xe97e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_remove = IconData(
+    0xe97f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_search = IconData(
+    0xe980,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_tick = IconData(
+    0xe981,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const box_time = IconData(
+    0xe982,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const briefcase = IconData(
+    0xe983,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brifecase_cross = IconData(
+    0xe984,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brifecase_tick = IconData(
+    0xe985,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brifecase_timer = IconData(
+    0xe986,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const broom = IconData(
+    0xe987,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brush = IconData(
+    0xe988,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brush_1 = IconData(
+    0xe989,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brush_2 = IconData(
+    0xe98a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const brush_3 = IconData(
+    0xe98b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bubble = IconData(
+    0xe98c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bucket_circle = IconData(
+    0xe98d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bucket_circle_1 = IconData(
+    0xe98e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bucket_square = IconData(
+    0xe98f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bucket_square_1 = IconData(
+    0xe990,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Building = IconData(
+    0xe991,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const building_3 = IconData(
+    0xe992,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const building_4 = IconData(
+    0xe993,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const buildings = IconData(
+    0xe994,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const buildings_2 = IconData(
+    0xe995,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const buliding = IconData(
+    0xe996,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const bus = IconData(
+    0xe997,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const buy_crypto = IconData(
+    0xe998,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cake = IconData(
+    0xe999,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calculator = IconData(
+    0xe99a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar = IconData(
+    0xe99b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_1 = IconData(
+    0xe99c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_2 = IconData(
+    0xe99d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_add = IconData(
+    0xe99e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_circle = IconData(
+    0xe99f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_edit = IconData(
+    0xe9a0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_remove = IconData(
+    0xe9a1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_search = IconData(
+    0xe9a2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const calendar_tick = IconData(
+    0xe9a3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Call = IconData(
+    0xe9a4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_add = IconData(
+    0xe9a5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_calling = IconData(
+    0xe9a6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_incoming = IconData(
+    0xe9a7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_minus = IconData(
+    0xe9a8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_outgoing = IconData(
+    0xe9a9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_received = IconData(
+    0xe9aa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_remove = IconData(
+    0xe9ab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const call_slash = IconData(
+    0xe9ac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const camera = IconData(
+    0xe9ad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const camera_slash = IconData(
+    0xe9ae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candle = IconData(
+    0xe9af,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const candle_2 = IconData(
+    0xe9b0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const car = IconData(
+    0xe9b1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card = IconData(
+    0xe9b2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_add = IconData(
+    0xe9b3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cardano_ada = IconData(
+    0xe9b4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_coin = IconData(
+    0xe9b5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_edit = IconData(
+    0xe9b6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_pos = IconData(
+    0xe9b7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_receive = IconData(
+    0xe9b8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_remove = IconData(
+    0xe9b9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_remove_1 = IconData(
+    0xe9ba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cards = IconData(
+    0xe9bb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_send = IconData(
+    0xe9bc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_slash = IconData(
+    0xe9bd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_tick = IconData(
+    0xe9be,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const card_tick_1 = IconData(
+    0xe9bf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const category = IconData(
+    0xe9c0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const category_2 = IconData(
+    0xe9c1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cd = IconData(
+    0xe9c2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const celo_celo = IconData(
+    0xe9c3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const celsius_cel = IconData(
+    0xe9c4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chainlink_link = IconData(
+    0xe9c5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart = IconData(
+    0xe9c6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart_1 = IconData(
+    0xe9c7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart_2 = IconData(
+    0xe9c8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart_3 = IconData(
+    0xe9c9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart_21 = IconData(
+    0xe9ca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart_square = IconData(
+    0xe9cb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chart_success = IconData(
+    0xe9cc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const check = IconData(
+    0xe9cd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const chrome = IconData(
+    0xe9ce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const civic_cvc = IconData(
+    0xe9cf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clipboard = IconData(
+    0xe9d0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clipboard_close = IconData(
+    0xe9d1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clipboard_export = IconData(
+    0xe9d2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clipboard_import = IconData(
+    0xe9d3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clipboard_text = IconData(
+    0xe9d4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clipboard_tick = IconData(
+    0xe9d5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clock = IconData(
+    0xe9d6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const clock_1 = IconData(
+    0xe9d7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const close_circle = IconData(
+    0xe9d8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const close_square = IconData(
+    0xe9d9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud = IconData(
+    0xe9da,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_add = IconData(
+    0xe9db,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_change = IconData(
+    0xe9dc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_connection = IconData(
+    0xe9dd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_cross = IconData(
+    0xe9de,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_drizzle = IconData(
+    0xe9df,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_fog = IconData(
+    0xe9e0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_lightning = IconData(
+    0xe9e1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_minus = IconData(
+    0xe9e2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_notif = IconData(
+    0xe9e3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_plus = IconData(
+    0xe9e4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_remove = IconData(
+    0xe9e5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_snow = IconData(
+    0xe9e6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cloud_sunny = IconData(
+    0xe9e7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const code = IconData(
+    0xe9e8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const code_1 = IconData(
+    0xe9e9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const code_circle = IconData(
+    0xe9ea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coffee = IconData(
+    0xe9eb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coin = IconData(
+    0xe9ec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const coin_1 = IconData(
+    0xe9ed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colorfilter = IconData(
+    0xe9ee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colors_square = IconData(
+    0xe9ef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const colors_square_1 = IconData(
+    0xe9f0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const color_swatch = IconData(
+    0xe9f1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const command = IconData(
+    0xe9f2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const command_square = IconData(
+    0xe9f3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const component = IconData(
+    0xe9f4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const component_1 = IconData(
+    0xe9f5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const computing = IconData(
+    0xe9f6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const convert = IconData(
+    0xe9f7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const convert_3d_cube = IconData(
+    0xe9f8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const convertshape = IconData(
+    0xe9f9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const convertshape_2 = IconData(
+    0xe9fa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const copy = IconData(
+    0xe9fb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const copyright = IconData(
+    0xe9fc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const copy_success = IconData(
+    0xe9fd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const courthouse = IconData(
+    0xe9fe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cpu = IconData(
+    0xe9ff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cpu_charge = IconData(
+    0xea00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cpu_setting = IconData(
+    0xea01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const creative_commons = IconData(
+    0xea02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const crop = IconData(
+    0xea03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const crown = IconData(
+    0xea04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const crown_1 = IconData(
+    0xea05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const cup = IconData(
+    0xea06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dai_dai = IconData(
+    0xea07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const danger = IconData(
+    0xea08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dash_dash = IconData(
+    0xea09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const data = IconData(
+    0xea0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const data_2 = IconData(
+    0xea0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const decred_dcr = IconData(
+    0xea0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dent_dent = IconData(
+    0xea0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const designtools = IconData(
+    0xea0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const device_message = IconData(
+    0xea0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const devices = IconData(
+    0xea10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const devices_1 = IconData(
+    0xea11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const diagram = IconData(
+    0xea12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const diamonds = IconData(
+    0xea13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct = IconData(
+    0xea14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const directbox_default = IconData(
+    0xea15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const directbox_notif = IconData(
+    0xea16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const directbox_receive = IconData(
+    0xea17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const directbox_send = IconData(
+    0xea18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_down = IconData(
+    0xea19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_inbox = IconData(
+    0xea1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_left = IconData(
+    0xea1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_normal = IconData(
+    0xea1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_notification = IconData(
+    0xea1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_right = IconData(
+    0xea1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_send = IconData(
+    0xea1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const direct_up = IconData(
+    0xea20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const discount_circle = IconData(
+    0xea21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const discount_shape = IconData(
+    0xea22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const discover = IconData(
+    0xea23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const discover_1 = IconData(
+    0xea24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dislike = IconData(
+    0xea25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document = IconData(
+    0xea26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_1 = IconData(
+    0xea27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_cloud = IconData(
+    0xea28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_code = IconData(
+    0xea29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_code_2 = IconData(
+    0xea2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_copy = IconData(
+    0xea2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_download = IconData(
+    0xea2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_favorite = IconData(
+    0xea2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_filter = IconData(
+    0xea2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_forward = IconData(
+    0xea2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_like = IconData(
+    0xea30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_normal = IconData(
+    0xea31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_previous = IconData(
+    0xea32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_sketch = IconData(
+    0xea33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_text = IconData(
+    0xea34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_text_1 = IconData(
+    0xea35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const document_upload = IconData(
+    0xea36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollar_circle = IconData(
+    0xea37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dollar_square = IconData(
+    0xea38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dribbble = IconData(
+    0xea39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const driver = IconData(
+    0xea3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const driver_2 = IconData(
+    0xea3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const driver_refresh = IconData(
+    0xea3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const driving = IconData(
+    0xea3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const drop = IconData(
+    0xea3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const dropbox = IconData(
+    0xea3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const edit = IconData(
+    0xea40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const edit_2 = IconData(
+    0xea41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const educare_ekt = IconData(
+    0xea42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const electricity = IconData(
+    0xea43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element_1 = IconData(
+    0xea44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element_2 = IconData(
+    0xea45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element_3 = IconData(
+    0xea46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element_4 = IconData(
+    0xea47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element_equal = IconData(
+    0xea48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const element_plus = IconData(
+    0xea49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emercoin_emc = IconData(
+    0xea4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emoji_happy = IconData(
+    0xea4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emoji_normal = IconData(
+    0xea4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const emoji_sad = IconData(
+    0xea4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const empty_wallet = IconData(
+    0xea4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const empty_wallet_add = IconData(
+    0xea4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const empty_wallet_change = IconData(
+    0xea50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const empty_wallet_remove = IconData(
+    0xea51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const empty_wallet_tick = IconData(
+    0xea52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const empty_wallet_time = IconData(
+    0xea53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const enjin_coin_enj = IconData(
+    0xea54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eos_eos = IconData(
+    0xea55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eraser = IconData(
+    0xea56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eraser_1 = IconData(
+    0xea57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eraser_2 = IconData(
+    0xea58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ethereum_eth = IconData(
+    0xea59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ethereum_classic_etc = IconData(
+    0xea5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const export = IconData(
+    0xea5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const export_1 = IconData(
+    0xea5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const export_2 = IconData(
+    0xea5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const export_3 = IconData(
+    0xea5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const external_drive = IconData(
+    0xea5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eye = IconData(
+    0xea60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const eye_slash = IconData(
+    0xea61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const facebook = IconData(
+    0xea62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const fatrows = IconData(
+    0xea63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const favorite_chart = IconData(
+    0xea64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const figma = IconData(
+    0xea65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const figma_1 = IconData(
+    0xea66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter = IconData(
+    0xea67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter_add = IconData(
+    0xea68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter_edit = IconData(
+    0xea69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter_remove = IconData(
+    0xea6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter_search = IconData(
+    0xea6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter_square = IconData(
+    0xea6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const filter_tick = IconData(
+    0xea6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const finger_cricle = IconData(
+    0xea6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const finger_scan = IconData(
+    0xea6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const firstline = IconData(
+    0xea70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flag = IconData(
+    0xea71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flag_2 = IconData(
+    0xea72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash = IconData(
+    0xea73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash_1 = IconData(
+    0xea74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash_circle = IconData(
+    0xea75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash_circle_1 = IconData(
+    0xea76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash_circle_2 = IconData(
+    0xea77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const flash_slash = IconData(
+    0xea78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder = IconData(
+    0xea79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_2 = IconData(
+    0xea7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_add = IconData(
+    0xea7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_cloud = IconData(
+    0xea7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_connection = IconData(
+    0xea7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_cross = IconData(
+    0xea7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_favorite = IconData(
+    0xea7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_minus = IconData(
+    0xea80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const folder_open = IconData(
+    0xea81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const format_circle = IconData(
+    0xea82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const format_square = IconData(
+    0xea83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward = IconData(
+    0xea84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward_5_seconds = IconData(
+    0xea85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward_10_seconds = IconData(
+    0xea86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward_15_seconds = IconData(
+    0xea87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward_item = IconData(
+    0xea88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward_item_1 = IconData(
+    0xea89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const forward_square = IconData(
+    0xea8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame = IconData(
+    0xea8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_1 = IconData(
+    0xea8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_2 = IconData(
+    0xea8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_3 = IconData(
+    0xea8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_4 = IconData(
+    0xea8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_5 = IconData(
+    0xea90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_6 = IconData(
+    0xea91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const frame_7 = IconData(
+    0xea92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const framer = IconData(
+    0xea93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ftx_token_ftt = IconData(
+    0xea94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery = IconData(
+    0xea95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_add = IconData(
+    0xea96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_edit = IconData(
+    0xea97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_export = IconData(
+    0xea98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_favorite = IconData(
+    0xea99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_import = IconData(
+    0xea9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_remove = IconData(
+    0xea9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_slash = IconData(
+    0xea9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gallery_tick = IconData(
+    0xea9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const game = IconData(
+    0xea9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gameboy = IconData(
+    0xea9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gas_station = IconData(
+    0xeaa0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gemini = IconData(
+    0xeaa1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gemini_2 = IconData(
+    0xeaa2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ghost = IconData(
+    0xeaa3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gift = IconData(
+    0xeaa4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glass = IconData(
+    0xeaa5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const glass_1 = IconData(
+    0xeaa6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const global = IconData(
+    0xeaa7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const global_edit = IconData(
+    0xeaa8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const global_refresh = IconData(
+    0xeaa9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const global_search = IconData(
+    0xeaaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const google = IconData(
+    0xeaab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const google_1 = IconData(
+    0xeaac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const google_play = IconData(
+    0xeaad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gps = IconData(
+    0xeaae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const gps_slash = IconData(
+    0xeaaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grammerly = IconData(
+    0xeab0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const graph = IconData(
+    0xeab1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_1 = IconData(
+    0xeab2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_2 = IconData(
+    0xeab3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_3 = IconData(
+    0xeab4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_4 = IconData(
+    0xeab5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_5 = IconData(
+    0xeab6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_6 = IconData(
+    0xeab7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_7 = IconData(
+    0xeab8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_8 = IconData(
+    0xeab9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_9 = IconData(
+    0xeaba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_edit = IconData(
+    0xeabb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_eraser = IconData(
+    0xeabc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const grid_lock = IconData(
+    0xeabd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group = IconData(
+    0xeabe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_1 = IconData(
+    0xeabf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_2 = IconData(
+    0xeac0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_3 = IconData(
+    0xeac1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_4 = IconData(
+    0xeac2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_5 = IconData(
+    0xeac3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_6 = IconData(
+    0xeac4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_7 = IconData(
+    0xeac5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_8 = IconData(
+    0xeac6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_9 = IconData(
+    0xeac7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_10 = IconData(
+    0xeac8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const group_11 = IconData(
+    0xeac9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const happyemoji = IconData(
+    0xeaca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const harmony_one = IconData(
+    0xeacb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hashtag = IconData(
+    0xeacc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hashtag_1 = IconData(
+    0xeacd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hashtag_down = IconData(
+    0xeace,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hashtag_up = IconData(
+    0xeacf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headphone = IconData(
+    0xead0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const headphones = IconData(
+    0xead1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const health = IconData(
+    0xead2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart = IconData(
+    0xead3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_add = IconData(
+    0xead4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_circle = IconData(
+    0xead5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_edit = IconData(
+    0xead6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_remove = IconData(
+    0xead7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_search = IconData(
+    0xead8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_slash = IconData(
+    0xead9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const heart_tick = IconData(
+    0xeada,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hedera_hashgraph_hbar = IconData(
+    0xeadb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hex_hex = IconData(
+    0xeadc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy = IconData(
+    0xeadd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy_2 = IconData(
+    0xeade,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy_3 = IconData(
+    0xeadf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy_square = IconData(
+    0xeae0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy_square_2 = IconData(
+    0xeae1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hierarchy_square_3 = IconData(
+    0xeae2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home = IconData(
+    0xeae3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home_2 = IconData(
+    0xeae4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home_hashtag = IconData(
+    0xeae5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home_trend_down = IconData(
+    0xeae6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home_trend_up = IconData(
+    0xeae7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const home_wifi = IconData(
+    0xeae8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const hospital = IconData(
+    0xeae9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const house = IconData(
+    0xeaea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const house_2 = IconData(
+    0xeaeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const html_3 = IconData(
+    0xeaec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const html_5 = IconData(
+    0xeaed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const huobi_token_ht = IconData(
+    0xeaee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const icon_icx = IconData(
+    0xeaef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icon3dcube = IconData(
+    0xeaf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default = IconData(
+    0xeaf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icon3d_cube_scan = IconData(
+    0xeaf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default1 = IconData(
+    0xeaf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icon3d_rotate = IconData(
+    0xeaf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default2 = IconData(
+    0xeaf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icon3d_square = IconData(
+    0xeaf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default3 = IconData(
+    0xeaf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icon3square = IconData(
+    0xeaf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default4 = IconData(
+    0xeaf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icon24_support = IconData(
+    0xeaf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default5 = IconData(
+    0xeaf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconaave_aave = IconData(
+    0xeaf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default6 = IconData(
+    0xeaf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconactivity = IconData(
+    0xeaf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default7 = IconData(
+    0xeaf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconadd = IconData(
+    0xeaf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default8 = IconData(
+    0xeaf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconadd_circle = IconData(
+    0xeaf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default9 = IconData(
+    0xeaf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconadditem = IconData(
+    0xeafa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default10 = IconData(
+    0xeafa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconadd_square = IconData(
+    0xeafb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default11 = IconData(
+    0xeafb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconairdrop = IconData(
+    0xeafc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default12 = IconData(
+    0xeafc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconairplane = IconData(
+    0xeafd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default13 = IconData(
+    0xeafd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconairplane_square = IconData(
+    0xeafe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default14 = IconData(
+    0xeafe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconairpod = IconData(
+    0xeaff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default15 = IconData(
+    0xeaff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconairpods = IconData(
+    0xeb00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default16 = IconData(
+    0xeb00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconalarm = IconData(
+    0xeb01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default17 = IconData(
+    0xeb01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconalign_bottom = IconData(
+    0xeb02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default18 = IconData(
+    0xeb02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconalign_horizontally = IconData(
+    0xeb03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default19 = IconData(
+    0xeb03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconalign_left = IconData(
+    0xeb04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default20 = IconData(
+    0xeb04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconalign_right = IconData(
+    0xeb05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default21 = IconData(
+    0xeb05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconalign_vertically = IconData(
+    0xeb06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default22 = IconData(
+    0xeb06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconandroid = IconData(
+    0xeb07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default23 = IconData(
+    0xeb07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconankr_ankr = IconData(
+    0xeb08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default24 = IconData(
+    0xeb08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconapple = IconData(
+    0xeb09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default25 = IconData(
+    0xeb09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconaquarius = IconData(
+    0xeb0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default26 = IconData(
+    0xeb0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive = IconData(
+    0xeb0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default27 = IconData(
+    0xeb0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive1 = IconData(
+    0xeb0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_1 = IconData(
+    0xeb0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive_add = IconData(
+    0xeb0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default28 = IconData(
+    0xeb0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive_book = IconData(
+    0xeb0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default29 = IconData(
+    0xeb0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive_minus = IconData(
+    0xeb0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default30 = IconData(
+    0xeb0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive_slash = IconData(
+    0xeb10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default31 = IconData(
+    0xeb10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarchive_tick = IconData(
+    0xeb11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default32 = IconData(
+    0xeb11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrange_circle = IconData(
+    0xeb12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default33 = IconData(
+    0xeb12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrange_circle_2 = IconData(
+    0xeb13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default34 = IconData(
+    0xeb13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrange_square = IconData(
+    0xeb14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default35 = IconData(
+    0xeb14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrange_square_2 = IconData(
+    0xeb15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default36 = IconData(
+    0xeb15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow = IconData(
+    0xeb16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default37 = IconData(
+    0xeb16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_2 = IconData(
+    0xeb17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default38 = IconData(
+    0xeb17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_3 = IconData(
+    0xeb18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default39 = IconData(
+    0xeb18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_bottom = IconData(
+    0xeb19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default40 = IconData(
+    0xeb19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_circle_down = IconData(
+    0xeb1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default41 = IconData(
+    0xeb1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_circle_left = IconData(
+    0xeb1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default42 = IconData(
+    0xeb1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_circle_right = IconData(
+    0xeb1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default43 = IconData(
+    0xeb1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_down = IconData(
+    0xeb1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default44 = IconData(
+    0xeb1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_down1 = IconData(
+    0xeb1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_11 = IconData(
+    0xeb1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_down2 = IconData(
+    0xeb1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_2 = IconData(
+    0xeb1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_left = IconData(
+    0xeb20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default45 = IconData(
+    0xeb20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_left1 = IconData(
+    0xeb21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_12 = IconData(
+    0xeb21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_left2 = IconData(
+    0xeb22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_21 = IconData(
+    0xeb22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_left3 = IconData(
+    0xeb23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_3 = IconData(
+    0xeb23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_right = IconData(
+    0xeb24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default46 = IconData(
+    0xeb24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_right1 = IconData(
+    0xeb25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_13 = IconData(
+    0xeb25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_right2 = IconData(
+    0xeb26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_22 = IconData(
+    0xeb26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_right3 = IconData(
+    0xeb27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_31 = IconData(
+    0xeb27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_square = IconData(
+    0xeb28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default47 = IconData(
+    0xeb28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_square_down = IconData(
+    0xeb29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default48 = IconData(
+    0xeb29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_square_left = IconData(
+    0xeb2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default49 = IconData(
+    0xeb2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_square_right = IconData(
+    0xeb2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default50 = IconData(
+    0xeb2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_square_up = IconData(
+    0xeb2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default51 = IconData(
+    0xeb2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_swap_horizontal = IconData(
+    0xeb2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default52 = IconData(
+    0xeb2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_up = IconData(
+    0xeb2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default53 = IconData(
+    0xeb2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_up1 = IconData(
+    0xeb2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_14 = IconData(
+    0xeb2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_up2 = IconData(
+    0xeb30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_23 = IconData(
+    0xeb30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconarrow_up3 = IconData(
+    0xeb31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_32 = IconData(
+    0xeb31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconattach_circle = IconData(
+    0xeb32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default54 = IconData(
+    0xeb32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconattach_square = IconData(
+    0xeb33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default55 = IconData(
+    0xeb33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconaudio_square = IconData(
+    0xeb34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default56 = IconData(
+    0xeb34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconaugur_rep = IconData(
+    0xeb35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default57 = IconData(
+    0xeb35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconautobrightness = IconData(
+    0xeb36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default58 = IconData(
+    0xeb36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconautonio_niox = IconData(
+    0xeb37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default59 = IconData(
+    0xeb37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconavalanche_avax = IconData(
+    0xeb38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default60 = IconData(
+    0xeb38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconaward = IconData(
+    0xeb39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default61 = IconData(
+    0xeb39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconback_square = IconData(
+    0xeb3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default62 = IconData(
+    0xeb3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbackward = IconData(
+    0xeb3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default63 = IconData(
+    0xeb3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbackward_5_seconds = IconData(
+    0xeb3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default64 = IconData(
+    0xeb3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbackward_10_seconds = IconData(
+    0xeb3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default65 = IconData(
+    0xeb3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbackward_15_seconds = IconData(
+    0xeb3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default66 = IconData(
+    0xeb3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbackward_item = IconData(
+    0xeb3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default67 = IconData(
+    0xeb3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbackward_item1 = IconData(
+    0xeb40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_15 = IconData(
+    0xeb40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag = IconData(
+    0xeb41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default68 = IconData(
+    0xeb41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_2 = IconData(
+    0xeb42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default69 = IconData(
+    0xeb42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_cross = IconData(
+    0xeb43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default70 = IconData(
+    0xeb43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_cross1 = IconData(
+    0xeb44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_16 = IconData(
+    0xeb44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_happy = IconData(
+    0xeb45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default71 = IconData(
+    0xeb45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_tick = IconData(
+    0xeb46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default72 = IconData(
+    0xeb46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_tick_2 = IconData(
+    0xeb47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default73 = IconData(
+    0xeb47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbag_timer = IconData(
+    0xeb48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default74 = IconData(
+    0xeb48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbank = IconData(
+    0xeb49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default75 = IconData(
+    0xeb49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbarcode = IconData(
+    0xeb4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default76 = IconData(
+    0xeb4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbattery_2 = IconData(
+    0xeb4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default77 = IconData(
+    0xeb4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbattery_charging = IconData(
+    0xeb4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default78 = IconData(
+    0xeb4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbattery_disable = IconData(
+    0xeb4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default79 = IconData(
+    0xeb4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbattery_empty = IconData(
+    0xeb4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default80 = IconData(
+    0xeb4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbattery_empty1 = IconData(
+    0xeb4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_17 = IconData(
+    0xeb4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbattery_full = IconData(
+    0xeb50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default81 = IconData(
+    0xeb50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbe = IconData(
+    0xeb51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default82 = IconData(
+    0xeb51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbezier = IconData(
+    0xeb52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default83 = IconData(
+    0xeb52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbezier1 = IconData(
+    0xeb53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_18 = IconData(
+    0xeb53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbill = IconData(
+    0xeb54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default84 = IconData(
+    0xeb54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbinance_coin_bnb = IconData(
+    0xeb55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default85 = IconData(
+    0xeb55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbinance_usd_busd = IconData(
+    0xeb56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default86 = IconData(
+    0xeb56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbitcoin_btc = IconData(
+    0xeb57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default87 = IconData(
+    0xeb57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbitcoin_card = IconData(
+    0xeb58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default88 = IconData(
+    0xeb58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbitcoin_convert = IconData(
+    0xeb59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default89 = IconData(
+    0xeb59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbitcoin_refresh = IconData(
+    0xeb5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default90 = IconData(
+    0xeb5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconblend = IconData(
+    0xeb5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default91 = IconData(
+    0xeb5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconblend_2 = IconData(
+    0xeb5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default92 = IconData(
+    0xeb5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconblogger = IconData(
+    0xeb5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default93 = IconData(
+    0xeb5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbluetooth = IconData(
+    0xeb5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default94 = IconData(
+    0xeb5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbluetooth_2 = IconData(
+    0xeb5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default95 = IconData(
+    0xeb5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbluetooth_circle = IconData(
+    0xeb60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default96 = IconData(
+    0xeb60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbluetooth_rectangle = IconData(
+    0xeb61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default97 = IconData(
+    0xeb61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconblur = IconData(
+    0xeb62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default98 = IconData(
+    0xeb62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconblur1 = IconData(
+    0xeb63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_19 = IconData(
+    0xeb63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbook = IconData(
+    0xeb64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default99 = IconData(
+    0xeb64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbook1 = IconData(
+    0xeb65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_110 = IconData(
+    0xeb65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbookmark = IconData(
+    0xeb66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default100 = IconData(
+    0xeb66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbookmark_2 = IconData(
+    0xeb67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default101 = IconData(
+    0xeb67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbook_saved = IconData(
+    0xeb68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default102 = IconData(
+    0xeb68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbook_square = IconData(
+    0xeb69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default103 = IconData(
+    0xeb69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbootsrap = IconData(
+    0xeb6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default104 = IconData(
+    0xeb6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox = IconData(
+    0xeb6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default105 = IconData(
+    0xeb6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox1 = IconData(
+    0xeb6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_111 = IconData(
+    0xeb6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox_2 = IconData(
+    0xeb6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default106 = IconData(
+    0xeb6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox_add = IconData(
+    0xeb6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default107 = IconData(
+    0xeb6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox_remove = IconData(
+    0xeb6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default108 = IconData(
+    0xeb6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox_search = IconData(
+    0xeb70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default109 = IconData(
+    0xeb70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox_tick = IconData(
+    0xeb71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default110 = IconData(
+    0xeb71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbox_time = IconData(
+    0xeb72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default111 = IconData(
+    0xeb72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbriefcase = IconData(
+    0xeb73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default112 = IconData(
+    0xeb73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrifecase_cross = IconData(
+    0xeb74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default113 = IconData(
+    0xeb74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrifecase_tick = IconData(
+    0xeb75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default114 = IconData(
+    0xeb75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrifecase_timer = IconData(
+    0xeb76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default115 = IconData(
+    0xeb76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbroom = IconData(
+    0xeb77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default116 = IconData(
+    0xeb77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrush = IconData(
+    0xeb78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default117 = IconData(
+    0xeb78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrush1 = IconData(
+    0xeb79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_112 = IconData(
+    0xeb79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrush2 = IconData(
+    0xeb7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_24 = IconData(
+    0xeb7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbrush3 = IconData(
+    0xeb7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_33 = IconData(
+    0xeb7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbubble = IconData(
+    0xeb7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default118 = IconData(
+    0xeb7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbucket_circle = IconData(
+    0xeb7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default119 = IconData(
+    0xeb7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbucket_circle1 = IconData(
+    0xeb7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_113 = IconData(
+    0xeb7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbucket_square = IconData(
+    0xeb7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default120 = IconData(
+    0xeb7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbucket_square1 = IconData(
+    0xeb80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_114 = IconData(
+    0xeb80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuilding = IconData(
+    0xeb81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default121 = IconData(
+    0xeb81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuilding_3 = IconData(
+    0xeb82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default122 = IconData(
+    0xeb82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuilding_4 = IconData(
+    0xeb83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default123 = IconData(
+    0xeb83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuildings = IconData(
+    0xeb84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default124 = IconData(
+    0xeb84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuildings_2 = IconData(
+    0xeb85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default125 = IconData(
+    0xeb85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuliding = IconData(
+    0xeb86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default126 = IconData(
+    0xeb86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbus = IconData(
+    0xeb87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default127 = IconData(
+    0xeb87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconbuy_crypto = IconData(
+    0xeb88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default128 = IconData(
+    0xeb88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcake = IconData(
+    0xeb89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default129 = IconData(
+    0xeb89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalculator = IconData(
+    0xeb8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default130 = IconData(
+    0xeb8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar = IconData(
+    0xeb8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default131 = IconData(
+    0xeb8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar1 = IconData(
+    0xeb8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_115 = IconData(
+    0xeb8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_2 = IconData(
+    0xeb8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default132 = IconData(
+    0xeb8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_add = IconData(
+    0xeb8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default133 = IconData(
+    0xeb8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_circle = IconData(
+    0xeb8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default134 = IconData(
+    0xeb8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_edit = IconData(
+    0xeb90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default135 = IconData(
+    0xeb90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_remove = IconData(
+    0xeb91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default136 = IconData(
+    0xeb91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_search = IconData(
+    0xeb92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default137 = IconData(
+    0xeb92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcalendar_tick = IconData(
+    0xeb93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default138 = IconData(
+    0xeb93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall = IconData(
+    0xeb94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default139 = IconData(
+    0xeb94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_add = IconData(
+    0xeb95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default140 = IconData(
+    0xeb95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_calling = IconData(
+    0xeb96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default141 = IconData(
+    0xeb96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_incoming = IconData(
+    0xeb97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default142 = IconData(
+    0xeb97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_minus = IconData(
+    0xeb98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default143 = IconData(
+    0xeb98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_outgoing = IconData(
+    0xeb99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default144 = IconData(
+    0xeb99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_received = IconData(
+    0xeb9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default145 = IconData(
+    0xeb9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_remove = IconData(
+    0xeb9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default146 = IconData(
+    0xeb9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcall_slash = IconData(
+    0xeb9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default147 = IconData(
+    0xeb9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcamera = IconData(
+    0xeb9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default148 = IconData(
+    0xeb9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcamera_slash = IconData(
+    0xeb9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default149 = IconData(
+    0xeb9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcandle = IconData(
+    0xeb9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default150 = IconData(
+    0xeb9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcandle_2 = IconData(
+    0xeba0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default151 = IconData(
+    0xeba0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcar = IconData(
+    0xeba1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default152 = IconData(
+    0xeba1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard = IconData(
+    0xeba2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default153 = IconData(
+    0xeba2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_add = IconData(
+    0xeba3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default154 = IconData(
+    0xeba3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcardano_ada = IconData(
+    0xeba4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default155 = IconData(
+    0xeba4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_coin = IconData(
+    0xeba5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default156 = IconData(
+    0xeba5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_edit = IconData(
+    0xeba6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default157 = IconData(
+    0xeba6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_pos = IconData(
+    0xeba7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default158 = IconData(
+    0xeba7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_receive = IconData(
+    0xeba8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default159 = IconData(
+    0xeba8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_remove = IconData(
+    0xeba9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default160 = IconData(
+    0xeba9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_remove1 = IconData(
+    0xebaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_116 = IconData(
+    0xebaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcards = IconData(
+    0xebab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default161 = IconData(
+    0xebab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_send = IconData(
+    0xebac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default162 = IconData(
+    0xebac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_slash = IconData(
+    0xebad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default163 = IconData(
+    0xebad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_tick = IconData(
+    0xebae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default164 = IconData(
+    0xebae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcard_tick1 = IconData(
+    0xebaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_117 = IconData(
+    0xebaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcategory = IconData(
+    0xebb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default165 = IconData(
+    0xebb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcategory_2 = IconData(
+    0xebb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default166 = IconData(
+    0xebb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcd = IconData(
+    0xebb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default167 = IconData(
+    0xebb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcelo_celo = IconData(
+    0xebb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default168 = IconData(
+    0xebb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcelsius_cel_ = IconData(
+    0xebb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default169 = IconData(
+    0xebb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchainlink_link = IconData(
+    0xebb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default170 = IconData(
+    0xebb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart = IconData(
+    0xebb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default171 = IconData(
+    0xebb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart1 = IconData(
+    0xebb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_118 = IconData(
+    0xebb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart2 = IconData(
+    0xebb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_25 = IconData(
+    0xebb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart3 = IconData(
+    0xebb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_34 = IconData(
+    0xebb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart_2 = IconData(
+    0xebba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default172 = IconData(
+    0xebba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart_square = IconData(
+    0xebbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default173 = IconData(
+    0xebbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchart_success = IconData(
+    0xebbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default174 = IconData(
+    0xebbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcheck = IconData(
+    0xebbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default175 = IconData(
+    0xebbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconchrome = IconData(
+    0xebbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default176 = IconData(
+    0xebbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcivic_cvc = IconData(
+    0xebbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default177 = IconData(
+    0xebbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclipboard = IconData(
+    0xebc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default178 = IconData(
+    0xebc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclipboard_close = IconData(
+    0xebc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default179 = IconData(
+    0xebc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclipboard_export = IconData(
+    0xebc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default180 = IconData(
+    0xebc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclipboard_import = IconData(
+    0xebc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default181 = IconData(
+    0xebc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclipboard_text = IconData(
+    0xebc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default182 = IconData(
+    0xebc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclipboard_tick = IconData(
+    0xebc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default183 = IconData(
+    0xebc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclock = IconData(
+    0xebc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default184 = IconData(
+    0xebc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclock1 = IconData(
+    0xebc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_119 = IconData(
+    0xebc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclose_circle = IconData(
+    0xebc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default185 = IconData(
+    0xebc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconclose_square = IconData(
+    0xebc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default186 = IconData(
+    0xebc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud = IconData(
+    0xebca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default187 = IconData(
+    0xebca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_add = IconData(
+    0xebcb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default188 = IconData(
+    0xebcb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_change = IconData(
+    0xebcc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default189 = IconData(
+    0xebcc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_connection = IconData(
+    0xebcd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default190 = IconData(
+    0xebcd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_cross = IconData(
+    0xebce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default191 = IconData(
+    0xebce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_drizzle = IconData(
+    0xebcf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default192 = IconData(
+    0xebcf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_fog = IconData(
+    0xebd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default193 = IconData(
+    0xebd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_lightning = IconData(
+    0xebd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default194 = IconData(
+    0xebd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_minus = IconData(
+    0xebd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default195 = IconData(
+    0xebd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_notif = IconData(
+    0xebd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default196 = IconData(
+    0xebd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_plus = IconData(
+    0xebd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default197 = IconData(
+    0xebd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_remove = IconData(
+    0xebd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default198 = IconData(
+    0xebd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_snow = IconData(
+    0xebd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default199 = IconData(
+    0xebd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcloud_sunny = IconData(
+    0xebd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default200 = IconData(
+    0xebd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcode = IconData(
+    0xebd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default201 = IconData(
+    0xebd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcode1 = IconData(
+    0xebd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_120 = IconData(
+    0xebd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcode_circle = IconData(
+    0xebda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default202 = IconData(
+    0xebda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcoffee = IconData(
+    0xebdb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default203 = IconData(
+    0xebdb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcoin = IconData(
+    0xebdc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default204 = IconData(
+    0xebdc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcoin1 = IconData(
+    0xebdd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_121 = IconData(
+    0xebdd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcolorfilter = IconData(
+    0xebde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default205 = IconData(
+    0xebde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcolors_square = IconData(
+    0xebdf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default206 = IconData(
+    0xebdf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcolors_square1 = IconData(
+    0xebe0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_122 = IconData(
+    0xebe0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcolor_swatch = IconData(
+    0xebe1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default207 = IconData(
+    0xebe1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcommand = IconData(
+    0xebe2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default208 = IconData(
+    0xebe2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcommand_square = IconData(
+    0xebe3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default209 = IconData(
+    0xebe3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcomponent = IconData(
+    0xebe4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default210 = IconData(
+    0xebe4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcomponent1 = IconData(
+    0xebe5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_123 = IconData(
+    0xebe5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcomputing = IconData(
+    0xebe6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default211 = IconData(
+    0xebe6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconconvert = IconData(
+    0xebe7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default212 = IconData(
+    0xebe7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconconvert_3d_cube = IconData(
+    0xebe8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default213 = IconData(
+    0xebe8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconconvertshape = IconData(
+    0xebe9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default214 = IconData(
+    0xebe9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconconvertshape_2 = IconData(
+    0xebea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default215 = IconData(
+    0xebea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcopy = IconData(
+    0xebeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default216 = IconData(
+    0xebeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcopyright = IconData(
+    0xebec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default217 = IconData(
+    0xebec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcopy_success = IconData(
+    0xebed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default218 = IconData(
+    0xebed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcourthouse = IconData(
+    0xebee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default219 = IconData(
+    0xebee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcpu = IconData(
+    0xebef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default220 = IconData(
+    0xebef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcpu_charge = IconData(
+    0xebf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default221 = IconData(
+    0xebf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcpu_setting = IconData(
+    0xebf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default222 = IconData(
+    0xebf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcreative_commons = IconData(
+    0xebf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default223 = IconData(
+    0xebf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcrop = IconData(
+    0xebf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default224 = IconData(
+    0xebf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcrown = IconData(
+    0xebf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default225 = IconData(
+    0xebf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcrown1 = IconData(
+    0xebf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_124 = IconData(
+    0xebf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconcup = IconData(
+    0xebf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default226 = IconData(
+    0xebf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondai_dai = IconData(
+    0xebf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default227 = IconData(
+    0xebf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondanger = IconData(
+    0xebf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default228 = IconData(
+    0xebf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondash_dash = IconData(
+    0xebf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default229 = IconData(
+    0xebf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondata = IconData(
+    0xebfa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default230 = IconData(
+    0xebfa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondata_2 = IconData(
+    0xebfb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default231 = IconData(
+    0xebfb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondecred_dcr = IconData(
+    0xebfc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default232 = IconData(
+    0xebfc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondent_dent = IconData(
+    0xebfd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default233 = IconData(
+    0xebfd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondesigntools = IconData(
+    0xebfe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default234 = IconData(
+    0xebfe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondevice_message = IconData(
+    0xebff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default235 = IconData(
+    0xebff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondevices = IconData(
+    0xec00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default236 = IconData(
+    0xec00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondevices1 = IconData(
+    0xec01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_125 = IconData(
+    0xec01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondiagram = IconData(
+    0xec02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default237 = IconData(
+    0xec02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondiamonds = IconData(
+    0xec03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default238 = IconData(
+    0xec03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect = IconData(
+    0xec04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default239 = IconData(
+    0xec04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirectbox_default = IconData(
+    0xec05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default240 = IconData(
+    0xec05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirectbox_notif = IconData(
+    0xec06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default241 = IconData(
+    0xec06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirectbox_receive = IconData(
+    0xec07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default242 = IconData(
+    0xec07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirectbox_send = IconData(
+    0xec08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default243 = IconData(
+    0xec08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_down = IconData(
+    0xec09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default244 = IconData(
+    0xec09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_inbox = IconData(
+    0xec0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default245 = IconData(
+    0xec0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_left = IconData(
+    0xec0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default246 = IconData(
+    0xec0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_normal = IconData(
+    0xec0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default247 = IconData(
+    0xec0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_notification = IconData(
+    0xec0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default248 = IconData(
+    0xec0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_right = IconData(
+    0xec0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default249 = IconData(
+    0xec0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_send = IconData(
+    0xec0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default250 = IconData(
+    0xec0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondirect_up = IconData(
+    0xec10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default251 = IconData(
+    0xec10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondiscount_circle = IconData(
+    0xec11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default252 = IconData(
+    0xec11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondiscount_shape = IconData(
+    0xec12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default253 = IconData(
+    0xec12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondiscover = IconData(
+    0xec13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default254 = IconData(
+    0xec13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondiscover1 = IconData(
+    0xec14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_126 = IconData(
+    0xec14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondislike = IconData(
+    0xec15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default255 = IconData(
+    0xec15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument = IconData(
+    0xec16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default256 = IconData(
+    0xec16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument1 = IconData(
+    0xec17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_127 = IconData(
+    0xec17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_cloud = IconData(
+    0xec18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default257 = IconData(
+    0xec18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_code = IconData(
+    0xec19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default258 = IconData(
+    0xec19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_code_2 = IconData(
+    0xec1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default259 = IconData(
+    0xec1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_copy = IconData(
+    0xec1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default260 = IconData(
+    0xec1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_download = IconData(
+    0xec1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default261 = IconData(
+    0xec1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_favorite = IconData(
+    0xec1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default262 = IconData(
+    0xec1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_filter = IconData(
+    0xec1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default263 = IconData(
+    0xec1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_forward = IconData(
+    0xec1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default264 = IconData(
+    0xec1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_like = IconData(
+    0xec20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default265 = IconData(
+    0xec20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_previous = IconData(
+    0xec21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default266 = IconData(
+    0xec21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_sketch = IconData(
+    0xec22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default267 = IconData(
+    0xec22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_text = IconData(
+    0xec23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default268 = IconData(
+    0xec23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_text1 = IconData(
+    0xec24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_128 = IconData(
+    0xec24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondocument_upload = IconData(
+    0xec25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default269 = IconData(
+    0xec25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondollar_circle = IconData(
+    0xec26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default270 = IconData(
+    0xec26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondollar_square = IconData(
+    0xec27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default271 = IconData(
+    0xec27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondribbble = IconData(
+    0xec28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default272 = IconData(
+    0xec28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondriver = IconData(
+    0xec29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default273 = IconData(
+    0xec29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondriver_2 = IconData(
+    0xec2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default274 = IconData(
+    0xec2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondriver_refresh = IconData(
+    0xec2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default275 = IconData(
+    0xec2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondriving = IconData(
+    0xec2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default276 = IconData(
+    0xec2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondrop = IconData(
+    0xec2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default277 = IconData(
+    0xec2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icondropbox = IconData(
+    0xec2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default278 = IconData(
+    0xec2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconedit = IconData(
+    0xec2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default279 = IconData(
+    0xec2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconedit_2 = IconData(
+    0xec30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default280 = IconData(
+    0xec30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeducare_ekt = IconData(
+    0xec31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default281 = IconData(
+    0xec31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelectricity = IconData(
+    0xec32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default282 = IconData(
+    0xec32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelement_1 = IconData(
+    0xec33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default283 = IconData(
+    0xec33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelement_2 = IconData(
+    0xec34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default284 = IconData(
+    0xec34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelement_3 = IconData(
+    0xec35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default285 = IconData(
+    0xec35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelement_4 = IconData(
+    0xec36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default286 = IconData(
+    0xec36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelement_equal = IconData(
+    0xec37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default287 = IconData(
+    0xec37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconelement_plus = IconData(
+    0xec38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default288 = IconData(
+    0xec38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconemercoin_emc = IconData(
+    0xec39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default289 = IconData(
+    0xec39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconemoji_happy = IconData(
+    0xec3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default290 = IconData(
+    0xec3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconemoji_normal = IconData(
+    0xec3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default291 = IconData(
+    0xec3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconemoji_sad = IconData(
+    0xec3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default292 = IconData(
+    0xec3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconempty_wallet = IconData(
+    0xec3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default293 = IconData(
+    0xec3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconempty_wallet_add = IconData(
+    0xec3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default294 = IconData(
+    0xec3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconempty_wallet_change = IconData(
+    0xec3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default295 = IconData(
+    0xec3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconempty_wallet_remove = IconData(
+    0xec40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default296 = IconData(
+    0xec40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconempty_wallet_tick = IconData(
+    0xec41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default297 = IconData(
+    0xec41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconempty_wallet_time = IconData(
+    0xec42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default298 = IconData(
+    0xec42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconenjin_coin_enj = IconData(
+    0xec43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default299 = IconData(
+    0xec43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeos_eos = IconData(
+    0xec44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default300 = IconData(
+    0xec44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeraser = IconData(
+    0xec45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default301 = IconData(
+    0xec45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeraser1 = IconData(
+    0xec46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_129 = IconData(
+    0xec46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeraser2 = IconData(
+    0xec47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_26 = IconData(
+    0xec47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconethereum_eth = IconData(
+    0xec48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default302 = IconData(
+    0xec48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconethereum_classic_etc = IconData(
+    0xec49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default303 = IconData(
+    0xec49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconexport = IconData(
+    0xec4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default304 = IconData(
+    0xec4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconexport1 = IconData(
+    0xec4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_130 = IconData(
+    0xec4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconexport2 = IconData(
+    0xec4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_27 = IconData(
+    0xec4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconexport3 = IconData(
+    0xec4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_35 = IconData(
+    0xec4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconexternal_drive = IconData(
+    0xec4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default305 = IconData(
+    0xec4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeye = IconData(
+    0xec4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default306 = IconData(
+    0xec4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconeye_slash = IconData(
+    0xec50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default307 = IconData(
+    0xec50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfacebook = IconData(
+    0xec51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default308 = IconData(
+    0xec51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfatrows = IconData(
+    0xec52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default309 = IconData(
+    0xec52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfavorite_chart = IconData(
+    0xec53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default310 = IconData(
+    0xec53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfigma = IconData(
+    0xec54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default311 = IconData(
+    0xec54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfigma1 = IconData(
+    0xec55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_131 = IconData(
+    0xec55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter = IconData(
+    0xec56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default312 = IconData(
+    0xec56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter_add = IconData(
+    0xec57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default313 = IconData(
+    0xec57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter_edit = IconData(
+    0xec58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default314 = IconData(
+    0xec58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter_remove = IconData(
+    0xec59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default315 = IconData(
+    0xec59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter_search = IconData(
+    0xec5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default316 = IconData(
+    0xec5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter_square = IconData(
+    0xec5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default317 = IconData(
+    0xec5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfilter_tick = IconData(
+    0xec5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default318 = IconData(
+    0xec5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfinger_cricle = IconData(
+    0xec5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default319 = IconData(
+    0xec5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfinger_scan = IconData(
+    0xec5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default320 = IconData(
+    0xec5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfirstline = IconData(
+    0xec5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default321 = IconData(
+    0xec5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflag = IconData(
+    0xec60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default322 = IconData(
+    0xec60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflag_2 = IconData(
+    0xec61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default323 = IconData(
+    0xec61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflash = IconData(
+    0xec62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default324 = IconData(
+    0xec62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflash1 = IconData(
+    0xec63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_132 = IconData(
+    0xec63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflash_circle = IconData(
+    0xec64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default325 = IconData(
+    0xec64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflash_circle1 = IconData(
+    0xec65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_133 = IconData(
+    0xec65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflash_circle2 = IconData(
+    0xec66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_28 = IconData(
+    0xec66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconflash_slash = IconData(
+    0xec67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default326 = IconData(
+    0xec67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder = IconData(
+    0xec68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default327 = IconData(
+    0xec68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_2 = IconData(
+    0xec69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default328 = IconData(
+    0xec69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_add = IconData(
+    0xec6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default329 = IconData(
+    0xec6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_cloud = IconData(
+    0xec6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default330 = IconData(
+    0xec6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_connection = IconData(
+    0xec6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default331 = IconData(
+    0xec6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_cross = IconData(
+    0xec6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default332 = IconData(
+    0xec6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_favorite = IconData(
+    0xec6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default333 = IconData(
+    0xec6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_minus = IconData(
+    0xec6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default334 = IconData(
+    0xec6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconfolder_open = IconData(
+    0xec70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default335 = IconData(
+    0xec70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconformat_circle = IconData(
+    0xec71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default336 = IconData(
+    0xec71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconformat_square = IconData(
+    0xec72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default337 = IconData(
+    0xec72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward = IconData(
+    0xec73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default338 = IconData(
+    0xec73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward_5_seconds = IconData(
+    0xec74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default339 = IconData(
+    0xec74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward_10_seconds = IconData(
+    0xec75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default340 = IconData(
+    0xec75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward_15_seconds = IconData(
+    0xec76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default341 = IconData(
+    0xec76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward_item = IconData(
+    0xec77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default342 = IconData(
+    0xec77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward_item1 = IconData(
+    0xec78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_134 = IconData(
+    0xec78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconforward_square = IconData(
+    0xec79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default343 = IconData(
+    0xec79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe = IconData(
+    0xec7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default344 = IconData(
+    0xec7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe1 = IconData(
+    0xec7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_135 = IconData(
+    0xec7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe2 = IconData(
+    0xec7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_29 = IconData(
+    0xec7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe3 = IconData(
+    0xec7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_36 = IconData(
+    0xec7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe4 = IconData(
+    0xec7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_4 = IconData(
+    0xec7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe5 = IconData(
+    0xec7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_5 = IconData(
+    0xec7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe6 = IconData(
+    0xec80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_6 = IconData(
+    0xec80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframe7 = IconData(
+    0xec81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_7 = IconData(
+    0xec81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconframer = IconData(
+    0xec82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default345 = IconData(
+    0xec82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconftx_token_ftt = IconData(
+    0xec83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default346 = IconData(
+    0xec83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery = IconData(
+    0xec84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default347 = IconData(
+    0xec84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_add = IconData(
+    0xec85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default348 = IconData(
+    0xec85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_edit = IconData(
+    0xec86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default349 = IconData(
+    0xec86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_export = IconData(
+    0xec87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default350 = IconData(
+    0xec87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_favorite = IconData(
+    0xec88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default351 = IconData(
+    0xec88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_import = IconData(
+    0xec89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default352 = IconData(
+    0xec89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_remove = IconData(
+    0xec8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default353 = IconData(
+    0xec8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_slash = IconData(
+    0xec8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default354 = IconData(
+    0xec8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongallery_tick = IconData(
+    0xec8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default355 = IconData(
+    0xec8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongame = IconData(
+    0xec8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default356 = IconData(
+    0xec8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongameboy = IconData(
+    0xec8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default357 = IconData(
+    0xec8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongas_station = IconData(
+    0xec8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default358 = IconData(
+    0xec8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongemini = IconData(
+    0xec90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default359 = IconData(
+    0xec90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongemini_2 = IconData(
+    0xec91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default360 = IconData(
+    0xec91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconghost = IconData(
+    0xec92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default361 = IconData(
+    0xec92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongift = IconData(
+    0xec93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default362 = IconData(
+    0xec93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconglass = IconData(
+    0xec94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default363 = IconData(
+    0xec94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconglass1 = IconData(
+    0xec95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_136 = IconData(
+    0xec95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconglobal = IconData(
+    0xec96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default364 = IconData(
+    0xec96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconglobal_edit = IconData(
+    0xec97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default365 = IconData(
+    0xec97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconglobal_refresh = IconData(
+    0xec98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default366 = IconData(
+    0xec98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconglobal_search = IconData(
+    0xec99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default367 = IconData(
+    0xec99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongoogle = IconData(
+    0xec9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default368 = IconData(
+    0xec9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongoogle1 = IconData(
+    0xec9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_137 = IconData(
+    0xec9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongoogle_play = IconData(
+    0xec9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default369 = IconData(
+    0xec9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongps = IconData(
+    0xec9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default370 = IconData(
+    0xec9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongps_slash = IconData(
+    0xec9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default371 = IconData(
+    0xec9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrammerly = IconData(
+    0xec9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default372 = IconData(
+    0xec9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongraph = IconData(
+    0xeca0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default373 = IconData(
+    0xeca0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_1 = IconData(
+    0xeca1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default374 = IconData(
+    0xeca1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_2 = IconData(
+    0xeca2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default375 = IconData(
+    0xeca2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_3 = IconData(
+    0xeca3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default376 = IconData(
+    0xeca3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_4 = IconData(
+    0xeca4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default377 = IconData(
+    0xeca4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_5 = IconData(
+    0xeca5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default378 = IconData(
+    0xeca5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_6 = IconData(
+    0xeca6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default379 = IconData(
+    0xeca6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_7 = IconData(
+    0xeca7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default380 = IconData(
+    0xeca7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_8 = IconData(
+    0xeca8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default381 = IconData(
+    0xeca8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_9 = IconData(
+    0xeca9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default382 = IconData(
+    0xeca9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_edit = IconData(
+    0xecaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default383 = IconData(
+    0xecaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_eraser = IconData(
+    0xecab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default384 = IconData(
+    0xecab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongrid_lock = IconData(
+    0xecac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default385 = IconData(
+    0xecac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup = IconData(
+    0xecad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default386 = IconData(
+    0xecad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup1 = IconData(
+    0xecae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_138 = IconData(
+    0xecae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup2 = IconData(
+    0xecaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_210 = IconData(
+    0xecaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup3 = IconData(
+    0xecb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_37 = IconData(
+    0xecb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup4 = IconData(
+    0xecb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_41 = IconData(
+    0xecb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup5 = IconData(
+    0xecb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_51 = IconData(
+    0xecb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup6 = IconData(
+    0xecb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_61 = IconData(
+    0xecb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup7 = IconData(
+    0xecb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_71 = IconData(
+    0xecb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup8 = IconData(
+    0xecb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_8 = IconData(
+    0xecb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup9 = IconData(
+    0xecb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_9 = IconData(
+    0xecb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup10 = IconData(
+    0xecb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_10 = IconData(
+    0xecb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icongroup11 = IconData(
+    0xecb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_1110 = IconData(
+    0xecb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhappyemoji = IconData(
+    0xecb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default387 = IconData(
+    0xecb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconharmony_one = IconData(
+    0xecba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default388 = IconData(
+    0xecba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhashtag = IconData(
+    0xecbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default389 = IconData(
+    0xecbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhashtag1 = IconData(
+    0xecbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_139 = IconData(
+    0xecbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhashtag_down = IconData(
+    0xecbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default390 = IconData(
+    0xecbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhashtag_up = IconData(
+    0xecbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default391 = IconData(
+    0xecbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheadphone = IconData(
+    0xecbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default392 = IconData(
+    0xecbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheadphones = IconData(
+    0xecc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default393 = IconData(
+    0xecc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhealth = IconData(
+    0xecc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default394 = IconData(
+    0xecc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart = IconData(
+    0xecc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default395 = IconData(
+    0xecc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_add = IconData(
+    0xecc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default396 = IconData(
+    0xecc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_circle = IconData(
+    0xecc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default397 = IconData(
+    0xecc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_edit = IconData(
+    0xecc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default398 = IconData(
+    0xecc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_remove = IconData(
+    0xecc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default399 = IconData(
+    0xecc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_search = IconData(
+    0xecc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default400 = IconData(
+    0xecc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_slash = IconData(
+    0xecc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default401 = IconData(
+    0xecc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconheart_tick = IconData(
+    0xecc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default402 = IconData(
+    0xecc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhedera_hashgraph_hbar = IconData(
+    0xecca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default403 = IconData(
+    0xecca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhex_hex = IconData(
+    0xeccb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default404 = IconData(
+    0xeccb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhierarchy = IconData(
+    0xeccc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default405 = IconData(
+    0xeccc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhierarchy_2 = IconData(
+    0xeccd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default406 = IconData(
+    0xeccd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhierarchy_3 = IconData(
+    0xecce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default407 = IconData(
+    0xecce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhierarchy_square = IconData(
+    0xeccf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default408 = IconData(
+    0xeccf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhierarchy_square_2 = IconData(
+    0xecd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default409 = IconData(
+    0xecd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhierarchy_square_3 = IconData(
+    0xecd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default410 = IconData(
+    0xecd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhome = IconData(
+    0xecd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default411 = IconData(
+    0xecd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhome_2 = IconData(
+    0xecd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default412 = IconData(
+    0xecd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhome_hashtag = IconData(
+    0xecd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default413 = IconData(
+    0xecd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhome_trend_down = IconData(
+    0xecd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default414 = IconData(
+    0xecd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhome_trend_up = IconData(
+    0xecd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default415 = IconData(
+    0xecd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhome_wifi = IconData(
+    0xecd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default416 = IconData(
+    0xecd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhospital = IconData(
+    0xecd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default417 = IconData(
+    0xecd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhouse = IconData(
+    0xecd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default418 = IconData(
+    0xecd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhouse_2 = IconData(
+    0xecda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default419 = IconData(
+    0xecda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhtml_3 = IconData(
+    0xecdb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default420 = IconData(
+    0xecdb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhtml_5 = IconData(
+    0xecdc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default421 = IconData(
+    0xecdc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconhuobi_token_ht = IconData(
+    0xecdd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default422 = IconData(
+    0xecdd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconicon_icx = IconData(
+    0xecde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default423 = IconData(
+    0xecde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconillustrator = IconData(
+    0xecdf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default424 = IconData(
+    0xecdf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconimage = IconData(
+    0xece0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default425 = IconData(
+    0xece0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconimport = IconData(
+    0xece1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default426 = IconData(
+    0xece1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconimport1 = IconData(
+    0xece2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_140 = IconData(
+    0xece2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconimport2 = IconData(
+    0xece3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_211 = IconData(
+    0xece3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconinfo_circle = IconData(
+    0xece4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default427 = IconData(
+    0xece4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconinformation = IconData(
+    0xece5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default428 = IconData(
+    0xece5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconinstagram = IconData(
+    0xece6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default429 = IconData(
+    0xece6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconiost_iost = IconData(
+    0xece7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default430 = IconData(
+    0xece7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconjava_script = IconData(
+    0xece8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default431 = IconData(
+    0xece8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconjs = IconData(
+    0xece9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default432 = IconData(
+    0xece9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconjudge = IconData(
+    0xecea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default433 = IconData(
+    0xecea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconkanban = IconData(
+    0xeceb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default434 = IconData(
+    0xeceb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconkey = IconData(
+    0xecec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default435 = IconData(
+    0xecec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconkeyboard = IconData(
+    0xeced,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default436 = IconData(
+    0xeced,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconkeyboard_open = IconData(
+    0xecee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default437 = IconData(
+    0xecee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconkey_square = IconData(
+    0xecef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default438 = IconData(
+    0xecef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconkyber_network_knc = IconData(
+    0xecf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default439 = IconData(
+    0xecf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlamp = IconData(
+    0xecf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default440 = IconData(
+    0xecf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlamp1 = IconData(
+    0xecf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_141 = IconData(
+    0xecf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlamp_charge = IconData(
+    0xecf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default441 = IconData(
+    0xecf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlamp_on = IconData(
+    0xecf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default442 = IconData(
+    0xecf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlamp_slash = IconData(
+    0xecf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default443 = IconData(
+    0xecf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlanguage_circle = IconData(
+    0xecf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default444 = IconData(
+    0xecf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlanguage_square = IconData(
+    0xecf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default445 = IconData(
+    0xecf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlayer = IconData(
+    0xecf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default446 = IconData(
+    0xecf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlevel = IconData(
+    0xecf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default447 = IconData(
+    0xecf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlifebuoy = IconData(
+    0xecfa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default448 = IconData(
+    0xecfa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlike = IconData(
+    0xecfb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default449 = IconData(
+    0xecfb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlike1 = IconData(
+    0xecfc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_142 = IconData(
+    0xecfc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlike_dislike = IconData(
+    0xecfd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default450 = IconData(
+    0xecfd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlike_shapes = IconData(
+    0xecfe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default451 = IconData(
+    0xecfe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlike_tag = IconData(
+    0xecff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default452 = IconData(
+    0xecff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlink = IconData(
+    0xed00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default453 = IconData(
+    0xed00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlink1 = IconData(
+    0xed01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_143 = IconData(
+    0xed01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlink2 = IconData(
+    0xed02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_212 = IconData(
+    0xed02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlink_2 = IconData(
+    0xed03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default454 = IconData(
+    0xed03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlink_circle = IconData(
+    0xed04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default455 = IconData(
+    0xed04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlink_square = IconData(
+    0xed05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default456 = IconData(
+    0xed05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlitecoinltc = IconData(
+    0xed06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default457 = IconData(
+    0xed06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlocation = IconData(
+    0xed07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default458 = IconData(
+    0xed07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlocation_add = IconData(
+    0xed08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default459 = IconData(
+    0xed08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlocation_cross = IconData(
+    0xed09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default460 = IconData(
+    0xed09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlocation_minus = IconData(
+    0xed0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default461 = IconData(
+    0xed0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlocation_slash = IconData(
+    0xed0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default462 = IconData(
+    0xed0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlocation_tick = IconData(
+    0xed0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default463 = IconData(
+    0xed0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlock = IconData(
+    0xed0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default464 = IconData(
+    0xed0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlock1 = IconData(
+    0xed0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_144 = IconData(
+    0xed0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlock_circle = IconData(
+    0xed0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default465 = IconData(
+    0xed0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlock_slash = IconData(
+    0xed10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default466 = IconData(
+    0xed10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlogin = IconData(
+    0xed11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default467 = IconData(
+    0xed11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlogin1 = IconData(
+    0xed12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_145 = IconData(
+    0xed12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlogout = IconData(
+    0xed13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default468 = IconData(
+    0xed13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlogout1 = IconData(
+    0xed14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_146 = IconData(
+    0xed14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconlovely = IconData(
+    0xed15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default469 = IconData(
+    0xed15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmagicpen = IconData(
+    0xed16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default470 = IconData(
+    0xed16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmagic_star = IconData(
+    0xed17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default471 = IconData(
+    0xed17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmain_component = IconData(
+    0xed18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default472 = IconData(
+    0xed18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmain_component1 = IconData(
+    0xed19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_147 = IconData(
+    0xed19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaker_mkr = IconData(
+    0xed1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default473 = IconData(
+    0xed1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconman = IconData(
+    0xed1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default474 = IconData(
+    0xed1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmap = IconData(
+    0xed1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default475 = IconData(
+    0xed1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmap1 = IconData(
+    0xed1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_148 = IconData(
+    0xed1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmask = IconData(
+    0xed1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default476 = IconData(
+    0xed1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmask1 = IconData(
+    0xed1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_149 = IconData(
+    0xed1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmask2 = IconData(
+    0xed20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_213 = IconData(
+    0xed20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmask3 = IconData(
+    0xed21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_38 = IconData(
+    0xed21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmath = IconData(
+    0xed22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default477 = IconData(
+    0xed22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize = IconData(
+    0xed23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default478 = IconData(
+    0xed23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize1 = IconData(
+    0xed24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_150 = IconData(
+    0xed24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize2 = IconData(
+    0xed25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_214 = IconData(
+    0xed25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize_2 = IconData(
+    0xed26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default479 = IconData(
+    0xed26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize_3 = IconData(
+    0xed27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default480 = IconData(
+    0xed27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize_4 = IconData(
+    0xed28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default481 = IconData(
+    0xed28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmaximize_circle = IconData(
+    0xed29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default482 = IconData(
+    0xed29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmedal = IconData(
+    0xed2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default483 = IconData(
+    0xed2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmedal_star = IconData(
+    0xed2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default484 = IconData(
+    0xed2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmenu = IconData(
+    0xed2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default485 = IconData(
+    0xed2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmenu1 = IconData(
+    0xed2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_151 = IconData(
+    0xed2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmenu_board = IconData(
+    0xed2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default486 = IconData(
+    0xed2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage = IconData(
+    0xed2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default487 = IconData(
+    0xed2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_2 = IconData(
+    0xed30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default488 = IconData(
+    0xed30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_add = IconData(
+    0xed31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default489 = IconData(
+    0xed31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_add1 = IconData(
+    0xed32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_152 = IconData(
+    0xed32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_circle = IconData(
+    0xed33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default490 = IconData(
+    0xed33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_edit = IconData(
+    0xed34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default491 = IconData(
+    0xed34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_favorite = IconData(
+    0xed35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default492 = IconData(
+    0xed35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_minus = IconData(
+    0xed36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default493 = IconData(
+    0xed36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_notif = IconData(
+    0xed37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default494 = IconData(
+    0xed37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_programming = IconData(
+    0xed38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default495 = IconData(
+    0xed38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_question = IconData(
+    0xed39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default496 = IconData(
+    0xed39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_remove = IconData(
+    0xed3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default497 = IconData(
+    0xed3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessages = IconData(
+    0xed3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default498 = IconData(
+    0xed3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessages1 = IconData(
+    0xed3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_153 = IconData(
+    0xed3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessages_2 = IconData(
+    0xed3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default499 = IconData(
+    0xed3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessages_3 = IconData(
+    0xed3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default500 = IconData(
+    0xed3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_search = IconData(
+    0xed3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default501 = IconData(
+    0xed3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_square = IconData(
+    0xed40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default502 = IconData(
+    0xed40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_text = IconData(
+    0xed41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default503 = IconData(
+    0xed41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_text1 = IconData(
+    0xed42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_154 = IconData(
+    0xed42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_tick = IconData(
+    0xed43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default504 = IconData(
+    0xed43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessage_time = IconData(
+    0xed44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default505 = IconData(
+    0xed44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmessenger = IconData(
+    0xed45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default506 = IconData(
+    0xed45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmicrophone = IconData(
+    0xed46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default507 = IconData(
+    0xed46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmicrophone_2 = IconData(
+    0xed47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default508 = IconData(
+    0xed47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmicrophone_slash = IconData(
+    0xed48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default509 = IconData(
+    0xed48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmicrophone_slash1 = IconData(
+    0xed49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_155 = IconData(
+    0xed49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmicroscope = IconData(
+    0xed4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default510 = IconData(
+    0xed4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmilk = IconData(
+    0xed4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default511 = IconData(
+    0xed4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmini_music_sqaure = IconData(
+    0xed4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default512 = IconData(
+    0xed4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconminus = IconData(
+    0xed4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default513 = IconData(
+    0xed4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconminus_cirlce = IconData(
+    0xed4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default514 = IconData(
+    0xed4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconminus_square = IconData(
+    0xed4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default515 = IconData(
+    0xed4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmirror = IconData(
+    0xed50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default516 = IconData(
+    0xed50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmirroring_screen = IconData(
+    0xed51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default517 = IconData(
+    0xed51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmobile = IconData(
+    0xed52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default518 = IconData(
+    0xed52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmobile_programming = IconData(
+    0xed53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default519 = IconData(
+    0xed53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmonero_xmr = IconData(
+    0xed54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default520 = IconData(
+    0xed54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney = IconData(
+    0xed55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default521 = IconData(
+    0xed55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_2 = IconData(
+    0xed56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default522 = IconData(
+    0xed56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_3 = IconData(
+    0xed57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default523 = IconData(
+    0xed57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_4 = IconData(
+    0xed58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default524 = IconData(
+    0xed58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_add = IconData(
+    0xed59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default525 = IconData(
+    0xed59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_change = IconData(
+    0xed5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default526 = IconData(
+    0xed5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_forbidden = IconData(
+    0xed5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default527 = IconData(
+    0xed5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_recive = IconData(
+    0xed5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default528 = IconData(
+    0xed5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_remove = IconData(
+    0xed5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default529 = IconData(
+    0xed5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoneys = IconData(
+    0xed5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default530 = IconData(
+    0xed5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_send = IconData(
+    0xed5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default531 = IconData(
+    0xed5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_tick = IconData(
+    0xed60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default532 = IconData(
+    0xed60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoney_time = IconData(
+    0xed61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default533 = IconData(
+    0xed61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmonitor = IconData(
+    0xed62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default534 = IconData(
+    0xed62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmonitor_mobbile = IconData(
+    0xed63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default535 = IconData(
+    0xed63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmonitor_recorder = IconData(
+    0xed64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default536 = IconData(
+    0xed64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmoon = IconData(
+    0xed65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default537 = IconData(
+    0xed65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmore = IconData(
+    0xed66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default538 = IconData(
+    0xed66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmore_2 = IconData(
+    0xed67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default539 = IconData(
+    0xed67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmore_circle = IconData(
+    0xed68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default540 = IconData(
+    0xed68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmore_square = IconData(
+    0xed69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default541 = IconData(
+    0xed69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmouse = IconData(
+    0xed6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default542 = IconData(
+    0xed6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmouse1 = IconData(
+    0xed6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_156 = IconData(
+    0xed6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmouse_circle = IconData(
+    0xed6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default543 = IconData(
+    0xed6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmouse_square = IconData(
+    0xed6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default544 = IconData(
+    0xed6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic = IconData(
+    0xed6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default545 = IconData(
+    0xed6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_circle = IconData(
+    0xed6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default546 = IconData(
+    0xed6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_dashboard = IconData(
+    0xed70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default547 = IconData(
+    0xed70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_filter = IconData(
+    0xed71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default548 = IconData(
+    0xed71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_library_2 = IconData(
+    0xed72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default549 = IconData(
+    0xed72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusicnote = IconData(
+    0xed73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default550 = IconData(
+    0xed73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_play = IconData(
+    0xed74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default551 = IconData(
+    0xed74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_playlist = IconData(
+    0xed75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default552 = IconData(
+    0xed75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_square = IconData(
+    0xed76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default553 = IconData(
+    0xed76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_square_add = IconData(
+    0xed77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default554 = IconData(
+    0xed77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_square_remove = IconData(
+    0xed78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default555 = IconData(
+    0xed78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconmusic_square_search = IconData(
+    0xed79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default556 = IconData(
+    0xed79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnebulas_nas = IconData(
+    0xed7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default557 = IconData(
+    0xed7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnem_xem = IconData(
+    0xed7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default558 = IconData(
+    0xed7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnexo_nexo = IconData(
+    0xed7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default559 = IconData(
+    0xed7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnext = IconData(
+    0xed7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default560 = IconData(
+    0xed7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote = IconData(
+    0xed7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default561 = IconData(
+    0xed7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote1 = IconData(
+    0xed7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_157 = IconData(
+    0xed7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote2 = IconData(
+    0xed80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_215 = IconData(
+    0xed80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote_2 = IconData(
+    0xed81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default562 = IconData(
+    0xed81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote_add = IconData(
+    0xed82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default563 = IconData(
+    0xed82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote_favorite = IconData(
+    0xed83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default564 = IconData(
+    0xed83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote_remove = IconData(
+    0xed84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default565 = IconData(
+    0xed84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote_square = IconData(
+    0xed85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default566 = IconData(
+    0xed85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnote_text = IconData(
+    0xed86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default567 = IconData(
+    0xed86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnotification = IconData(
+    0xed87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default568 = IconData(
+    0xed87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnotification1 = IconData(
+    0xed88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_158 = IconData(
+    0xed88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnotification_bing = IconData(
+    0xed89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default569 = IconData(
+    0xed89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnotification_circle = IconData(
+    0xed8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default570 = IconData(
+    0xed8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnotification_favorite = IconData(
+    0xed8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default571 = IconData(
+    0xed8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconnotification_status = IconData(
+    0xed8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default572 = IconData(
+    0xed8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconocean_protocol_ocean = IconData(
+    0xed8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default573 = IconData(
+    0xed8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconokb_okb = IconData(
+    0xed8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default574 = IconData(
+    0xed8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconomega_circle = IconData(
+    0xed8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default575 = IconData(
+    0xed8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconomega_circle1 = IconData(
+    0xed90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_159 = IconData(
+    0xed90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconomega_square = IconData(
+    0xed91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default576 = IconData(
+    0xed91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconomega_square1 = IconData(
+    0xed92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_160 = IconData(
+    0xed92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconontology_ont = IconData(
+    0xed93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default577 = IconData(
+    0xed93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpaintbucket = IconData(
+    0xed94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default578 = IconData(
+    0xed94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpaperclip = IconData(
+    0xed95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default579 = IconData(
+    0xed95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpaperclip_2 = IconData(
+    0xed96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default580 = IconData(
+    0xed96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpassword_check = IconData(
+    0xed97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default581 = IconData(
+    0xed97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpath = IconData(
+    0xed98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default582 = IconData(
+    0xed98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpath_2 = IconData(
+    0xed99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default583 = IconData(
+    0xed99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpath_square = IconData(
+    0xed9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default584 = IconData(
+    0xed9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpause = IconData(
+    0xed9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default585 = IconData(
+    0xed9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpause_circle = IconData(
+    0xed9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default586 = IconData(
+    0xed9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpaypal = IconData(
+    0xed9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default587 = IconData(
+    0xed9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_add = IconData(
+    0xed9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default588 = IconData(
+    0xed9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_add1 = IconData(
+    0xed9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_161 = IconData(
+    0xed9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_close = IconData(
+    0xeda0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default589 = IconData(
+    0xeda0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_close1 = IconData(
+    0xeda1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_162 = IconData(
+    0xeda1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_remove = IconData(
+    0xeda2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default590 = IconData(
+    0xeda2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_remove1 = IconData(
+    0xeda3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_163 = IconData(
+    0xeda3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_tool = IconData(
+    0xeda4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default591 = IconData(
+    0xeda4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_tool1 = IconData(
+    0xeda5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_164 = IconData(
+    0xeda5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_tool_2 = IconData(
+    0xeda6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default592 = IconData(
+    0xeda6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpen_tool_21 = IconData(
+    0xeda7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_165 = IconData(
+    0xeda7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpeople = IconData(
+    0xeda8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default593 = IconData(
+    0xeda8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpercentage_square = IconData(
+    0xeda9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default594 = IconData(
+    0xeda9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpersonalcard = IconData(
+    0xedaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default595 = IconData(
+    0xedaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpet = IconData(
+    0xedab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default596 = IconData(
+    0xedab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpharagraphspacing = IconData(
+    0xedac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default597 = IconData(
+    0xedac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconphotoshop = IconData(
+    0xedad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default598 = IconData(
+    0xedad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpicture_frame = IconData(
+    0xedae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default599 = IconData(
+    0xedae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconplay = IconData(
+    0xedaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default600 = IconData(
+    0xedaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconplay_add = IconData(
+    0xedb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default601 = IconData(
+    0xedb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconplay_circle = IconData(
+    0xedb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default602 = IconData(
+    0xedb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconplay_cricle = IconData(
+    0xedb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default603 = IconData(
+    0xedb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconplay_remove = IconData(
+    0xedb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default604 = IconData(
+    0xedb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpolkadot_dot = IconData(
+    0xedb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default605 = IconData(
+    0xedb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpolygon_matic = IconData(
+    0xedb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default606 = IconData(
+    0xedb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpolyswarm_nct = IconData(
+    0xedb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default607 = IconData(
+    0xedb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpresention_chart = IconData(
+    0xedb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default608 = IconData(
+    0xedb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprevious = IconData(
+    0xedb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default609 = IconData(
+    0xedb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprinter = IconData(
+    0xedb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default610 = IconData(
+    0xedb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprinter_slash = IconData(
+    0xedba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default611 = IconData(
+    0xedba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile = IconData(
+    0xedbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default612 = IconData(
+    0xedbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile_2user = IconData(
+    0xedbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default613 = IconData(
+    0xedbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile_add = IconData(
+    0xedbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default614 = IconData(
+    0xedbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile_circle = IconData(
+    0xedbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default615 = IconData(
+    0xedbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile_delete = IconData(
+    0xedbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default616 = IconData(
+    0xedbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile_remove = IconData(
+    0xedc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default617 = IconData(
+    0xedc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprofile_tick = IconData(
+    0xedc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default618 = IconData(
+    0xedc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprogramming_arrow = IconData(
+    0xedc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default619 = IconData(
+    0xedc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconprogramming_arrows = IconData(
+    0xedc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default620 = IconData(
+    0xedc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconpython = IconData(
+    0xedc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default621 = IconData(
+    0xedc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquant_qnt = IconData(
+    0xedc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default622 = IconData(
+    0xedc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquote_down = IconData(
+    0xedc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default623 = IconData(
+    0xedc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquote_down_circle = IconData(
+    0xedc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default624 = IconData(
+    0xedc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquote_down_square = IconData(
+    0xedc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default625 = IconData(
+    0xedc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquote_up = IconData(
+    0xedc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default626 = IconData(
+    0xedc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquote_up_circle = IconData(
+    0xedca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default627 = IconData(
+    0xedca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconquote_up_square = IconData(
+    0xedcb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default628 = IconData(
+    0xedcb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconradar = IconData(
+    0xedcc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default629 = IconData(
+    0xedcc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconradar1 = IconData(
+    0xedcd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_166 = IconData(
+    0xedcd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconradar_2 = IconData(
+    0xedce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default630 = IconData(
+    0xedce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconradio = IconData(
+    0xedcf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default631 = IconData(
+    0xedcf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconram = IconData(
+    0xedd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default632 = IconData(
+    0xedd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconram_2 = IconData(
+    0xedd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default633 = IconData(
+    0xedd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconranking = IconData(
+    0xedd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default634 = IconData(
+    0xedd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconranking1 = IconData(
+    0xedd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_167 = IconData(
+    0xedd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt = IconData(
+    0xedd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default635 = IconData(
+    0xedd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt1 = IconData(
+    0xedd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_168 = IconData(
+    0xedd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_2 = IconData(
+    0xedd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default636 = IconData(
+    0xedd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_21 = IconData(
+    0xedd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_169 = IconData(
+    0xedd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_add = IconData(
+    0xedd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default637 = IconData(
+    0xedd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_discount = IconData(
+    0xedd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default638 = IconData(
+    0xedd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_disscount = IconData(
+    0xedda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default639 = IconData(
+    0xedda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_edit = IconData(
+    0xeddb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default640 = IconData(
+    0xeddb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_item = IconData(
+    0xeddc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default641 = IconData(
+    0xeddc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_minus = IconData(
+    0xeddd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default642 = IconData(
+    0xeddd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_search = IconData(
+    0xedde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default643 = IconData(
+    0xedde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_square = IconData(
+    0xeddf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default644 = IconData(
+    0xeddf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceipt_text = IconData(
+    0xede0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default645 = IconData(
+    0xede0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceived = IconData(
+    0xede1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default646 = IconData(
+    0xede1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceive_square = IconData(
+    0xede2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default647 = IconData(
+    0xede2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreceive_square_2 = IconData(
+    0xede3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default648 = IconData(
+    0xede3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrecord = IconData(
+    0xede4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default649 = IconData(
+    0xede4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrecord_circle = IconData(
+    0xede5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default650 = IconData(
+    0xede5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrecovery_convert = IconData(
+    0xede6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default651 = IconData(
+    0xede6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconredo = IconData(
+    0xede7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default652 = IconData(
+    0xede7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrefresh = IconData(
+    0xede8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default653 = IconData(
+    0xede8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrefresh_2 = IconData(
+    0xede9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default654 = IconData(
+    0xede9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrefresh_circle = IconData(
+    0xedea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default655 = IconData(
+    0xedea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrefresh_left_square = IconData(
+    0xedeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default656 = IconData(
+    0xedeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrefresh_right_square = IconData(
+    0xedec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default657 = IconData(
+    0xedec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrefresh_square_2 = IconData(
+    0xeded,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default658 = IconData(
+    0xeded,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrepeat = IconData(
+    0xedee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default659 = IconData(
+    0xedee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrepeat_circle = IconData(
+    0xedef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default660 = IconData(
+    0xedef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrepeate_music = IconData(
+    0xedf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default661 = IconData(
+    0xedf0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrepeate_one = IconData(
+    0xedf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default662 = IconData(
+    0xedf1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconreserve = IconData(
+    0xedf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default663 = IconData(
+    0xedf2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrotate_left = IconData(
+    0xedf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default664 = IconData(
+    0xedf3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrotate_left1 = IconData(
+    0xedf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_170 = IconData(
+    0xedf4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrotate_right = IconData(
+    0xedf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default665 = IconData(
+    0xedf5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrotate_right1 = IconData(
+    0xedf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_171 = IconData(
+    0xedf6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconroute_square = IconData(
+    0xedf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default666 = IconData(
+    0xedf7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrouting = IconData(
+    0xedf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default667 = IconData(
+    0xedf8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrouting_2 = IconData(
+    0xedf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default668 = IconData(
+    0xedf9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrow_horizontal = IconData(
+    0xedfa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default669 = IconData(
+    0xedfa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrow_vertical = IconData(
+    0xedfb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default670 = IconData(
+    0xedfb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconrulerpen = IconData(
+    0xedfc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default671 = IconData(
+    0xedfc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconruler = IconData(
+    0xedfd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default672 = IconData(
+    0xedfd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsafe_home = IconData(
+    0xedfe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default673 = IconData(
+    0xedfe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsagittarius = IconData(
+    0xedff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default674 = IconData(
+    0xedff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsave_2 = IconData(
+    0xee00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default675 = IconData(
+    0xee00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsave_add = IconData(
+    0xee01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default676 = IconData(
+    0xee01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsave_minus = IconData(
+    0xee02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default677 = IconData(
+    0xee02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsave_remove = IconData(
+    0xee03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default678 = IconData(
+    0xee03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscan = IconData(
+    0xee04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default679 = IconData(
+    0xee04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscan_barcode = IconData(
+    0xee05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default680 = IconData(
+    0xee05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscanner = IconData(
+    0xee06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default681 = IconData(
+    0xee06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscanning = IconData(
+    0xee07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default682 = IconData(
+    0xee07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscissor = IconData(
+    0xee08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default683 = IconData(
+    0xee08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscissor1 = IconData(
+    0xee09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_172 = IconData(
+    0xee09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscissor2 = IconData(
+    0xee0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_216 = IconData(
+    0xee0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscreenmirroring = IconData(
+    0xee0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default684 = IconData(
+    0xee0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconscroll = IconData(
+    0xee0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default685 = IconData(
+    0xee0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_favorite = IconData(
+    0xee0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default686 = IconData(
+    0xee0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_favorite1 = IconData(
+    0xee0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_173 = IconData(
+    0xee0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_normal = IconData(
+    0xee0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default687 = IconData(
+    0xee0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_normal1 = IconData(
+    0xee10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_174 = IconData(
+    0xee10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_status = IconData(
+    0xee11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default688 = IconData(
+    0xee11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_status1 = IconData(
+    0xee12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_175 = IconData(
+    0xee12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_zoom_in = IconData(
+    0xee13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default689 = IconData(
+    0xee13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_zoom_in1 = IconData(
+    0xee14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_176 = IconData(
+    0xee14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_zoom_out = IconData(
+    0xee15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default690 = IconData(
+    0xee15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsearch_zoom_out1 = IconData(
+    0xee16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_177 = IconData(
+    0xee16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsecurity = IconData(
+    0xee17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default691 = IconData(
+    0xee17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsecurity_card = IconData(
+    0xee18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default692 = IconData(
+    0xee18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsecurity_safe = IconData(
+    0xee19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default693 = IconData(
+    0xee19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsecurity_time = IconData(
+    0xee1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default694 = IconData(
+    0xee1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsecurity_user = IconData(
+    0xee1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default695 = IconData(
+    0xee1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsend = IconData(
+    0xee1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default696 = IconData(
+    0xee1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsend1 = IconData(
+    0xee1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_178 = IconData(
+    0xee1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsend_2 = IconData(
+    0xee1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default697 = IconData(
+    0xee1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsend_sqaure_2 = IconData(
+    0xee1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default698 = IconData(
+    0xee1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsend_square = IconData(
+    0xee20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default699 = IconData(
+    0xee20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsetting = IconData(
+    0xee21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default700 = IconData(
+    0xee21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsetting_2 = IconData(
+    0xee22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default701 = IconData(
+    0xee22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsetting_3 = IconData(
+    0xee23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default702 = IconData(
+    0xee23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsetting_4 = IconData(
+    0xee24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default703 = IconData(
+    0xee24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsetting_5 = IconData(
+    0xee25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default704 = IconData(
+    0xee25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsettings = IconData(
+    0xee26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default705 = IconData(
+    0xee26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshapes = IconData(
+    0xee27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default706 = IconData(
+    0xee27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshapes1 = IconData(
+    0xee28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_179 = IconData(
+    0xee28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshapes2 = IconData(
+    0xee29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_217 = IconData(
+    0xee29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshare = IconData(
+    0xee2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default707 = IconData(
+    0xee2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshield = IconData(
+    0xee2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default708 = IconData(
+    0xee2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshield_cross = IconData(
+    0xee2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default709 = IconData(
+    0xee2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshield_search = IconData(
+    0xee2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default710 = IconData(
+    0xee2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshield_security = IconData(
+    0xee2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default711 = IconData(
+    0xee2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshield_slash = IconData(
+    0xee2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default712 = IconData(
+    0xee2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshield_tick = IconData(
+    0xee30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default713 = IconData(
+    0xee30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconship = IconData(
+    0xee31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default714 = IconData(
+    0xee31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshop = IconData(
+    0xee32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default715 = IconData(
+    0xee32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshop_add = IconData(
+    0xee33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default716 = IconData(
+    0xee33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshopping_bag = IconData(
+    0xee34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default717 = IconData(
+    0xee34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshopping_cart = IconData(
+    0xee35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default718 = IconData(
+    0xee35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconshop_remove = IconData(
+    0xee36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default719 = IconData(
+    0xee36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsiacoin_sc = IconData(
+    0xee37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default720 = IconData(
+    0xee37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsidebar_bottom = IconData(
+    0xee38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default721 = IconData(
+    0xee38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsidebar_left = IconData(
+    0xee39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default722 = IconData(
+    0xee39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsidebar_right = IconData(
+    0xee3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default723 = IconData(
+    0xee3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsidebar_top = IconData(
+    0xee3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default724 = IconData(
+    0xee3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsignpost = IconData(
+    0xee3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default725 = IconData(
+    0xee3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsimcard = IconData(
+    0xee3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default726 = IconData(
+    0xee3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsimcard1 = IconData(
+    0xee3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_180 = IconData(
+    0xee3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsimcard_2 = IconData(
+    0xee3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default727 = IconData(
+    0xee3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsize = IconData(
+    0xee40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default728 = IconData(
+    0xee40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslack = IconData(
+    0xee41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default729 = IconData(
+    0xee41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslash = IconData(
+    0xee42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default730 = IconData(
+    0xee42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslider = IconData(
+    0xee43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default731 = IconData(
+    0xee43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslider_horizontal = IconData(
+    0xee44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default732 = IconData(
+    0xee44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslider_horizontal1 = IconData(
+    0xee45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_181 = IconData(
+    0xee45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslider_vertical = IconData(
+    0xee46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default733 = IconData(
+    0xee46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconslider_vertical1 = IconData(
+    0xee47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_182 = IconData(
+    0xee47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsmallcaps = IconData(
+    0xee48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default734 = IconData(
+    0xee48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsmart_car = IconData(
+    0xee49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default735 = IconData(
+    0xee49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsmart_home = IconData(
+    0xee4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default736 = IconData(
+    0xee4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsmileys = IconData(
+    0xee4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default737 = IconData(
+    0xee4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsms = IconData(
+    0xee4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default738 = IconData(
+    0xee4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsms_edit = IconData(
+    0xee4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default739 = IconData(
+    0xee4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsms_notification = IconData(
+    0xee4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default740 = IconData(
+    0xee4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsms_search = IconData(
+    0xee4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default741 = IconData(
+    0xee4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsms_star = IconData(
+    0xee50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default742 = IconData(
+    0xee50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsms_tracking = IconData(
+    0xee51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default743 = IconData(
+    0xee51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsnapchat = IconData(
+    0xee52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default744 = IconData(
+    0xee52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsolana_sol = IconData(
+    0xee53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default745 = IconData(
+    0xee53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsort = IconData(
+    0xee54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default746 = IconData(
+    0xee54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsound = IconData(
+    0xee55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default747 = IconData(
+    0xee55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconspeaker = IconData(
+    0xee56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default748 = IconData(
+    0xee56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconspeedometer = IconData(
+    0xee57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default749 = IconData(
+    0xee57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconspotify = IconData(
+    0xee58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default750 = IconData(
+    0xee58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstacks_stx = IconData(
+    0xee59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default751 = IconData(
+    0xee59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstar = IconData(
+    0xee5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default752 = IconData(
+    0xee5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstar1 = IconData(
+    0xee5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_183 = IconData(
+    0xee5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstar_slash = IconData(
+    0xee5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default753 = IconData(
+    0xee5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstatus = IconData(
+    0xee5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default754 = IconData(
+    0xee5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstatus_up = IconData(
+    0xee5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default755 = IconData(
+    0xee5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstellar_xlm = IconData(
+    0xee5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default756 = IconData(
+    0xee5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsticker = IconData(
+    0xee60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default757 = IconData(
+    0xee60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstickynote = IconData(
+    0xee61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default758 = IconData(
+    0xee61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstop = IconData(
+    0xee62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default759 = IconData(
+    0xee62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstop_circle = IconData(
+    0xee63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default760 = IconData(
+    0xee63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstory = IconData(
+    0xee64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default761 = IconData(
+    0xee64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstrongbox = IconData(
+    0xee65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default762 = IconData(
+    0xee65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconstrongbox_2 = IconData(
+    0xee66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default763 = IconData(
+    0xee66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsubtitle = IconData(
+    0xee67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default764 = IconData(
+    0xee67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsun = IconData(
+    0xee68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default765 = IconData(
+    0xee68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsun1 = IconData(
+    0xee69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_184 = IconData(
+    0xee69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconsun_fog = IconData(
+    0xee6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default766 = IconData(
+    0xee6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontag = IconData(
+    0xee6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default767 = IconData(
+    0xee6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontag_2 = IconData(
+    0xee6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default768 = IconData(
+    0xee6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontag_cross = IconData(
+    0xee6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default769 = IconData(
+    0xee6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontag_right = IconData(
+    0xee6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default770 = IconData(
+    0xee6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontag_user = IconData(
+    0xee6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default771 = IconData(
+    0xee6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontask = IconData(
+    0xee70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default772 = IconData(
+    0xee70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontask_square = IconData(
+    0xee71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default773 = IconData(
+    0xee71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconteacher = IconData(
+    0xee72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default774 = IconData(
+    0xee72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontenx_pay = IconData(
+    0xee73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default775 = IconData(
+    0xee73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontether_usdt = IconData(
+    0xee74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default776 = IconData(
+    0xee74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontext = IconData(
+    0xee75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default777 = IconData(
+    0xee75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontextalign_center = IconData(
+    0xee76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default778 = IconData(
+    0xee76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontextalign_justifycenter = IconData(
+    0xee77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default779 = IconData(
+    0xee77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontextalign_justifyleft = IconData(
+    0xee78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default780 = IconData(
+    0xee78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontextalign_justifyright = IconData(
+    0xee79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default781 = IconData(
+    0xee79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontextalign_left = IconData(
+    0xee7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default782 = IconData(
+    0xee7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontextalign_right = IconData(
+    0xee7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default783 = IconData(
+    0xee7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontext_block = IconData(
+    0xee7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default784 = IconData(
+    0xee7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontext_bold = IconData(
+    0xee7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default785 = IconData(
+    0xee7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontext_italic = IconData(
+    0xee7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default786 = IconData(
+    0xee7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontext_underline = IconData(
+    0xee7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default787 = IconData(
+    0xee7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconthe_graph_grt = IconData(
+    0xee80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default788 = IconData(
+    0xee80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontheta_theta = IconData(
+    0xee81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default789 = IconData(
+    0xee81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconthorchain_rune = IconData(
+    0xee82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default790 = IconData(
+    0xee82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontick_circle = IconData(
+    0xee83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default791 = IconData(
+    0xee83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconticket = IconData(
+    0xee84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default792 = IconData(
+    0xee84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconticket_2 = IconData(
+    0xee85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default793 = IconData(
+    0xee85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconticket_discount = IconData(
+    0xee86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default794 = IconData(
+    0xee86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconticket_expired = IconData(
+    0xee87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default795 = IconData(
+    0xee87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconticket_star = IconData(
+    0xee88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default796 = IconData(
+    0xee88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontick_square = IconData(
+    0xee89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default797 = IconData(
+    0xee89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontimer = IconData(
+    0xee8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default798 = IconData(
+    0xee8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontimer1 = IconData(
+    0xee8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_185 = IconData(
+    0xee8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontimer_pause = IconData(
+    0xee8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default799 = IconData(
+    0xee8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontimer_start = IconData(
+    0xee8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default800 = IconData(
+    0xee8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontoggle_off = IconData(
+    0xee8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default801 = IconData(
+    0xee8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontoggle_off_circle = IconData(
+    0xee8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default802 = IconData(
+    0xee8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontoggle_on = IconData(
+    0xee90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default803 = IconData(
+    0xee90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontoggle_on_circle = IconData(
+    0xee91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default804 = IconData(
+    0xee91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrade = IconData(
+    0xee92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default805 = IconData(
+    0xee92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontransaction_minus = IconData(
+    0xee93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default806 = IconData(
+    0xee93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontranslate = IconData(
+    0xee94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default807 = IconData(
+    0xee94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrash = IconData(
+    0xee95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default808 = IconData(
+    0xee95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontree = IconData(
+    0xee96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default809 = IconData(
+    0xee96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrello = IconData(
+    0xee97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default810 = IconData(
+    0xee97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrend_down = IconData(
+    0xee98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default811 = IconData(
+    0xee98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrend_up = IconData(
+    0xee99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default812 = IconData(
+    0xee99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontriangle = IconData(
+    0xee9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default813 = IconData(
+    0xee9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontriangle1 = IconData(
+    0xee9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_186 = IconData(
+    0xee9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrontron_trx = IconData(
+    0xee9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default814 = IconData(
+    0xee9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontruck_remove = IconData(
+    0xee9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default815 = IconData(
+    0xee9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontruck_tick = IconData(
+    0xee9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default816 = IconData(
+    0xee9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontruck_time = IconData(
+    0xee9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default817 = IconData(
+    0xee9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontrush_square = IconData(
+    0xeea0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default818 = IconData(
+    0xeea0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Icontwitch = IconData(
+    0xeea1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default819 = IconData(
+    0xeea1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconui8 = IconData(
+    0xeea2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default820 = IconData(
+    0xeea2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconundo = IconData(
+    0xeea3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default821 = IconData(
+    0xeea3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconunlimited = IconData(
+    0xeea4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default822 = IconData(
+    0xeea4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconunlock = IconData(
+    0xeea5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default823 = IconData(
+    0xeea5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconusd_coin_usdc = IconData(
+    0xeea6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default824 = IconData(
+    0xeea6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser = IconData(
+    0xeea7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default825 = IconData(
+    0xeea7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_add = IconData(
+    0xeea8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default826 = IconData(
+    0xeea8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_cirlce_add = IconData(
+    0xeea9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default827 = IconData(
+    0xeea9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_edit = IconData(
+    0xeeaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default828 = IconData(
+    0xeeaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_minus = IconData(
+    0xeeab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default829 = IconData(
+    0xeeab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_octagon = IconData(
+    0xeeac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default830 = IconData(
+    0xeeac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_remove = IconData(
+    0xeead,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default831 = IconData(
+    0xeead,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_search = IconData(
+    0xeeae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default832 = IconData(
+    0xeeae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_square = IconData(
+    0xeeaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default833 = IconData(
+    0xeeaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_tag = IconData(
+    0xeeb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default834 = IconData(
+    0xeeb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconuser_tick = IconData(
+    0xeeb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default835 = IconData(
+    0xeeb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvelas_vlx = IconData(
+    0xeeb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default836 = IconData(
+    0xeeb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconverify = IconData(
+    0xeeb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default837 = IconData(
+    0xeeb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvibe_vibe = IconData(
+    0xeeb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default838 = IconData(
+    0xeeb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo = IconData(
+    0xeeb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default839 = IconData(
+    0xeeb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_add = IconData(
+    0xeeb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default840 = IconData(
+    0xeeb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_circle = IconData(
+    0xeeb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default841 = IconData(
+    0xeeb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_horizontal = IconData(
+    0xeeb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default842 = IconData(
+    0xeeb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_octagon = IconData(
+    0xeeb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default843 = IconData(
+    0xeeb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_play = IconData(
+    0xeeba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default844 = IconData(
+    0xeeba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_remove = IconData(
+    0xeebb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default845 = IconData(
+    0xeebb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_slash = IconData(
+    0xeebc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default846 = IconData(
+    0xeebc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_square = IconData(
+    0xeebd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default847 = IconData(
+    0xeebd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_tick = IconData(
+    0xeebe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default848 = IconData(
+    0xeebe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_time = IconData(
+    0xeebf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default849 = IconData(
+    0xeebf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvideo_vertical = IconData(
+    0xeec0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default850 = IconData(
+    0xeec0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvoice_cricle = IconData(
+    0xeec1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default851 = IconData(
+    0xeec1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvoice_square = IconData(
+    0xeec2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default852 = IconData(
+    0xeec2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_cross = IconData(
+    0xeec3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default853 = IconData(
+    0xeec3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_high = IconData(
+    0xeec4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default854 = IconData(
+    0xeec4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_low = IconData(
+    0xeec5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default855 = IconData(
+    0xeec5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_low1 = IconData(
+    0xeec6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_187 = IconData(
+    0xeec6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_mute = IconData(
+    0xeec7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default856 = IconData(
+    0xeec7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_slash = IconData(
+    0xeec8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default857 = IconData(
+    0xeec8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvolume_up = IconData(
+    0xeec9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default858 = IconData(
+    0xeec9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconvuesax = IconData(
+    0xeeca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default859 = IconData(
+    0xeeca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet = IconData(
+    0xeecb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default860 = IconData(
+    0xeecb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet1 = IconData(
+    0xeecc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_188 = IconData(
+    0xeecc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_2 = IconData(
+    0xeecd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default861 = IconData(
+    0xeecd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_3 = IconData(
+    0xeece,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default862 = IconData(
+    0xeece,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_add = IconData(
+    0xeecf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default863 = IconData(
+    0xeecf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_add1 = IconData(
+    0xeed0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_189 = IconData(
+    0xeed0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_check = IconData(
+    0xeed1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default864 = IconData(
+    0xeed1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_minus = IconData(
+    0xeed2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default865 = IconData(
+    0xeed2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_money = IconData(
+    0xeed3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default866 = IconData(
+    0xeed3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_remove = IconData(
+    0xeed4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default867 = IconData(
+    0xeed4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwallet_search = IconData(
+    0xeed5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default868 = IconData(
+    0xeed5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwanchain_wan = IconData(
+    0xeed6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default869 = IconData(
+    0xeed6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwanchain_wan1 = IconData(
+    0xeed7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_190 = IconData(
+    0xeed7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwarning_2 = IconData(
+    0xeed8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default870 = IconData(
+    0xeed8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwatch = IconData(
+    0xeed9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default871 = IconData(
+    0xeed9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwatch_status = IconData(
+    0xeeda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default872 = IconData(
+    0xeeda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconweight = IconData(
+    0xeedb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default873 = IconData(
+    0xeedb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconweight1 = IconData(
+    0xeedc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default_191 = IconData(
+    0xeedc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwhatsapp = IconData(
+    0xeedd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default874 = IconData(
+    0xeedd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwifi = IconData(
+    0xeede,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default875 = IconData(
+    0xeede,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwifi_square = IconData(
+    0xeedf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default876 = IconData(
+    0xeedf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwind = IconData(
+    0xeee0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default877 = IconData(
+    0xeee0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwind_2 = IconData(
+    0xeee1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default878 = IconData(
+    0xeee1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwindows = IconData(
+    0xeee2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default879 = IconData(
+    0xeee2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwing_wing = IconData(
+    0xeee3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default880 = IconData(
+    0xeee3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconwoman = IconData(
+    0xeee4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default881 = IconData(
+    0xeee4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconxd = IconData(
+    0xeee5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default882 = IconData(
+    0xeee5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconxiaomi = IconData(
+    0xeee6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default883 = IconData(
+    0xeee6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconxrp_xrp = IconData(
+    0xeee7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default884 = IconData(
+    0xeee7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconyoutube = IconData(
+    0xeee8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default885 = IconData(
+    0xeee8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconzel_zel = IconData(
+    0xeee9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default886 = IconData(
+    0xeee9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Iconzoom = IconData(
+    0xeeea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default887 = IconData(
+    0xeeea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const illustrator = IconData(
+    0xeeeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const image = IconData(
+    0xeeec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const import = IconData(
+    0xeeed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const import_1 = IconData(
+    0xeeee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const import_2 = IconData(
+    0xeeef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const info_circle = IconData(
+    0xeef0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const information = IconData(
+    0xeef1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const instagram = IconData(
+    0xeef2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const iost_iost = IconData(
+    0xeef3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const java_script = IconData(
+    0xeef4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const js = IconData(
+    0xeef5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const judge = IconData(
+    0xeef6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const kanban = IconData(
+    0xeef7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const key = IconData(
+    0xeef8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keyboard = IconData(
+    0xeef9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const keyboard_open = IconData(
+    0xeefa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const key_square = IconData(
+    0xeefb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const kyber_network_knc = IconData(
+    0xeefc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lamp = IconData(
+    0xeefd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lamp_1 = IconData(
+    0xeefe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lamp_charge = IconData(
+    0xeeff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lamp_on = IconData(
+    0xef00,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lamp_slash = IconData(
+    0xef01,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const language_circle = IconData(
+    0xef02,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const language_square = IconData(
+    0xef03,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const layer = IconData(
+    0xef04,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const level = IconData(
+    0xef05,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lifebuoy = IconData(
+    0xef06,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const like = IconData(
+    0xef07,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const like_1 = IconData(
+    0xef08,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const like_dislike = IconData(
+    0xef09,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const like_shapes = IconData(
+    0xef0a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const like_tag = IconData(
+    0xef0b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link = IconData(
+    0xef0c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link_1 = IconData(
+    0xef0d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link_2 = IconData(
+    0xef0e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link_21 = IconData(
+    0xef0f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link_circle = IconData(
+    0xef10,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const link_square = IconData(
+    0xef11,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const litecoinltc = IconData(
+    0xef12,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Location = IconData(
+    0xef13,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const location_add = IconData(
+    0xef14,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const location_cross = IconData(
+    0xef15,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const location_minus = IconData(
+    0xef16,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const location_slash = IconData(
+    0xef17,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const location_tick = IconData(
+    0xef18,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lock = IconData(
+    0xef19,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lock_1 = IconData(
+    0xef1a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lock_circle = IconData(
+    0xef1b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lock_slash = IconData(
+    0xef1c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const login = IconData(
+    0xef1d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const login_1 = IconData(
+    0xef1e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const logout = IconData(
+    0xef1f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const logout_1 = IconData(
+    0xef20,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const lovely = IconData(
+    0xef21,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magicpen = IconData(
+    0xef22,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const magic_star = IconData(
+    0xef23,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const main_component = IconData(
+    0xef24,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const main_component_1 = IconData(
+    0xef25,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maker_mkr = IconData(
+    0xef26,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const man = IconData(
+    0xef27,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const map = IconData(
+    0xef28,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const map_1 = IconData(
+    0xef29,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mask = IconData(
+    0xef2a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mask_1 = IconData(
+    0xef2b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mask_2 = IconData(
+    0xef2c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mask_3 = IconData(
+    0xef2d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const math = IconData(
+    0xef2e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize = IconData(
+    0xef2f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize_1 = IconData(
+    0xef30,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize_2 = IconData(
+    0xef31,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize_3 = IconData(
+    0xef32,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize_4 = IconData(
+    0xef33,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize_21 = IconData(
+    0xef34,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const maximize_circle = IconData(
+    0xef35,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const medal = IconData(
+    0xef36,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const medal_star = IconData(
+    0xef37,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menu = IconData(
+    0xef38,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menu_1 = IconData(
+    0xef39,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const menu_board = IconData(
+    0xef3a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message = IconData(
+    0xef3b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_2 = IconData(
+    0xef3c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_add = IconData(
+    0xef3d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_add_1 = IconData(
+    0xef3e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_circle = IconData(
+    0xef3f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_edit = IconData(
+    0xef40,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_favorite = IconData(
+    0xef41,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_minus = IconData(
+    0xef42,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_notif = IconData(
+    0xef43,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_programming = IconData(
+    0xef44,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_question = IconData(
+    0xef45,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_remove = IconData(
+    0xef46,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messages = IconData(
+    0xef47,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messages_1 = IconData(
+    0xef48,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messages_2 = IconData(
+    0xef49,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messages_3 = IconData(
+    0xef4a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_search = IconData(
+    0xef4b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_square = IconData(
+    0xef4c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_text = IconData(
+    0xef4d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_text_1 = IconData(
+    0xef4e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_tick = IconData(
+    0xef4f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const message_time = IconData(
+    0xef50,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const messenger = IconData(
+    0xef51,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone = IconData(
+    0xef52,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone_2 = IconData(
+    0xef53,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone_slash = IconData(
+    0xef54,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microphone_slash_1 = IconData(
+    0xef55,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const microscope = IconData(
+    0xef56,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const milk = IconData(
+    0xef57,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mini_music_sqaure = IconData(
+    0xef58,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minus = IconData(
+    0xef59,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minus_cirlce = IconData(
+    0xef5a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const minus_square = IconData(
+    0xef5b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mirror = IconData(
+    0xef5c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mirroring_screen = IconData(
+    0xef5d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mobile = IconData(
+    0xef5e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mobile_programming = IconData(
+    0xef5f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const monero_xmr = IconData(
+    0xef60,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Money = IconData(
+    0xef61,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_2 = IconData(
+    0xef62,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_3 = IconData(
+    0xef63,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_4 = IconData(
+    0xef64,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_add = IconData(
+    0xef65,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_change = IconData(
+    0xef66,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_forbidden = IconData(
+    0xef67,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_recive = IconData(
+    0xef68,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_remove = IconData(
+    0xef69,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moneys = IconData(
+    0xef6a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_send = IconData(
+    0xef6b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_tick = IconData(
+    0xef6c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const money_time = IconData(
+    0xef6d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const monitor = IconData(
+    0xef6e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const monitor_mobbile = IconData(
+    0xef6f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const monitor_recorder = IconData(
+    0xef70,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const moon = IconData(
+    0xef71,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const more = IconData(
+    0xef72,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const more_2 = IconData(
+    0xef73,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const more_circle = IconData(
+    0xef74,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const more_square = IconData(
+    0xef75,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouse = IconData(
+    0xef76,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouse_1 = IconData(
+    0xef77,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouse_circle = IconData(
+    0xef78,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const mouse_square = IconData(
+    0xef79,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music = IconData(
+    0xef7a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_circle = IconData(
+    0xef7b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_dashboard = IconData(
+    0xef7c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_filter = IconData(
+    0xef7d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_library_2 = IconData(
+    0xef7e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const musicnote = IconData(
+    0xef7f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_play = IconData(
+    0xef80,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_playlist = IconData(
+    0xef81,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_square = IconData(
+    0xef82,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_square_add = IconData(
+    0xef83,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_square_remove = IconData(
+    0xef84,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const music_square_search = IconData(
+    0xef85,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nebulas_nas = IconData(
+    0xef86,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nem_xem = IconData(
+    0xef87,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const nexo_nexo = IconData(
+    0xef88,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const next = IconData(
+    0xef89,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note = IconData(
+    0xef8a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_1 = IconData(
+    0xef8b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_2 = IconData(
+    0xef8c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_21 = IconData(
+    0xef8d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_add = IconData(
+    0xef8e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_favorite = IconData(
+    0xef8f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_remove = IconData(
+    0xef90,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_square = IconData(
+    0xef91,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const note_text = IconData(
+    0xef92,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification = IconData(
+    0xef93,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification_1 = IconData(
+    0xef94,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification_bing = IconData(
+    0xef95,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification_circle = IconData(
+    0xef96,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification_favorite = IconData(
+    0xef97,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const notification_status = IconData(
+    0xef98,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ocean_protocol_ocean = IconData(
+    0xef99,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const okb_okb = IconData(
+    0xef9a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const omega_circle = IconData(
+    0xef9b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const omega_circle_1 = IconData(
+    0xef9c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const omega_square = IconData(
+    0xef9d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const omega_square_1 = IconData(
+    0xef9e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ontology_ont = IconData(
+    0xef9f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paintbucket = IconData(
+    0xefa0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paperclip = IconData(
+    0xefa1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paperclip_2 = IconData(
+    0xefa2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const password_check = IconData(
+    0xefa3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const path = IconData(
+    0xefa4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const path_2 = IconData(
+    0xefa5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const path_square = IconData(
+    0xefa6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pause = IconData(
+    0xefa7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pause_circle = IconData(
+    0xefa8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const paypal = IconData(
+    0xefa9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_add = IconData(
+    0xefaa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_add_1 = IconData(
+    0xefab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_close = IconData(
+    0xefac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_close_1 = IconData(
+    0xefad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_remove = IconData(
+    0xefae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_remove_1 = IconData(
+    0xefaf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_tool = IconData(
+    0xefb0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_tool_1 = IconData(
+    0xefb1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_tool_2 = IconData(
+    0xefb2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pen_tool_2_1 = IconData(
+    0xefb3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const people = IconData(
+    0xefb4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const percentage_square = IconData(
+    0xefb5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const personalcard = IconData(
+    0xefb6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pet = IconData(
+    0xefb7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const pharagraphspacing = IconData(
+    0xefb8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const photoshop = IconData(
+    0xefb9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const picture_frame = IconData(
+    0xefba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const play = IconData(
+    0xefbb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const play_add = IconData(
+    0xefbc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const play_circle = IconData(
+    0xefbd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const play_cricle = IconData(
+    0xefbe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const play_remove = IconData(
+    0xefbf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const polkadot_dot = IconData(
+    0xefc0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const polygon_matic = IconData(
+    0xefc1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const polyswarm_nct = IconData(
+    0xefc2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const presention_chart = IconData(
+    0xefc3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const previous = IconData(
+    0xefc4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const printer = IconData(
+    0xefc5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const printer_slash = IconData(
+    0xefc6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile = IconData(
+    0xefc7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile_2user = IconData(
+    0xefc8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile_add = IconData(
+    0xefc9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile_circle = IconData(
+    0xefca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile_delete = IconData(
+    0xefcb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile_remove = IconData(
+    0xefcc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const profile_tick = IconData(
+    0xefcd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const programming_arrow = IconData(
+    0xefce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const programming_arrows = IconData(
+    0xefcf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Property_1Default888 = IconData(
+    0xefd0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const python = IconData(
+    0xefd1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quant_qnt = IconData(
+    0xefd2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quote_down = IconData(
+    0xefd3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quote_down_circle = IconData(
+    0xefd4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quote_down_square = IconData(
+    0xefd5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quote_up = IconData(
+    0xefd6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quote_up_circle = IconData(
+    0xefd7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const quote_up_square = IconData(
+    0xefd8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radar = IconData(
+    0xefd9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radar_1 = IconData(
+    0xefda,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radar_2 = IconData(
+    0xefdb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const radio = IconData(
+    0xefdc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ram = IconData(
+    0xefdd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ram_2 = IconData(
+    0xefde,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ranking = IconData(
+    0xefdf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ranking_1 = IconData(
+    0xefe0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt = IconData(
+    0xefe1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_1 = IconData(
+    0xefe2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_2 = IconData(
+    0xefe3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_2_1 = IconData(
+    0xefe4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_add = IconData(
+    0xefe5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_discount = IconData(
+    0xefe6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_disscount = IconData(
+    0xefe7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_edit = IconData(
+    0xefe8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_item = IconData(
+    0xefe9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_minus = IconData(
+    0xefea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_search = IconData(
+    0xefeb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_square = IconData(
+    0xefec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receipt_text = IconData(
+    0xefed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const received = IconData(
+    0xefee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receive_square = IconData(
+    0xefef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const receive_square_2 = IconData(
+    0xeff0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const record = IconData(
+    0xeff1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const record_circle = IconData(
+    0xeff2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const recovery_convert = IconData(
+    0xeff3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const redo = IconData(
+    0xeff4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const refresh = IconData(
+    0xeff5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const refresh_2 = IconData(
+    0xeff6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const refresh_circle = IconData(
+    0xeff7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const refresh_left_square = IconData(
+    0xeff8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const refresh_right_square = IconData(
+    0xeff9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const refresh_square_2 = IconData(
+    0xeffa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeat = IconData(
+    0xeffb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeat_circle = IconData(
+    0xeffc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeate_music = IconData(
+    0xeffd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const repeate_one = IconData(
+    0xeffe,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const reserve = IconData(
+    0xefff,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rotate_left = IconData(
+    0xf000,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rotate_left_1 = IconData(
+    0xf001,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rotate_right = IconData(
+    0xf002,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rotate_right_1 = IconData(
+    0xf003,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const route_square = IconData(
+    0xf004,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const routing = IconData(
+    0xf005,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const routing_2 = IconData(
+    0xf006,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const row_horizontal = IconData(
+    0xf007,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const row_vertical = IconData(
+    0xf008,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const rulerpen = IconData(
+    0xf009,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ruler = IconData(
+    0xf00a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const safe_home = IconData(
+    0xf00b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sagittarius = IconData(
+    0xf00c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const save_2 = IconData(
+    0xf00d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const save_add = IconData(
+    0xf00e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const save_minus = IconData(
+    0xf00f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const save_remove = IconData(
+    0xf010,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scan = IconData(
+    0xf011,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scan_barcode = IconData(
+    0xf012,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scanner = IconData(
+    0xf013,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scanning = IconData(
+    0xf014,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scissor = IconData(
+    0xf015,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scissor_1 = IconData(
+    0xf016,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scissor_2 = IconData(
+    0xf017,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const screenmirroring = IconData(
+    0xf018,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const scroll = IconData(
+    0xf019,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_favorite = IconData(
+    0xf01a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_favorite_1 = IconData(
+    0xf01b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_normal = IconData(
+    0xf01c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_normal_1 = IconData(
+    0xf01d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_status = IconData(
+    0xf01e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_status_1 = IconData(
+    0xf01f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_zoom_in = IconData(
+    0xf020,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_zoom_in_1 = IconData(
+    0xf021,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_zoom_out = IconData(
+    0xf022,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const search_zoom_out_1 = IconData(
+    0xf023,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Security = IconData(
+    0xf024,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const security_card = IconData(
+    0xf025,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const security_safe = IconData(
+    0xf026,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const security_time = IconData(
+    0xf027,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const security_user = IconData(
+    0xf028,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const send = IconData(
+    0xf029,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const send_1 = IconData(
+    0xf02a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const send_2 = IconData(
+    0xf02b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const send_sqaure_2 = IconData(
+    0xf02c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const send_square = IconData(
+    0xf02d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const setting = IconData(
+    0xf02e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const setting_2 = IconData(
+    0xf02f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const setting_3 = IconData(
+    0xf030,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const setting_4 = IconData(
+    0xf031,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const setting_5 = IconData(
+    0xf032,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Settings = IconData(
+    0xf033,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shapes = IconData(
+    0xf034,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shapes_1 = IconData(
+    0xf035,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shapes_2 = IconData(
+    0xf036,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const share = IconData(
+    0xf037,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield = IconData(
+    0xf038,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield_cross = IconData(
+    0xf039,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield_search = IconData(
+    0xf03a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield_security = IconData(
+    0xf03b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield_slash = IconData(
+    0xf03c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shield_tick = IconData(
+    0xf03d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ship = IconData(
+    0xf03e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const Shop = IconData(
+    0xf03f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shop_add = IconData(
+    0xf040,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shopping_bag = IconData(
+    0xf041,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shopping_cart = IconData(
+    0xf042,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const shop_remove = IconData(
+    0xf043,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const siacoin_sc = IconData(
+    0xf044,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebar_bottom = IconData(
+    0xf045,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebar_left = IconData(
+    0xf046,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebar_right = IconData(
+    0xf047,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sidebar_top = IconData(
+    0xf048,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const signpost = IconData(
+    0xf049,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const simcard = IconData(
+    0xf04a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const simcard_1 = IconData(
+    0xf04b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const simcard_2 = IconData(
+    0xf04c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const size = IconData(
+    0xf04d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slack = IconData(
+    0xf04e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slash = IconData(
+    0xf04f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slider = IconData(
+    0xf050,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slider_horizontal = IconData(
+    0xf051,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slider_horizontal_1 = IconData(
+    0xf052,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slider_vertical = IconData(
+    0xf053,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const slider_vertical_1 = IconData(
+    0xf054,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smallcaps = IconData(
+    0xf055,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smart_car = IconData(
+    0xf056,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smart_home = IconData(
+    0xf057,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const smileys = IconData(
+    0xf058,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sms = IconData(
+    0xf059,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sms_edit = IconData(
+    0xf05a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sms_notification = IconData(
+    0xf05b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sms_search = IconData(
+    0xf05c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sms_star = IconData(
+    0xf05d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sms_tracking = IconData(
+    0xf05e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const snapchat = IconData(
+    0xf05f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const solana_sol = IconData(
+    0xf060,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sort = IconData(
+    0xf061,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sound = IconData(
+    0xf062,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speaker = IconData(
+    0xf063,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const speedometer = IconData(
+    0xf064,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const spotify = IconData(
+    0xf065,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stacks_stx = IconData(
+    0xf066,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const star = IconData(
+    0xf067,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const star_1 = IconData(
+    0xf068,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const star_slash = IconData(
+    0xf069,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const status = IconData(
+    0xf06a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const status_up = IconData(
+    0xf06b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stellar_xlm = IconData(
+    0xf06c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sticker = IconData(
+    0xf06d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stickynote = IconData(
+    0xf06e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stop = IconData(
+    0xf06f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const stop_circle = IconData(
+    0xf070,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const story = IconData(
+    0xf071,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const strongbox = IconData(
+    0xf072,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const strongbox_2 = IconData(
+    0xf073,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const subtitle = IconData(
+    0xf074,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sun = IconData(
+    0xf075,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sun_1 = IconData(
+    0xf076,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const sun_fog = IconData(
+    0xf077,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tag = IconData(
+    0xf078,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tag_2 = IconData(
+    0xf079,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tag_cross = IconData(
+    0xf07a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tag_right = IconData(
+    0xf07b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tag_user = IconData(
+    0xf07c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const task = IconData(
+    0xf07d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const task_square = IconData(
+    0xf07e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const teacher = IconData(
+    0xf07f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tenx_pay = IconData(
+    0xf080,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tether_usdt = IconData(
+    0xf081,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const text = IconData(
+    0xf082,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textalign_center = IconData(
+    0xf083,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textalign_justifycenter = IconData(
+    0xf084,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textalign_justifyleft = IconData(
+    0xf085,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textalign_justifyright = IconData(
+    0xf086,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textalign_left = IconData(
+    0xf087,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const textalign_right = IconData(
+    0xf088,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const text_block = IconData(
+    0xf089,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const text_bold = IconData(
+    0xf08a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const text_italic = IconData(
+    0xf08b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const text_underline = IconData(
+    0xf08c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const the_graph_grt = IconData(
+    0xf08d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const theta_theta = IconData(
+    0xf08e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const thorchain_rune = IconData(
+    0xf08f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tick_circle = IconData(
+    0xf090,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticket = IconData(
+    0xf091,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticket_2 = IconData(
+    0xf092,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticket_discount = IconData(
+    0xf093,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticket_expired = IconData(
+    0xf094,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ticket_star = IconData(
+    0xf095,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tick_square = IconData(
+    0xf096,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const timer = IconData(
+    0xf097,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const timer_1 = IconData(
+    0xf098,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const timer_pause = IconData(
+    0xf099,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const timer_start = IconData(
+    0xf09a,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const toggle_off = IconData(
+    0xf09b,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const toggle_off_circle = IconData(
+    0xf09c,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const toggle_on = IconData(
+    0xf09d,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const toggle_on_circle = IconData(
+    0xf09e,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trade = IconData(
+    0xf09f,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const transaction_minus = IconData(
+    0xf0a0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const translate = IconData(
+    0xf0a1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trash = IconData(
+    0xf0a2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const tree = IconData(
+    0xf0a3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trello = IconData(
+    0xf0a4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trend_down = IconData(
+    0xf0a5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trend_up = IconData(
+    0xf0a6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const triangle = IconData(
+    0xf0a7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const triangle_1 = IconData(
+    0xf0a8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trontron_trx = IconData(
+    0xf0a9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truck_remove = IconData(
+    0xf0aa,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truck_tick = IconData(
+    0xf0ab,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const truck_time = IconData(
+    0xf0ac,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const trush_square = IconData(
+    0xf0ad,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const twitch = IconData(
+    0xf0ae,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const ui8 = IconData(
+    0xf0af,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const undo = IconData(
+    0xf0b0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const unlimited = IconData(
+    0xf0b1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const unlock = IconData(
+    0xf0b2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const usd_coin_usdc = IconData(
+    0xf0b3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user = IconData(
+    0xf0b4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_add = IconData(
+    0xf0b5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_cirlce_add = IconData(
+    0xf0b6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_edit = IconData(
+    0xf0b7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_minus = IconData(
+    0xf0b8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_octagon = IconData(
+    0xf0b9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_remove = IconData(
+    0xf0ba,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_search = IconData(
+    0xf0bb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_square = IconData(
+    0xf0bc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_tag = IconData(
+    0xf0bd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const user_tick = IconData(
+    0xf0be,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const velas_vlx = IconData(
+    0xf0bf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const verify = IconData(
+    0xf0c0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vibe_vibe = IconData(
+    0xf0c1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video = IconData(
+    0xf0c2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_add = IconData(
+    0xf0c3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_circle = IconData(
+    0xf0c4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_horizontal = IconData(
+    0xf0c5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_octagon = IconData(
+    0xf0c6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_play = IconData(
+    0xf0c7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_remove = IconData(
+    0xf0c8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_slash = IconData(
+    0xf0c9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_square = IconData(
+    0xf0ca,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_tick = IconData(
+    0xf0cb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_time = IconData(
+    0xf0cc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const video_vertical = IconData(
+    0xf0cd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const voice_cricle = IconData(
+    0xf0ce,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const voice_square = IconData(
+    0xf0cf,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_cross = IconData(
+    0xf0d0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_high = IconData(
+    0xf0d1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_low = IconData(
+    0xf0d2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_low_1 = IconData(
+    0xf0d3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_mute = IconData(
+    0xf0d4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_slash = IconData(
+    0xf0d5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const volume_up = IconData(
+    0xf0d6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const vuesax = IconData(
+    0xf0d7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet = IconData(
+    0xf0d8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_1 = IconData(
+    0xf0d9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_2 = IconData(
+    0xf0da,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_3 = IconData(
+    0xf0db,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_add = IconData(
+    0xf0dc,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_add_1 = IconData(
+    0xf0dd,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_check = IconData(
+    0xf0de,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_minus = IconData(
+    0xf0df,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_money = IconData(
+    0xf0e0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_remove = IconData(
+    0xf0e1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wallet_search = IconData(
+    0xf0e2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wanchain_wan = IconData(
+    0xf0e3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wanchain_wan_1 = IconData(
+    0xf0e4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const warning_2 = IconData(
+    0xf0e5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const watch = IconData(
+    0xf0e6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const watch_status = IconData(
+    0xf0e7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const weight = IconData(
+    0xf0e8,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const weight_1 = IconData(
+    0xf0e9,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const whatsapp = IconData(
+    0xf0ea,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wifi = IconData(
+    0xf0eb,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wifi_square = IconData(
+    0xf0ec,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wind = IconData(
+    0xf0ed,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wind_2 = IconData(
+    0xf0ee,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const windows = IconData(
+    0xf0ef,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const wing_wing = IconData(
+    0xf0f0,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const woman = IconData(
+    0xf0f1,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const xd = IconData(
+    0xf0f2,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const xiaomi = IconData(
+    0xf0f3,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const xrp_xrp = IconData(
+    0xf0f4,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const youtube = IconData(
+    0xf0f5,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const zel_zel = IconData(
+    0xf0f6,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
+  static const zoom = IconData(
+    0xf0f7,
+    fontFamily: 'fluenticons',
+    fontPackage: 'flutter_custom_icons',
+  );
 }
