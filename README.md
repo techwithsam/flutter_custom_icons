@@ -39,7 +39,7 @@
 
 ```yaml
 dependencies:
-  flutter_custom_icons: ^0.1.0
+  flutter_custom_icons: ^0.1.1
 ```
 
 ```bash

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+* Updated README with correct icon counts (5 050 total), v0.1.0 install version,
+  and a full AI / MCP Integration section covering the MCP server tools,
+  run instructions, agent config, and agent skill link.
+
 ## 0.1.0
 
 * **MCP Server** — added `mcp/` directory: a pure-Dart stdio JSON-RPC 2.0 server
