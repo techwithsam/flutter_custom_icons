@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.1.0
+
+* **MCP Server** — added `mcp/` directory: a pure-Dart stdio JSON-RPC 2.0 server
+  (`mcp/bin/server.dart`) that lets AI agents search, list, and look up all 5 050 icons
+  without a Flutter environment. Tools: `list_families`, `list_icons`, `search_icons`,
+  `get_icon`, `get_usage_snippet`.
+* **AI Agent Skill** — added `skill/SKILL.md` with full usage guide, MCP integration
+  instructions, common patterns, and troubleshooting for agent-driven workflows.
+* **Dart fixes** — added explicit `IconData` type annotations to all 3 059 `FluentIcons`
+  and 1 704 `Iconixto` constants (were previously untyped `static const`).
+* **Library named** — `flutter_custom_icons.dart` now declares `library flutter_custom_icons`
+  with full doc comments for all three families.
+* **Flutter SDK constraint** — bumped minimum Flutter from `>=1.17.0` to `>=3.24.0`
+  (Dart SDK `>=3.5.0`) to match current stable toolchain.
+* **Generator updated** — `tool/generate_icons.js` now emits fully-typed `IconData`
+  declarations and hints to run `generate_mcp_registry.py` afterward.
+* **New tool** — `tool/generate_mcp_registry.py` auto-generates `mcp/lib/icon_registry.dart`
+  from the Dart source files.
+* **Tests expanded** — test suite now covers all three icon families (font family,
+  package name, codepoint uniqueness, and type assertions).
+
 ## 0.0.4
 
 * Update README.md

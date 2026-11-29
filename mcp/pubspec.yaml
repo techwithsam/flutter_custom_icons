@@ -1,0 +1,13 @@
+name: flutter_custom_icons_mcp
+description: MCP server for the flutter_custom_icons package — search, list, and look up icon names and codepoints across all three icon families.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.5.0"
+
+dependencies:
+  args: ^2.4.0
+
+dev_dependencies:
+  lints: ^4.0.0
