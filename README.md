@@ -5,39 +5,41 @@
 | <a title="Iconixto" href="https://github.com/techwithsam/flutter_custom_icons"><img src="https://raw.githubusercontent.com/techwithsam/flutter_custom_icons/main/screenshots/iconixto.png" width="100%"/></a> | <a title="Feather" href="https://github.com/techwithsam/flutter_custom_icons"><img src="https://raw.githubusercontent.com/techwithsam/flutter_custom_icons/main/screenshots/feather.png" width="100%"/></a> | <a title="Fluent" href="https://github.com/techwithsam/flutter_custom_icons"><img src="https://raw.githubusercontent.com/techwithsam/flutter_custom_icons/main/screenshots/fluent.png" width="100%"/></a> |
 
 <p align="center">
-  <b>Curated free icons • Lightweight font packs • Zero bloat</b>
+  <b>Curated free icons • Lightweight font packs • Zero bloat • AI-agent ready</b>
 </p>
 
 <p align="center">
   <a href="#installation">Installation</a> •
   <a href="#usage">Usage</a> •
   <a href="#icon-families">Icon Families</a> •
-  <a href="#examples">Examples</a>
+  <a href="#adding-new-icons">Adding Icons</a> •
+  <a href="#ai--mcp-integration">AI / MCP</a>
 </p>
 
 ---
 
 ## ✨ Features
 
-- 🎨 **500+ Icons** - Three curated icon families in one package
-- ⚡ **Lightweight** - Bundled as `.ttf` fonts, minimal app size impact
-- 🔥 **Easy to Use** - Simple API: `Icon(Iconixto.home)`, `Icon(FeatherIcons.activity)`, `Icon(FluentIcons.add)`
-- 🎯 **Fully Themeable** - Customize color, size, and styling
-- 📦 **100% Free** - MIT licensed, ready for commercial use
+- 🎨 **5 050+ Icons** — Three curated icon families in one package
+- ⚡ **Lightweight** — Bundled as `.ttf` fonts, minimal app size impact
+- 🔥 **Easy to Use** — Simple API: `Icon(Iconixto.home)`, `Icon(FeatherIcons.activity)`, `Icon(FluentIcons.add)`
+- 🎯 **Fully Themeable** — Customize color, size, and styling
+- 🤖 **AI-Agent Ready** — MCP server + agent skill for AI-driven icon search and code generation
+- 📦 **100% Free** — MIT licensed, ready for commercial use
 
 ## 📊 Icon Families
 
-| Family | Count | Style | Usage |
-|--------|-------|-------|-------|
-| **Iconixto** | 1500+ | Modern, curated | `Icon(Iconixto.home)` |
-| **FeatherIcons** | 280+ | Classic, minimal | `Icon(FeatherIcons.activity)` |
-| **FluentIcons** | 3000+ | Modern, classic | `Icon(FluentIcons.add)` |
+| Family | Dart Class | Count | Style | Usage |
+|--------|-----------|-------|-------|-------|
+| **Iconixto** | `Iconixto` | 1 704 | Modern, curated | `Icon(Iconixto.home)` |
+| **Feather Icons** | `FeatherIcons` | 287 | Classic, minimal stroke | `Icon(FeatherIcons.activity)` |
+| **Fluent Icons** | `FluentIcons` | 3 059 | Modern Microsoft-style | `Icon(FluentIcons.add)` |
 
 ## 📦 Installation
 
 ```yaml
 dependencies:
-  flutter_custom_icons: ^0.0.2
+  flutter_custom_icons: ^0.1.0
 ```
 
 ```bash
@@ -49,14 +51,17 @@ flutter pub get
 ```dart
 import 'package:flutter_custom_icons/flutter_custom_icons.dart';
 
-// Iconixto usage
+// Iconixto
 Icon(Iconixto.home)
+Icon(Iconixto.cog1, size: 20, color: Colors.blue)
 
-// FeatherIcons usage
+// Feather Icons
 Icon(FeatherIcons.activity)
+Icon(FeatherIcons.home, size: 32)
 
-// Fluent usage
+// Fluent Icons
 Icon(FluentIcons.add)
+Icon(FluentIcons.settings, size: 24, color: Theme.of(context).colorScheme.primary)
 ```
 
 ## 📸 Examples
@@ -66,19 +71,71 @@ Check the [example app](example/) for a complete gallery of all available icons.
 ## 🛠️ Adding New Icons
 
 1. Add SVG files to `assets/icons/`
-1. Run generation script:
+2. Run the generation script (requires Node.js):
 
 ```bash
 node tool/generate_icons.js
 ```
 
-1. Test in the example app
+3. Regenerate the MCP registry:
 
-The script uses [Fantasticon](https://github.com/tancredi/fantasticon) to convert SVGs to `.ttf` font and generates Dart classes automatically.
+```bash
+python3 tool/generate_mcp_registry.py
+```
+
+4. Test in the example app
+
+The script uses [Fantasticon](https://github.com/tancredi/fantasticon) to convert SVGs to a `.ttf` font and auto-generates the Dart class.
+
+## 🤖 AI / MCP Integration
+
+This package ships a **Model Context Protocol (MCP) server** that lets AI agents search, list, and look up all 5 050 icons without a Flutter environment, plus an **agent skill** with usage patterns and troubleshooting.
+
+### MCP Tools
+
+| Tool | Description |
+|------|-------------|
+| `list_families` | All families with icon counts |
+| `search_icons` | Fuzzy name search across all families |
+| `list_icons` | Paginated list for a specific family |
+| `get_icon` | Full details + Flutter usage for one icon |
+| `get_usage_snippet` | Ready-to-paste Flutter code snippet |
+
+### Running the MCP server
+
+```bash
+cd mcp
+dart pub get
+dart run bin/server.dart
+```
+
+Or compile a fast binary:
+
+```bash
+dart compile exe mcp/bin/server.dart -o mcp/bin/flutter_icons_mcp
+./mcp/bin/flutter_icons_mcp
+```
+
+### Registering with your AI agent
+
+```json
+{
+  "mcpServers": {
+    "flutter-custom-icons": {
+      "command": "dart",
+      "args": ["run", "/path/to/flutter_custom_icons/mcp/bin/server.dart"]
+    }
+  }
+}
+```
+
+### Agent skill
+
+The [`skill/SKILL.md`](skill/SKILL.md) file is a ready-to-install agent skill with the full API reference, common Flutter patterns, MCP integration guide, and troubleshooting tips.
 
 ## 📝 License
 
-MIT License - See [LICENSE](LICENSE) for details.
+MIT License — See [LICENSE](LICENSE) for details.
 
 Icons sourced from: [Heroicons](https://heroicons.com/), [Lucide](https://lucide.dev/), [Feather Icons](https://feathericons.com/)
 
